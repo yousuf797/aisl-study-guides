@@ -218,6 +218,15 @@
     grid-template-columns: 270px minmax(0, 1fr);
     min-height: calc(100vh - 102px);
   }
+  body.sidebar-hidden .app {
+    grid-template-columns: 1fr;
+  }
+  body.sidebar-hidden .sidebar {
+    display: none;
+  }
+  body.sidebar-hidden .main {
+    max-width: 1520px;
+  }
 
   .sidebar {
     position: sticky;
@@ -524,6 +533,7 @@
           <input type="search" class="search-input" id="globalSearch" placeholder="Search all 157 issues..." autocomplete="off">
           <div class="search-results" id="searchResults"></div>
         </div>
+        <button type="button" class="btn" id="sidebarBtn" onclick="toggleSidebar()">Hide Sidebar</button>
         <button type="button" class="btn" id="selfTestBtn" onclick="toggleSelfTest()">Self-Test: Off</button>
         <button type="button" class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
       </div>
@@ -7271,6 +7281,20 @@
   const root = document.documentElement;
   const themeBtn = document.getElementById("themeBtn");
   const selfTestBtn = document.getElementById("selfTestBtn");
+  const sidebarBtn = document.getElementById("sidebarBtn");
+
+  function applySidebar(hidden) {
+    document.body.classList.toggle("sidebar-hidden", hidden);
+    sidebarBtn.classList.toggle("active", hidden);
+    sidebarBtn.textContent = hidden ? "Show Sidebar" : "Hide Sidebar";
+    try { localStorage.setItem("tirmidhi-sidebar-hidden", hidden ? "1" : "0"); } catch (e) {}
+  }
+  function toggleSidebar() {
+    applySidebar(!document.body.classList.contains("sidebar-hidden"));
+  }
+  try {
+    if (localStorage.getItem("tirmidhi-sidebar-hidden") === "1") applySidebar(true);
+  } catch (e) {}
 
   let currentTheme = "light";
 
