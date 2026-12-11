@@ -7272,18 +7272,46 @@
   const themeBtn = document.getElementById("themeBtn");
   const selfTestBtn = document.getElementById("selfTestBtn");
 
+  let currentTheme = "light";
+
+  function syncIframeTheme(frame, t) {
+    try {
+      const doc = frame.contentDocument;
+      if (doc && doc.documentElement) {
+        doc.documentElement.setAttribute("data-theme", t);
+        const toggle = doc.getElementById("theme-toggle");
+        if (toggle && toggle.type === "checkbox") {
+          toggle.checked = (t === "light");
+        }
+      }
+    } catch (e) {}
+  }
+
   function applyTheme(t) {
+    currentTheme = t;
     root.setAttribute("data-theme", t);
     themeBtn.textContent = t === "dark" ? "Light Mode" : "Dark Mode";
-    try { localStorage.setItem("tirmidhi-master-theme", t); } catch (e) {}
+    try {
+      localStorage.setItem("tirmidhi-master-theme", t);
+      localStorage.setItem("archify-theme", t);
+    } catch (e) {}
+    document.querySelectorAll("iframe.archify-frame").forEach(frame => {
+      if (frame.getAttribute("src")) {
+        syncIframeTheme(frame, t);
+      }
+    });
   }
   function toggleTheme() {
-    applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    applyTheme(currentTheme === "dark" ? "light" : "dark");
   }
-  try {
-    const saved = localStorage.getItem("tirmidhi-master-theme");
-    if (saved === "dark" || saved === "light") applyTheme(saved);
-  } catch (e) {}
+  {
+    let initTheme = "light";
+    try {
+      const saved = localStorage.getItem("tirmidhi-master-theme");
+      if (saved === "dark" || saved === "light") initTheme = saved;
+    } catch (e) {}
+    applyTheme(initTheme);
+  }
 
   // Viewport-only iframe mounting: keeps only 1-2 visible Archify Viewers active at a time
   const unloadTimers = new WeakMap();
@@ -7296,7 +7324,8 @@
       unloadTimers.delete(frame);
     }
     if (!frame.getAttribute("src") && frame.dataset.src) {
-      frame.setAttribute("src", frame.dataset.src);
+      frame.onload = () => syncIframeTheme(frame, currentTheme);
+      frame.setAttribute("src", frame.dataset.src + "?theme=" + currentTheme);
     }
   }
 
