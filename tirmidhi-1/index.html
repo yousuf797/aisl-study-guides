@@ -420,10 +420,25 @@
     color: var(--page-accent);
   }
   .diagram-frame-wrap {
+    position: relative;
     width: 100%;
-    background: var(--page-surface);
+    background: var(--page-surface-subtle);
+  }
+  .diagram-frame-wrap::before {
+    content: "Loading interactive Archify diagram...";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: var(--page-text-muted);
+    pointer-events: none;
+    z-index: 0;
   }
   .archify-frame {
+    position: relative;
+    z-index: 1;
     display: block;
     width: 100%;
     border: none;
@@ -562,7 +577,7 @@
             <div class="diagram-frame-wrap">
               <iframe
                 class="archify-frame"
-                src="tirmidhi-archify/01-prayer-times/01-end-of-zuhr-start-of-asr.html" data-src="tirmidhi-archify/01-prayer-times/01-end-of-zuhr-start-of-asr.html"
+                data-src="tirmidhi-archify/01-prayer-times/01-end-of-zuhr-start-of-asr.html"
                 style="height: 760px"
                 loading="lazy"
                 title="Flow: One Shadow-Length (Mithl Awwal) vs. Two Shadow-Lengths (Mithl Thani)"
@@ -605,7 +620,7 @@
             <div class="diagram-frame-wrap">
               <iframe
                 class="archify-frame"
-                src="tirmidhi-archify/01-prayer-times/02-end-of-maghrib-shafaq.html" data-src="tirmidhi-archify/01-prayer-times/02-end-of-maghrib-shafaq.html"
+                data-src="tirmidhi-archify/01-prayer-times/02-end-of-maghrib-shafaq.html"
                 style="height: 760px"
                 loading="lazy"
                 title="Flow: End of Maghrib &amp; Red Twilight vs. White Twilight"
@@ -7270,22 +7285,63 @@
     if (saved === "dark" || saved === "light") applyTheme(saved);
   } catch (e) {}
 
+  // Viewport-only iframe mounting: keeps only 1-2 visible Archify Viewers active at a time
+  const unloadTimers = new WeakMap();
+  let frameObserver = null;
+
+  function mountFrame(frame) {
+    const pending = unloadTimers.get(frame);
+    if (pending) {
+      clearTimeout(pending);
+      unloadTimers.delete(frame);
+    }
+    if (!frame.getAttribute("src") && frame.dataset.src) {
+      frame.setAttribute("src", frame.dataset.src);
+    }
+  }
+
+  function unmountFrame(frame, immediate) {
+    if (!frame.getAttribute("src")) return;
+    const prev = unloadTimers.get(frame);
+    if (prev) clearTimeout(prev);
+    if (immediate) {
+      frame.removeAttribute("src");
+      unloadTimers.delete(frame);
+      return;
+    }
+    const t = setTimeout(() => {
+      frame.removeAttribute("src");
+      unloadTimers.delete(frame);
+    }, 1200);
+    unloadTimers.set(frame, t);
+  }
+
   function activateFramesForDoc(docSlug) {
+    if (frameObserver) {
+      frameObserver.disconnect();
+    }
+    // Immediately unload all off-tab iframes
     document.querySelectorAll(".doc-panel").forEach(panel => {
-      const isTarget = panel.dataset.docPanel === docSlug;
-      panel.querySelectorAll("iframe.archify-frame").forEach(frame => {
-        if (isTarget) {
-          if (!frame.getAttribute("src")) {
-            frame.setAttribute("src", frame.dataset.src);
-          }
+      if (panel.dataset.docPanel !== docSlug) {
+        panel.querySelectorAll("iframe.archify-frame").forEach(f => unmountFrame(f, true));
+      }
+    });
+
+    const activePanel = document.querySelector(`.doc-panel[data-doc-panel="${docSlug}"]`);
+    if (!activePanel) return;
+
+    frameObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const frame = entry.target;
+        if (entry.isIntersecting) {
+          mountFrame(frame);
         } else {
-          // Unload off-tab iframes to keep browser fast across 157 live viewers
-          if (frame.getAttribute("src")) {
-            frame.removeAttribute("src");
-          }
+          unmountFrame(frame, false);
         }
       });
-    });
+    }, { rootMargin: "250px 0px 250px 0px", threshold: 0.01 });
+
+    activePanel.querySelectorAll("iframe.archify-frame").forEach(f => frameObserver.observe(f));
   }
 
   function selectDoc(docSlug, scrollTargetId) {
