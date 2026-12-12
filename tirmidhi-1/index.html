@@ -454,7 +454,6 @@
     width: 100%;
     border: none;
     background: transparent;
-    transition: height 0.2s ease;
   }
 
   .rulings-box {
@@ -7304,7 +7303,6 @@
   }
 
   let currentTheme = "light";
-  const frameResizeObservers = new WeakMap();
 
   const EMBED_FIT_CSS = `
     html, body {
@@ -7316,16 +7314,31 @@
     }
     .container {
       width: 100% !important;
-      max-width: none !important;
+      max-width: 1220px !important;
       display: block !important;
       grid-template-columns: 1fr !important;
       margin: 0 auto !important;
+    }
+    .header {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 8px !important;
+      width: 100% !important;
+      margin: 0 0 10px 0 !important;
+      position: static !important;
+    }
+    .toolbar {
+      flex-shrink: 0 !important;
+      position: static !important;
     }
     .diagram-container {
       min-height: 0 !important;
       overflow: hidden !important;
       padding: 14px 16px 58px !important;
       display: block !important;
+      width: 100% !important;
     }
     .diagram-container > svg {
       width: 100% !important;
@@ -7349,7 +7362,8 @@
       const contentH = container
         ? Math.ceil(container.getBoundingClientRect().height + 32)
         : Math.ceil(doc.body.scrollHeight);
-      if (contentH > 200) {
+      const curH = parseInt(frame.style.height || "0", 10);
+      if (contentH > 200 && Math.abs(contentH - curH) > 6) {
         frame.style.height = contentH + "px";
       }
     } catch (e) {}
@@ -7359,8 +7373,10 @@
     document.querySelectorAll("iframe.archify-frame[src]").forEach(resizeIframeToFit);
   }
 
+  let winResizeTimer = null;
   window.addEventListener("resize", () => {
-    setTimeout(refitAllMountedFrames, 80);
+    clearTimeout(winResizeTimer);
+    winResizeTimer = setTimeout(refitAllMountedFrames, 150);
   });
 
   function syncIframeThemeAndFit(frame, t) {
@@ -7378,15 +7394,9 @@
         st.textContent = EMBED_FIT_CSS;
         doc.head.appendChild(st);
       }
-      resizeIframeToFit(frame);
-      setTimeout(() => resizeIframeToFit(frame), 180);
-      setTimeout(() => resizeIframeToFit(frame), 500);
-      if (!frameResizeObservers.has(frame) && typeof ResizeObserver !== "undefined") {
-        const target = doc.querySelector(".container") || doc.body;
-        const ro = new ResizeObserver(() => resizeIframeToFit(frame));
-        ro.observe(target);
-        frameResizeObservers.set(frame, ro);
-      }
+      // Measure once after layout settles — no ResizeObserver feedback loop!
+      requestAnimationFrame(() => resizeIframeToFit(frame));
+      setTimeout(() => resizeIframeToFit(frame), 250);
     } catch (e) {}
   }
 
@@ -7437,8 +7447,6 @@
     const prev = unloadTimers.get(frame);
     if (prev) clearTimeout(prev);
     const cleanup = () => {
-      const ro = frameResizeObservers.get(frame);
-      if (ro) { ro.disconnect(); frameResizeObservers.delete(frame); }
       frame.removeAttribute("src");
       unloadTimers.delete(frame);
     };
