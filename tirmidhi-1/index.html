@@ -58,47 +58,49 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding: 10px 20px;
+    gap: 8px 12px;
+    padding: 9px 18px;
     border-bottom: 1px solid var(--page-border);
   }
   .header-brand {
     display: flex;
-    align-items: baseline;
-    gap: 10px;
+    align-items: center;
+    gap: 8px;
     flex-wrap: wrap;
+    min-width: 0;
   }
   .header-brand h1 {
     margin: 0;
-    font-size: 16.5px;
+    font-size: 15.5px;
     font-weight: 750;
     letter-spacing: -0.015em;
   }
   .header-stat {
-    font-size: 11.5px;
+    font-size: 11px;
     font-weight: 600;
     color: var(--page-accent);
     background: var(--page-accent-soft);
     padding: 2px 8px;
     border-radius: 999px;
+    white-space: nowrap;
   }
   .header-tools {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     flex-wrap: wrap;
   }
   .search-wrap {
     position: relative;
   }
   .search-input {
-    width: 270px;
-    padding: 6px 11px;
+    width: 205px;
+    padding: 5px 10px;
     border-radius: 8px;
     border: 1px solid var(--page-border);
     background: var(--page-surface-subtle);
     color: var(--page-text);
-    font-size: 12.5px;
+    font-size: 12px;
     outline: none;
   }
   .search-input:focus {
@@ -225,7 +227,7 @@
     display: none;
   }
   body.sidebar-hidden .main {
-    max-width: 1520px;
+    max-width: 1320px;
   }
 
   .sidebar {
@@ -519,7 +521,7 @@
   }
 </style>
 </head>
-<body>
+<body class="sidebar-hidden">
   <header class="global-header">
     <div class="header-top">
       <div class="header-brand">
@@ -533,7 +535,7 @@
           <input type="search" class="search-input" id="globalSearch" placeholder="Search all 157 issues..." autocomplete="off">
           <div class="search-results" id="searchResults"></div>
         </div>
-        <button type="button" class="btn" id="sidebarBtn" onclick="toggleSidebar()">Hide Sidebar</button>
+        <button type="button" class="btn active" id="sidebarBtn" onclick="toggleSidebar()">Show Sidebar</button>
         <button type="button" class="btn" id="selfTestBtn" onclick="toggleSelfTest()">Self-Test: Off</button>
         <button type="button" class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
       </div>
@@ -580,7 +582,6 @@
               <span class="diagram-card-title">Flow: One Shadow-Length (Mithl Awwal) vs. Two Shadow-Lengths (Mithl Thani)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/01-end-of-zuhr-start-of-asr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -588,7 +589,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/01-end-of-zuhr-start-of-asr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: One Shadow-Length (Mithl Awwal) vs. Two Shadow-Lengths (Mithl Thani)"
               ></iframe>
@@ -623,7 +625,6 @@
               <span class="diagram-card-title">Flow: End of Maghrib &amp; Red Twilight vs. White Twilight</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/02-end-of-maghrib-shafaq.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -631,7 +632,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/02-end-of-maghrib-shafaq.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: End of Maghrib &amp; Red Twilight vs. White Twilight"
               ></iframe>
@@ -666,7 +668,6 @@
               <span class="diagram-card-title">Flow: Yellowing of the Sun (Isfirar) vs. Sunset</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/03-end-of-asr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -674,7 +675,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/03-end-of-asr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Yellowing of the Sun (Isfirar) vs. Sunset"
               ></iframe>
@@ -707,7 +709,6 @@
               <span class="diagram-card-title">Flow: First Third vs. Half the Night vs. Dawn (3-Tier Reconciliation)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/04-end-of-isha.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -715,7 +716,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/04-end-of-isha.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: First Third vs. Half the Night vs. Dawn (3-Tier Reconciliation)"
               ></iframe>
@@ -749,7 +751,6 @@
               <span class="diagram-card-title">Flow: Superior Time for Fajr &amp; Two Major Reconciliations</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/05-fajr-taghlis-vs-isfar.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -757,7 +758,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/05-fajr-taghlis-vs-isfar.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Superior Time for Fajr &amp; Two Major Reconciliations"
               ></iframe>
@@ -792,7 +794,6 @@
               <span class="diagram-card-title">Flow: Seasonal Ruling on Zuhr Timing</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/06-zuhr-hastening-vs-heat.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -800,7 +801,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/06-zuhr-hastening-vs-heat.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Seasonal Ruling on Zuhr Timing"
               ></iframe>
@@ -833,7 +835,6 @@
               <span class="diagram-card-title">Flow: Conditions for Sleep Before &amp; Conversation After Isha</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/07-sleep-before-talk-after-isha.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -841,7 +842,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/07-sleep-before-talk-after-isha.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Conditions for Sleep Before &amp; Conversation After Isha"
               ></iframe>
@@ -874,7 +876,6 @@
               <span class="diagram-card-title">Flow: Literal Earliest Time vs. Recommended Time &amp; Chain Critique</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/08-merit-of-earliest-time.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -882,7 +883,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/08-merit-of-earliest-time.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Literal Earliest Time vs. Recommended Time &amp; Chain Critique"
               ></iframe>
@@ -916,7 +918,6 @@
               <span class="diagram-card-title">Flow: Praying Alone First, Then Joining Congregation as Voluntary Prayer</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/09-imam-delays-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -924,7 +925,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/09-imam-delays-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Praying Alone First, Then Joining Congregation as Voluntary Prayer"
               ></iframe>
@@ -957,7 +959,6 @@
               <span class="diagram-card-title">Flow: Pray Immediately at a Disliked Time or Wait Until Clear?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/10-sleeping-forgetting-disliked-times.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -965,7 +966,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/10-sleeping-forgetting-disliked-times.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Pray Immediately at a Disliked Time or Wait Until Clear?"
               ></iframe>
@@ -999,7 +1001,6 @@
               <span class="diagram-card-title">Flow: Is Chronological Order Obligatory, and When Does It Lapse?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/01-prayer-times/11-order-of-missed-prayers-tartib.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1007,7 +1008,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/01-prayer-times/11-order-of-missed-prayers-tartib.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Chronological Order Obligatory, and When Does It Lapse?"
               ></iframe>
@@ -1050,7 +1052,6 @@
               <span class="diagram-card-title">Flow: Three Famous Scholarly Identifications of Salat al-Wusta</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/01-salat-al-wusta.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1058,7 +1059,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/01-salat-al-wusta.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Famous Scholarly Identifications of Salat al-Wusta"
               ></iframe>
@@ -1092,7 +1094,6 @@
               <span class="diagram-card-title">Flow: Sunrise/Zenith/Sunset vs. After Fajr &amp; After Asr</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/02-two-kinds-of-disliked-times.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1100,7 +1101,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/02-two-kinds-of-disliked-times.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Sunrise/Zenith/Sunset vs. After Fajr &amp; After Asr"
               ></iframe>
@@ -1133,7 +1135,6 @@
               <span class="diagram-card-title">Flow: Prophetic Exclusivity (Khususiyyah) vs. General Permissibility</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/03-two-rakahs-after-asr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1141,7 +1142,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/03-two-rakahs-after-asr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Prophetic Exclusivity (Khususiyyah) vs. General Permissibility"
               ></iframe>
@@ -1175,7 +1177,6 @@
               <span class="diagram-card-title">Flow: Recommended vs. Permissible vs. Disliked &amp; Later Hanafi Synthesis</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/04-two-rakahs-before-maghrib.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1183,7 +1184,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/04-two-rakahs-before-maghrib.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Recommended vs. Permissible vs. Disliked &amp; Later Hanafi Synthesis"
               ></iframe>
@@ -1217,7 +1219,6 @@
               <span class="diagram-card-title">Flow: Agreement on Asr at Sunset vs. Dispute on Fajr at Sunrise</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/05-sunrise-during-fajr-sunset-during-asr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1225,7 +1226,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/05-sunrise-during-fajr-sunset-during-asr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreement on Asr at Sunset vs. Dispute on Fajr at Sunrise"
               ></iframe>
@@ -1260,7 +1262,6 @@
               <span class="diagram-card-title">Flow: Real Combining (Jam&#x27; Haqiqi) vs. Formal Combining (Jam&#x27; Suri)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/06-combining-two-prayers.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1268,7 +1269,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/06-combining-two-prayers.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Real Combining (Jam&#x27; Haqiqi) vs. Formal Combining (Jam&#x27; Suri)"
               ></iframe>
@@ -1302,7 +1304,6 @@
               <span class="diagram-card-title">Flow: Reconciling Tirmidhi &amp; Abu Dawud on Umar&#x27;s Dream + Scholarly Dispute on Other Companions</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/02-salat-al-wusta-disliked/07-beginning-of-adhan-dreams.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1310,7 +1311,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/02-salat-al-wusta-disliked/07-beginning-of-adhan-dreams.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Reconciling Tirmidhi &amp; Abu Dawud on Umar&#x27;s Dream + Scholarly Dispute on Other Companions"
               ></iframe>
@@ -1351,7 +1353,6 @@
               <span class="diagram-card-title">Flow: Phrase Count &amp; Preference in the Adhan (No Dispute on Permissibility)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/01-tarji-in-adhan.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1359,7 +1360,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/01-tarji-in-adhan.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Phrase Count &amp; Preference in the Adhan (No Dispute on Permissibility)"
               ></iframe>
@@ -1394,7 +1396,6 @@
               <span class="diagram-card-title">Flow: Number of Phrases in the Iqamah Across the Four Schools</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/02-iqamah-phrases-single-vs-double.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1402,7 +1403,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/02-iqamah-phrases-single-vs-double.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Number of Phrases in the Iqamah Across the Four Schools"
               ></iframe>
@@ -1437,7 +1439,6 @@
               <span class="diagram-card-title">Flow: Two Shari&#x27;ah Meanings of Tathwib &amp; Scholarly Nuance on Second Call</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/03-tathwib-in-fajr-and-between-calls.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1445,7 +1446,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/03-tathwib-in-fajr-and-between-calls.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Shari&#x27;ah Meanings of Tathwib &amp; Scholarly Nuance on Second Call"
               ></iframe>
@@ -1479,7 +1481,6 @@
               <span class="diagram-card-title">Flow: Obligation (Wujub) vs. Recommendation (Istihbab) &amp; Permission Condition</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/04-whoever-gives-adhan-gives-iqamah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1487,7 +1488,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/04-whoever-gives-adhan-gives-iqamah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Obligation (Wujub) vs. Recommendation (Istihbab) &amp; Permission Condition"
               ></iframe>
@@ -1521,7 +1523,6 @@
               <span class="diagram-card-title">Flow: Requirement of Wudu for Adhan vs. Iqamah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/05-adhan-iqamah-without-wudu.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1529,7 +1530,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/05-adhan-iqamah-without-wudu.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Requirement of Wudu for Adhan vs. Iqamah"
               ></iframe>
@@ -1562,7 +1564,6 @@
               <span class="diagram-card-title">Flow: Must Early Fajr Adhan Be Repeated? + Tahajjud vs. Ramadan Suhur</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/06-adhan-at-night-before-fajr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1570,7 +1571,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/06-adhan-at-night-before-fajr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Must Early Fajr Adhan Be Repeated? + Tahajjud vs. Ramadan Suhur"
               ></iframe>
@@ -1604,7 +1606,6 @@
               <span class="diagram-card-title">Flow: Is Adhan Sunnah on a Journey When No Others Will Join?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/07-adhan-iqamah-on-journey.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1612,7 +1613,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/07-adhan-iqamah-on-journey.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Adhan Sunnah on a Journey When No Others Will Join?"
               ></iframe>
@@ -1646,7 +1648,6 @@
               <span class="diagram-card-title">Flow: Hanafi Derivations from &#x27;al-Imam Damin&#x27; vs. Shafi&#x27;i View on Invalidated Imam</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/08-imam-is-guarantor.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1654,7 +1655,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/08-imam-is-guarantor.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Hanafi Derivations from &#x27;al-Imam Damin&#x27; vs. Shafi&#x27;i View on Invalidated Imam"
               ></iframe>
@@ -1687,7 +1689,6 @@
               <span class="diagram-card-title">Flow: What to Say at the Two Hay&#x27;alas &amp; Obligation vs. Recommendation</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/09-answering-the-adhan.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1695,7 +1696,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/09-answering-the-adhan.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: What to Say at the Two Hay&#x27;alas &amp; Obligation vs. Recommendation"
               ></iframe>
@@ -1729,7 +1731,6 @@
               <span class="diagram-card-title">Flow: Prohibition vs. Permissibility &amp; Later Hanafi Fatwa of Necessity</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/10-wage-for-adhan-and-worship.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1737,7 +1738,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/10-wage-for-adhan-and-worship.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Prohibition vs. Permissibility &amp; Later Hanafi Fatwa of Necessity"
               ></iframe>
@@ -1772,7 +1774,6 @@
               <span class="diagram-card-title">Flow: Allama al-&#x27;Ayni vs. Allama Kashmiri on Jumu&#x27;ah Expiation + Major Sins Clause</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/11-expiation-five-prayers-and-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1780,7 +1781,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/11-expiation-five-prayers-and-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Allama al-&#x27;Ayni vs. Allama Kashmiri on Jumu&#x27;ah Expiation + Major Sins Clause"
               ></iframe>
@@ -1814,7 +1816,6 @@
               <span class="diagram-card-title">Flow: Repeating Congregation in an Established Masjid (Majority vs. Hanbalis vs. Abu Yusuf)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/03-adhan-iqamah-congregation/12-second-congregation-in-masjid.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1822,7 +1823,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/03-adhan-iqamah-congregation/12-second-congregation-in-masjid.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Repeating Congregation in an Established Masjid (Majority vs. Hanbalis vs. Abu Yusuf)"
               ></iframe>
@@ -1863,7 +1865,6 @@
               <span class="diagram-card-title">Flow: Prohibitively Disliked vs. Permissible When Row Remains Straight</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/01-row-between-pillars.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1871,7 +1872,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/01-row-between-pillars.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Prohibitively Disliked vs. Permissible When Row Remains Straight"
               ></iframe>
@@ -1905,7 +1907,6 @@
               <span class="diagram-card-title">Flow: Invalid (Repeat) vs. Valid With Dislike &amp; Hanafi Pulling-Forward Protocol</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/02-praying-alone-behind-row.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1913,7 +1914,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/02-praying-alone-behind-row.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Invalid (Repeat) vs. Valid With Dislike &amp; Hanafi Pulling-Forward Protocol"
               ></iframe>
@@ -1947,7 +1949,6 @@
               <span class="diagram-card-title">Flow: Level With the Imam vs. Toes Aligned With Imam&#x27;s Heels</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/03-one-follower-standing-position.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1955,7 +1956,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/03-one-follower-standing-position.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Level With the Imam vs. Toes Aligned With Imam&#x27;s Heels"
               ></iframe>
@@ -1989,7 +1991,6 @@
               <span class="diagram-card-title">Flow: Imam in Front (Majority) vs. Imam in the Middle (Imam Abu Yusuf)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/04-imam-position-with-two-followers.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -1997,7 +1998,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/04-imam-position-with-two-followers.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Imam in Front (Majority) vs. Imam in the Middle (Imam Abu Yusuf)"
               ></iframe>
@@ -2031,7 +2033,6 @@
               <span class="diagram-card-title">Flow: Imam ash-Shafi&#x27;i (Permissible) vs. Hanafi Tada&#x27;i Threshold &amp; Exceptions</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/05-congregation-for-voluntary-prayers.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2039,7 +2040,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/05-congregation-for-voluntary-prayers.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Imam ash-Shafi&#x27;i (Permissible) vs. Hanafi Tada&#x27;i Threshold &amp; Exceptions"
               ></iframe>
@@ -2073,7 +2075,6 @@
               <span class="diagram-card-title">Flow: Precedence Between Qur&#x27;anic Recitation Mastery and Fiqh/Sunnah Knowledge</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/06-most-entitled-to-lead-aqra-vs-alam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2081,7 +2082,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/06-most-entitled-to-lead-aqra-vs-alam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Precedence Between Qur&#x27;anic Recitation Mastery and Fiqh/Sunnah Knowledge"
               ></iframe>
@@ -2114,7 +2116,6 @@
               <span class="diagram-card-title">Flow: Cutoff for the 40-Day Opening Takbir Virtue (Before Ruku&#x27; vs. Before Recitation)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/07-catching-opening-takbir.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2122,7 +2123,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/07-catching-opening-takbir.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Cutoff for the 40-Day Opening Takbir Virtue (Before Ruku&#x27; vs. Before Recitation)"
               ></iframe>
@@ -2156,7 +2158,6 @@
               <span class="diagram-card-title">Flow: Thana&#x27; (Hanafis) vs. Tawjih (Imam ash-Shafi&#x27;i) vs. No Dhikr (Imam Malik)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/08-opening-dhikr-thana-vs-tawjih.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2164,7 +2165,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/08-opening-dhikr-thana-vs-tawjih.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Thana&#x27; (Hanafis) vs. Tawjih (Imam ash-Shafi&#x27;i) vs. No Dhikr (Imam Malik)"
               ></iframe>
@@ -2198,7 +2200,6 @@
               <span class="diagram-card-title">Flow: Silent in Every Prayer vs. Aloud in Audible Prayers vs. Not Prescribed</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/09-bismillah-aloud-vs-silently.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2206,7 +2207,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/09-bismillah-aloud-vs-silently.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Silent in Every Prayer vs. Aloud in Audible Prayers vs. Not Prescribed"
               ></iframe>
@@ -2241,7 +2243,6 @@
               <span class="diagram-card-title">Flow: Consensus on Surah an-Naml vs. Three Views on Surah-Opening Bismillah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/10-is-bismillah-part-of-quran.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2249,7 +2250,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/10-is-bismillah-part-of-quran.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Consensus on Surah an-Naml vs. Three Views on Surah-Opening Bismillah"
               ></iframe>
@@ -2284,7 +2286,6 @@
               <span class="diagram-card-title">Flow: Three Imams (Fard &amp; Rukn) vs. Hanafis (Wajib; General Recitation Is Fard)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/11-surah-fatihah-fard-vs-wajib.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2292,7 +2293,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/11-surah-fatihah-fard-vs-wajib.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Imams (Fard &amp; Rukn) vs. Hanafis (Wajib; General Recitation Is Fard)"
               ></iframe>
@@ -2325,7 +2327,6 @@
               <span class="diagram-card-title">Flow: Imam &amp; Follower vs. Follower Only + Quiet (Ikhfa&#x27;) vs. Aloud (Jahr)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/12-saying-amin-who-and-volume.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2333,7 +2334,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/12-saying-amin-who-and-volume.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Imam &amp; Follower vs. Follower Only + Quiet (Ikhfa&#x27;) vs. Aloud (Jahr)"
               ></iframe>
@@ -2367,7 +2369,6 @@
               <span class="diagram-card-title">Flow: Three Pauses in Prayer &amp; Resolution of the Pre-Ruku&#x27; Pause</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/04-rows-imamate-opening/13-pauses-in-prayer-saktatayn.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2375,7 +2376,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/04-rows-imamate-opening/13-pauses-in-prayer-saktatayn.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Pauses in Prayer &amp; Resolution of the Pre-Ruku&#x27; Pause"
               ></iframe>
@@ -2416,7 +2418,6 @@
               <span class="diagram-card-title">Flow: Should the Right Hand Be Placed on the Left or Left Hanging at the Sides?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/05-folding-hands-raf-al-yadayn/01-placing-vs-irsal-hands.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2424,7 +2425,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/05-folding-hands-raf-al-yadayn/01-placing-vs-irsal-hands.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Should the Right Hand Be Placed on the Left or Left Hanging at the Sides?"
               ></iframe>
@@ -2458,7 +2460,6 @@
               <span class="diagram-card-title">Flow: Below the Navel vs. Below/On the Chest Across the Three Imams</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/05-folding-hands-raf-al-yadayn/02-where-to-place-hands.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2466,7 +2467,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/05-folding-hands-raf-al-yadayn/02-where-to-place-hands.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Below the Navel vs. Below/On the Chest Across the Three Imams"
               ></iframe>
@@ -2501,7 +2503,6 @@
               <span class="diagram-card-title">Flow: Consensus on Transition Takbirs and the Single Exception</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/05-folding-hands-raf-al-yadayn/03-takbir-at-ruku-and-sajdah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2509,7 +2510,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/05-folding-hands-raf-al-yadayn/03-takbir-at-ruku-and-sajdah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Consensus on Transition Takbirs and the Single Exception"
               ></iframe>
@@ -2542,7 +2544,6 @@
               <span class="diagram-card-title">Flow: Agreed Points, Ruku&#x27; Superiority Dispute &amp; the Jurist-Chain Debate</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/05-folding-hands-raf-al-yadayn/04-raf-al-yadayn-at-ruku.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2550,7 +2551,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/05-folding-hands-raf-al-yadayn/04-raf-al-yadayn-at-ruku.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreed Points, Ruku&#x27; Superiority Dispute &amp; the Jurist-Chain Debate"
               ></iframe>
@@ -2585,7 +2587,6 @@
               <span class="diagram-card-title">Flow: Agreement on Minimum Tasbih &amp; Dispute on Pausing to Supplicate in Fard vs. Nafl</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/05-folding-hands-raf-al-yadayn/05-tasbih-and-dua-at-mercy-verses.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2593,7 +2594,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/05-folding-hands-raf-al-yadayn/05-tasbih-and-dua-at-mercy-verses.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreement on Minimum Tasbih &amp; Dispute on Pausing to Supplicate in Fard vs. Nafl"
               ></iframe>
@@ -2634,7 +2636,6 @@
               <span class="diagram-card-title">Flow: Is Ta&#x27;dil al-Arkan Fard or Wajib, and Must the Prayer Be Repeated?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/01-tadil-al-arkan.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2642,7 +2643,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/01-tadil-al-arkan.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Ta&#x27;dil al-Arkan Fard or Wajib, and Must the Prayer Be Repeated?"
               ></iframe>
@@ -2676,7 +2678,6 @@
               <span class="diagram-card-title">Flow: Agreed Roles of Solo Worshipper &amp; Follower vs. Dispute on the Imam</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/02-rising-from-ruku-tasmi-tahmid.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2684,7 +2685,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/02-rising-from-ruku-tasmi-tahmid.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreed Roles of Solo Worshipper &amp; Follower vs. Dispute on the Imam"
               ></iframe>
@@ -2718,7 +2720,6 @@
               <span class="diagram-card-title">Flow: Which Limbs Touch the Ground First When Descending to Sajdah?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/03-knees-vs-hands-in-sajdah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2726,7 +2727,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/03-knees-vs-hands-in-sajdah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Which Limbs Touch the Ground First When Descending to Sajdah?"
               ></iframe>
@@ -2759,7 +2761,6 @@
               <span class="diagram-card-title">Flow: Validity If Only Forehead or Only Nose Touches the Ground</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/04-sajdah-forehead-nose-hands.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2767,7 +2768,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/04-sajdah-forehead-nose-hands.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Validity If Only Forehead or Only Nose Touches the Ground"
               ></iframe>
@@ -2802,7 +2804,6 @@
               <span class="diagram-card-title">Flow: Two Definitions of Iq&#x27;a&#x27; — Agreed Dislike vs. Shafi&#x27;i Sunnah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/05-iqa-between-two-sajdahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2810,7 +2811,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/05-iqa-between-two-sajdahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Definitions of Iq&#x27;a&#x27; — Agreed Dislike vs. Shafi&#x27;i Sunnah"
               ></iframe>
@@ -2844,7 +2846,6 @@
               <span class="diagram-card-title">Flow: Is &#x27;Allahumma-ghfir li...&#x27; Sunnah in Obligatory Prayers or Voluntary Only?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/06-dua-between-two-sajdahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2852,7 +2853,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/06-dua-between-two-sajdahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is &#x27;Allahumma-ghfir li...&#x27; Sunnah in Obligatory Prayers or Voluntary Only?"
               ></iframe>
@@ -2885,7 +2887,6 @@
               <span class="diagram-card-title">Flow: Is the Brief Sitting After the 1st and 3rd Rak&#x27;ahs Sunnah or Merely Permissible?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/07-jalsat-al-istirahah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2893,7 +2894,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/07-jalsat-al-istirahah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is the Brief Sitting After the 1st and 3rd Rak&#x27;ahs Sunnah or Merely Permissible?"
               ></iframe>
@@ -2926,7 +2928,6 @@
               <span class="diagram-card-title">Flow: All 24 Companion Wordings Permissible — Which Version Each School Prefers</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/08-tashahhud-wording.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2934,7 +2935,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/08-tashahhud-wording.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: All 24 Companion Wordings Permissible — Which Version Each School Prefers"
               ></iframe>
@@ -2969,7 +2971,6 @@
               <span class="diagram-card-title">Flow: Both Postures Permissible — How Each of the Four Imams Assigns Them</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/09-sitting-posture-iftirash-tawarruk.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -2977,7 +2978,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/09-sitting-posture-iftirash-tawarruk.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Both Postures Permissible — How Each of the Four Imams Assigns Them"
               ></iframe>
@@ -3012,7 +3014,6 @@
               <span class="diagram-card-title">Flow: Consensus of Early &amp; Later Scholars vs. Hadrat Mujaddid Alf Thani</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/10-pointing-finger-isharah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3020,7 +3021,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/10-pointing-finger-isharah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Consensus of Early &amp; Later Scholars vs. Hadrat Mujaddid Alf Thani"
               ></iframe>
@@ -3053,7 +3055,6 @@
               <span class="diagram-card-title">Flow: Two Salams (20 Companions) vs. Imam Malik&#x27;s Method &amp; Meaning of Shortening</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/11-salam-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3061,7 +3062,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/11-salam-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Salams (20 Companions) vs. Imam Malik&#x27;s Method &amp; Meaning of Shortening"
               ></iframe>
@@ -3095,7 +3097,6 @@
               <span class="diagram-card-title">Flow: Is Recitation Fard in All 4 Rak&#x27;ahs or First 2 Only? (Plus Dhikr Substitute)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/12-recitation-all-four-rakahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3103,7 +3104,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/12-recitation-all-four-rakahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Recitation Fard in All 4 Rak&#x27;ahs or First 2 Only? (Plus Dhikr Substitute)"
               ></iframe>
@@ -3137,7 +3139,6 @@
               <span class="diagram-card-title">Flow: Agreed Sunnah Mufassal Distribution Across Fajr, Zuhr, Asr, Maghrib &amp; Isha</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/06-ruku-sujud-tashahhud/13-sunnah-mufassal-recitation.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3145,7 +3146,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/06-ruku-sujud-tashahhud/13-sunnah-mufassal-recitation.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreed Sunnah Mufassal Distribution Across Fajr, Zuhr, Asr, Maghrib &amp; Isha"
               ></iframe>
@@ -3187,7 +3189,6 @@
               <span class="diagram-card-title">Flow: Jahri vs. Sirri Rulings Across the Four Schools &amp; Internal Hanafi Views</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/07-recitation-behind-imam/01-recitation-behind-imam-schools.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3195,7 +3196,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/07-recitation-behind-imam/01-recitation-behind-imam-schools.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Jahri vs. Sirri Rulings Across the Four Schools &amp; Internal Hanafi Views"
               ></iframe>
@@ -3230,7 +3232,6 @@
               <span class="diagram-card-title">Flow: Practice of ~80 Companions vs. Modern Ghayr Muqallidin Claim of Invalidity</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/07-recitation-behind-imam/02-recitation-behind-imam-companions-and-validity.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3238,7 +3239,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/07-recitation-behind-imam/02-recitation-behind-imam-companions-and-validity.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Practice of ~80 Companions vs. Modern Ghayr Muqallidin Claim of Invalidity"
               ></iframe>
@@ -3272,7 +3274,6 @@
               <span class="diagram-card-title">Flow: Does the Imperative Command Establish Obligation or Recommendation?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/07-recitation-behind-imam/03-tahiyyat-al-masjid-status.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3280,7 +3281,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/07-recitation-behind-imam/03-tahiyyat-al-masjid-status.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does the Imperative Command Establish Obligation or Recommendation?"
               ></iframe>
@@ -3313,7 +3315,6 @@
               <span class="diagram-card-title">Flow: Does Sitting Down Cancel Tahiyyat al-Masjid, and What If One Misses It?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/07-recitation-behind-imam/04-tahiyyat-al-masjid-after-sitting.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3321,7 +3322,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/07-recitation-behind-imam/04-tahiyyat-al-masjid-after-sitting.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Sitting Down Cancel Tahiyyat al-Masjid, and What If One Misses It?"
               ></iframe>
@@ -3362,7 +3364,6 @@
               <span class="diagram-card-title">Flow: Haram vs. Makruh for Praying Near Graves, Plus Visiting &amp; Lighting Rulings</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/01-graves-visiting-praying-lamps.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3370,7 +3371,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/01-graves-visiting-praying-lamps.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Haram vs. Makruh for Praying Near Graves, Plus Visiting &amp; Lighting Rulings"
               ></iframe>
@@ -3404,7 +3406,6 @@
               <span class="diagram-card-title">Flow: General Permissibility vs. Makruh With Three Exceptions</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/02-sleeping-in-the-mosque.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3412,7 +3413,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/02-sleeping-in-the-mosque.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: General Permissibility vs. Makruh With Three Exceptions"
               ></iframe>
@@ -3445,7 +3447,6 @@
               <span class="diagram-card-title">Flow: Reconciling Poetry Reports, Consensus on Trading &amp; Scope of Friday Circles</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/03-poetry-trading-circles-mosque.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3453,7 +3454,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/03-poetry-trading-circles-mosque.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Reconciling Poetry Reports, Consensus on Trading &amp; Scope of Friday Circles"
               ></iframe>
@@ -3487,7 +3489,6 @@
               <span class="diagram-card-title">Flow: Reconciling the Hadith (Masjid an-Nabawi) With Majority Mufassirin (Masjid Quba)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/04-mosque-founded-on-taqwa.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3495,7 +3496,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/04-mosque-founded-on-taqwa.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Reconciling the Hadith (Masjid an-Nabawi) With Majority Mufassirin (Masjid Quba)"
               ></iframe>
@@ -3529,7 +3531,6 @@
               <span class="diagram-card-title">Flow: Two Linked Disputes — Extensions of Masjid an-Nabawi &amp; Haram vs. Nabawi</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/05-most-excellent-mosque-and-extensions.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3537,7 +3538,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/05-most-excellent-mosque-and-extensions.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Linked Disputes — Extensions of Masjid an-Nabawi &amp; Haram vs. Nabawi"
               ></iframe>
@@ -3572,7 +3574,6 @@
               <span class="diagram-card-title">Flow: Three-Mosque Hadith Applied to ar-Rawdah al-Athar &amp; Other Graves</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/06-travelling-to-visit-graves.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3580,7 +3581,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/06-travelling-to-visit-graves.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three-Mosque Hadith Applied to ar-Rawdah al-Athar &amp; Other Graves"
               ></iframe>
@@ -3615,7 +3617,6 @@
               <span class="diagram-card-title">Flow: Is the Reward Restricted to Waiting in the Mosque or General?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/07-waiting-for-prayer-reward.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3623,7 +3624,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/07-waiting-for-prayer-reward.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is the Reward Restricted to Waiting in the Mosque or General?"
               ></iframe>
@@ -3656,7 +3658,6 @@
               <span class="diagram-card-title">Flow: Does Passing Without a Sutrah Invalidate Prayer? (Plus Usul Principle)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/08-dog-donkey-woman-breaking-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3664,7 +3665,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/08-dog-donkey-woman-breaking-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Passing Without a Sutrah Invalidate Prayer? (Plus Usul Principle)"
               ></iframe>
@@ -3698,7 +3700,6 @@
               <span class="diagram-card-title">Flow: How Many Times Was the Qibla Changed &amp; Which Prayer Was First?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/09-history-of-qibla-change.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3706,7 +3707,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/09-history-of-qibla-change.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: How Many Times Was the Qibla Changed &amp; Which Prayer Was First?"
               ></iframe>
@@ -3741,7 +3743,6 @@
               <span class="diagram-card-title">Flow: Error Discovered After Taharri — Valid vs. Recommended vs. Obligatory Repeat</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/10-qibla-taharri-and-mistake.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3749,7 +3750,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/10-qibla-taharri-and-mistake.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Error Discovered After Taharri — Valid vs. Recommended vs. Obligatory Repeat"
               ></iframe>
@@ -3784,7 +3786,6 @@
               <span class="diagram-card-title">Flow: Reasons for Dislike, Mosque Roof Exception &amp; Validity in Camel Enclosures</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/11-disliked-prayer-places-and-camel-pens.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3792,7 +3793,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/11-disliked-prayer-places-and-camel-pens.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Reasons for Dislike, Mosque Roof Exception &amp; Validity in Camel Enclosures"
               ></iframe>
@@ -3827,7 +3829,6 @@
               <span class="diagram-card-title">Flow: Unrestricted Nafl on a Mount vs. Conditions for Fard Prayer</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/12-praying-on-mount-nafl-vs-fard.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3835,7 +3836,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/12-praying-on-mount-nafl-vs-fard.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Unrestricted Nafl on a Mount vs. Conditions for Fard Prayer"
               ></iframe>
@@ -3869,7 +3871,6 @@
               <span class="diagram-card-title">Flow: Validity of Haqin&#x27;s Prayer (Majority vs. Imam Malik) &amp; Eating Before Prayer</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/13-holding-urine-or-dinner-present.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3877,7 +3878,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/13-holding-urine-or-dinner-present.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Validity of Haqin&#x27;s Prayer (Majority vs. Imam Malik) &amp; Eating Before Prayer"
               ></iframe>
@@ -3910,7 +3912,6 @@
               <span class="diagram-card-title">Flow: Three Imam Etiquette Rulings (Priority, Mufti Taqi Uthmani on Du&#x27;a, &amp; Disliked Imam)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/08-mosques-qibla/14-imam-priority-dua-and-disliked-imam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3918,7 +3919,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/08-mosques-qibla/14-imam-priority-dua-and-disliked-imam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Imam Etiquette Rulings (Priority, Mufti Taqi Uthmani on Du&#x27;a, &amp; Disliked Imam)"
               ></iframe>
@@ -3959,7 +3961,6 @@
               <span class="diagram-card-title">Flow: May Unexcused Followers Pray Behind a Sitting Imam — Standing or Sitting?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/01-following-sitting-imam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -3967,7 +3968,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/01-following-sitting-imam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: May Unexcused Followers Pray Behind a Sitting Imam — Standing or Sitting?"
               ></iframe>
@@ -4003,7 +4005,6 @@
               <span class="diagram-card-title">Flow: Verbal Reply vs. Returning Salam by Gesture During Prayer</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/02-returning-salam-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4011,7 +4012,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/02-returning-salam-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Verbal Reply vs. Returning Salam by Gesture During Prayer"
               ></iframe>
@@ -4047,7 +4049,6 @@
               <span class="diagram-card-title">Flow: Three Meanings of Sadl &amp; Wearing a Sheet Over a Qamis</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/03-sadl-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4055,7 +4056,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/03-sadl-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Meanings of Sadl &amp; Wearing a Sheet Over a Qamis"
               ></iframe>
@@ -4089,7 +4091,6 @@
               <span class="diagram-card-title">Flow: Three Interpretations of Ikhtisar &amp; Scope of Dislike</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/04-ikhtisar-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4097,7 +4098,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/04-ikhtisar-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Interpretations of Ikhtisar &amp; Scope of Dislike"
               ></iframe>
@@ -4131,7 +4133,6 @@
               <span class="diagram-card-title">Flow: Which Voluntary Prayer Is Superior — Longer Qiyam or More Rak&#x27;ahs?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/05-long-standing-vs-more-rakahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4139,7 +4140,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/05-long-standing-vs-more-rakahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Which Voluntary Prayer Is Superior — Longer Qiyam or More Rak&#x27;ahs?"
               ></iframe>
@@ -4175,7 +4177,6 @@
               <span class="diagram-card-title">Flow: Five Scholarly Positions on Placing Sajdat as-Sahw (Valid Either Way)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/06-sajdat-as-sahw-timing.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4183,7 +4184,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/06-sajdat-as-sahw-timing.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Five Scholarly Positions on Placing Sajdat as-Sahw (Valid Either Way)"
               ></iframe>
@@ -4219,7 +4221,6 @@
               <span class="diagram-card-title">Flow: Did He Sit for Tashahhud After the 4th Rak&#x27;ah Before Standing for a 5th?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/07-adding-fifth-rakah-by-mistake.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4227,7 +4228,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/07-adding-fifth-rakah-by-mistake.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Did He Sit for Tashahhud After the 4th Rak&#x27;ah Before Standing for a 5th?"
               ></iframe>
@@ -4261,7 +4263,6 @@
               <span class="diagram-card-title">Flow: Four Scholarly Remedies for Doubt in Rak&#x27;ah Count</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/08-doubt-in-rakah-count.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4269,7 +4270,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/08-doubt-in-rakah-count.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Four Scholarly Remedies for Doubt in Rak&#x27;ah Count"
               ></iframe>
@@ -4304,7 +4306,6 @@
               <span class="diagram-card-title">Flow: Does Speech Out of Forgetfulness or to Correct Prayer Invalidate It?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/09-sitting-imam-sahw-speech/09-speaking-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4312,7 +4313,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/09-sitting-imam-sahw-speech/09-speaking-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Speech Out of Forgetfulness or to Correct Prayer Invalidate It?"
               ></iframe>
@@ -4355,7 +4357,6 @@
               <span class="diagram-card-title">Flow: Legal Permissibility vs. Historical Rationale &amp; Adab Today</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/01-prayer-in-sandals.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4363,7 +4364,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/01-prayer-in-sandals.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Legal Permissibility vs. Historical Rationale &amp; Adab Today"
               ></iframe>
@@ -4397,7 +4399,6 @@
               <span class="diagram-card-title">Flow: Permanent Fajr Qunut vs. Calamity Qunut (Qunut Nazilah)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/02-qunut-in-fajr-and-nazilah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4405,7 +4406,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/02-qunut-in-fajr-and-nazilah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Permanent Fajr Qunut vs. Calamity Qunut (Qunut Nazilah)"
               ></iframe>
@@ -4440,7 +4442,6 @@
               <span class="diagram-card-title">Flow: Praising Allah Silently/Aloud vs. Blessing Another Sneezer</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/03-sneezing-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4448,7 +4449,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/03-sneezing-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Praising Allah Silently/Aloud vs. Blessing Another Sneezer"
               ></iframe>
@@ -4482,7 +4484,6 @@
               <span class="diagram-card-title">Flow: Hanafi Proof That Salam Is Wajib (Not a Rukn) — Deliberate vs. Involuntary Hadath</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/04-breaking-wudu-after-tashahhud.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4490,7 +4491,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/04-breaking-wudu-after-tashahhud.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Hanafi Proof That Salam Is Wajib (Not a Rukn) — Deliberate vs. Involuntary Hadath"
               ></iframe>
@@ -4524,7 +4526,6 @@
               <span class="diagram-card-title">Flow: Praying Fard in Congregation on Mounts When Dismounting Is Excused</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/05-prayer-on-mount-in-mud-and-rain.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4532,7 +4533,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/05-prayer-on-mount-in-mud-and-rain.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Praying Fard in Congregation on Mounts When Dismounting Is Excused"
               ></iframe>
@@ -4567,7 +4569,6 @@
               <span class="diagram-card-title">Flow: Reconciling Tirmidhi (Prayer First) with Sahih al-Bukhari (Shed Blood First)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/06-first-reckoning-prayer-vs-blood.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4575,7 +4576,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/06-first-reckoning-prayer-vs-blood.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Reconciling Tirmidhi (Prayer First) with Sahih al-Bukhari (Shed Blood First)"
               ></iframe>
@@ -4609,7 +4611,6 @@
               <span class="diagram-card-title">Flow: Is Any Nafl Besides the Two Fajr Sunnahs Disliked After Dawn?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/07-nafl-after-dawn-before-fajr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4617,7 +4618,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/07-nafl-after-dawn-before-fajr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Any Nafl Besides the Two Fajr Sunnahs Disliked After Dawn?"
               ></iframe>
@@ -4650,7 +4652,6 @@
               <span class="diagram-card-title">Flow: Habitual Sunnah vs. Legislative Sunnah vs. Obligatory Condition</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/08-lying-down-after-fajr-sunnahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4658,7 +4659,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/08-lying-down-after-fajr-sunnahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Habitual Sunnah vs. Legislative Sunnah vs. Obligatory Condition"
               ></iframe>
@@ -4692,7 +4694,6 @@
               <span class="diagram-card-title">Flow: Does &#x27;No Prayer Except the Obligatory&#x27; Exclude the Two Fajr Sunnahs?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/09-fajr-sunnahs-after-iqamah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4700,7 +4701,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/09-fajr-sunnahs-after-iqamah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does &#x27;No Prayer Except the Obligatory&#x27; Exclude the Two Fajr Sunnahs?"
               ></iframe>
@@ -4734,7 +4736,6 @@
               <span class="diagram-card-title">Flow: Pray Missed Fajr Sunnahs Immediately After Fard or Wait Until After Sunrise?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/10-making-up-missed-fajr-sunnahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4742,7 +4743,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/10-making-up-missed-fajr-sunnahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Pray Missed Fajr Sunnahs Immediately After Fard or Wait Until After Sunrise?"
               ></iframe>
@@ -4775,7 +4777,6 @@
               <span class="diagram-card-title">Flow: 4 vs. 2 Pre-Zuhr Sunnahs &amp; Order When Making Them Up After Fard</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/11-sunnahs-before-zuhr-and-makeup.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4783,7 +4784,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/11-sunnahs-before-zuhr-and-makeup.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: 4 vs. 2 Pre-Zuhr Sunnahs &amp; Order When Making Them Up After Fard"
               ></iframe>
@@ -4818,7 +4820,6 @@
               <span class="diagram-card-title">Flow: Grouping Night Voluntary Prayers &amp; Max Established Tahajjud Count</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/12-night-prayer-two-by-two-vs-four.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4826,7 +4827,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/12-night-prayer-two-by-two-vs-four.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Grouping Night Voluntary Prayers &amp; Max Established Tahajjud Count"
               ></iframe>
@@ -4860,7 +4862,6 @@
               <span class="diagram-card-title">Flow: Salaf Tawaqquf vs. Mutakallimin Ta&#x27;wil &amp; Reconciliation</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/10-sandals-night-prayer/13-divine-descent-nuzul.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4868,7 +4869,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/10-sandals-night-prayer/13-divine-descent-nuzul.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Salaf Tawaqquf vs. Mutakallimin Ta&#x27;wil &amp; Reconciliation"
               ></iframe>
@@ -4910,7 +4912,6 @@
               <span class="diagram-card-title">Flow: Why Wajib vs. Most Emphasized Sunnah Is a Verbal Difference</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/01-legal-status-of-witr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4918,7 +4919,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/01-legal-status-of-witr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Why Wajib vs. Most Emphasized Sunnah Is a Verbal Difference"
               ></iframe>
@@ -4952,7 +4954,6 @@
               <span class="diagram-card-title">Flow: Fixed 3 Rak&#x27;ahs With One Salam vs. 1–7 Rak&#x27;ahs (Two Salams) &amp; 17-Rak&#x27;ah Reconciliation</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/02-witr-rakahs-and-salams.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -4960,7 +4961,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/02-witr-rakahs-and-salams.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Fixed 3 Rak&#x27;ahs With One Salam vs. 1–7 Rak&#x27;ahs (Two Salams) &amp; 17-Rak&#x27;ah Reconciliation"
               ></iframe>
@@ -4995,7 +4997,6 @@
               <span class="diagram-card-title">Flow: When During the Year Is Witr Qunut Prescribed?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/03-qunut-in-witr-season.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5003,7 +5004,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/03-qunut-in-witr-season.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: When During the Year Is Witr Qunut Prescribed?"
               ></iframe>
@@ -5037,7 +5039,6 @@
               <span class="diagram-card-title">Flow: Placing Witr Qunut Before Ruku&#x27; vs. After Ruku&#x27;</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/04-qunut-in-witr-before-or-after-ruku.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5045,7 +5046,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/04-qunut-in-witr-before-or-after-ruku.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Placing Witr Qunut Before Ruku&#x27; vs. After Ruku&#x27;"
               ></iframe>
@@ -5078,7 +5080,6 @@
               <span class="diagram-card-title">Flow: Preferred Witr Qunut Du&#x27;a (Difference Is Only Over What Is Best)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/05-qunut-in-witr-supplication-text.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5086,7 +5087,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/05-qunut-in-witr-supplication-text.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Preferred Witr Qunut Du&#x27;a (Difference Is Only Over What Is Best)"
               ></iframe>
@@ -5121,7 +5123,6 @@
               <span class="diagram-card-title">Flow: Does Missing Witr Require Qada&#x27;, and Should Witr Be Repeated After Tahajjud?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/06-making-up-missed-witr-and-no-two-witrs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5129,7 +5130,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/06-making-up-missed-witr-and-no-two-witrs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Missing Witr Require Qada&#x27;, and Should Witr Be Repeated After Tahajjud?"
               ></iframe>
@@ -5163,7 +5165,6 @@
               <span class="diagram-card-title">Flow: Must One Dismount to Pray Witr, or May It Be Prayed Riding?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/07-witr-on-a-mount.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5171,7 +5172,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/07-witr-on-a-mount.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Must One Dismount to Pray Witr, or May It Be Prayed Riding?"
               ></iframe>
@@ -5204,7 +5206,6 @@
               <span class="diagram-card-title">Flow: Legal Classification Across the Four Schools &amp; Flexible Rak&#x27;ah Range (2–12)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/08-duha-prayer-status-and-count.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5212,7 +5213,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/08-duha-prayer-status-and-count.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Legal Classification Across the Four Schools &amp; Flexible Rak&#x27;ah Range (2–12)"
               ></iframe>
@@ -5247,7 +5249,6 @@
               <span class="diagram-card-title">Flow: Are the 4 Rak&#x27;ahs After Zawal Distinct From the 4 Pre-Zuhr Sunnahs?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/09-four-rakahs-at-zawal.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5255,7 +5256,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/09-four-rakahs-at-zawal.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Are the 4 Rak&#x27;ahs After Zawal Distinct From the 4 Pre-Zuhr Sunnahs?"
               ></iframe>
@@ -5288,7 +5290,6 @@
               <span class="diagram-card-title">Flow: How Weak Chains Are Strengthened &amp; Practical Conditions of Three Special Prayers</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/10-hajah-istikharah-tasbih-prayers.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5296,7 +5297,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/10-hajah-istikharah-tasbih-prayers.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: How Weak Chains Are Strengthened &amp; Practical Conditions of Three Special Prayers"
               ></iframe>
@@ -5330,7 +5332,6 @@
               <span class="diagram-card-title">Flow: Durood in Prayer (Sunnah vs. Fard) &amp; Repeated Name in One Gathering</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/11-durood-inside-and-outside-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5338,7 +5339,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/11-durood-inside-and-outside-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Durood in Prayer (Sunnah vs. Fard) &amp; Repeated Name in One Gathering"
               ></iframe>
@@ -5373,7 +5375,6 @@
               <span class="diagram-card-title">Flow: Ruling on Collective Loud Salam, Direct Address (Ya Rasulallah) &amp; Mandatory Qiyam</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/11-witr-voluntary-prayers/12-collective-salat-salam-ya-rasulallah-qiyam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5381,7 +5382,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/11-witr-voluntary-prayers/12-collective-salat-salam-ya-rasulallah-qiyam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Ruling on Collective Loud Salam, Direct Address (Ya Rasulallah) &amp; Mandatory Qiyam"
               ></iframe>
@@ -5423,7 +5425,6 @@
               <span class="diagram-card-title">Flow: Best Day of the Week &amp; Why Adam&#x27;s Expulsion Appears in the Hadith</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/01-virtue-of-friday-vs-arafah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5431,7 +5432,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/01-virtue-of-friday-vs-arafah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Best Day of the Week &amp; Why Adam&#x27;s Expulsion Appears in the Hadith"
               ></iframe>
@@ -5465,7 +5467,6 @@
               <span class="diagram-card-title">Flow: Does the Hour Remain, and Which Two Windows Are Best-Known?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/02-hour-of-acceptance-on-friday.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5473,7 +5474,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/02-hour-of-acceptance-on-friday.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does the Hour Remain, and Which Two Windows Are Best-Known?"
               ></iframe>
@@ -5509,7 +5511,6 @@
               <span class="diagram-card-title">Flow: Is Friday Ghusl Wajib or Sunnah?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/03-ghusl-on-friday.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5517,7 +5518,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/03-ghusl-on-friday.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Friday Ghusl Wajib or Sunnah?"
               ></iframe>
@@ -5550,7 +5552,6 @@
               <span class="diagram-card-title">Flow: Three Tests for When Residents Outside a City Must Attend Jumuah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/04-distance-for-jumuah-obligation.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5558,7 +5559,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/04-distance-for-jumuah-obligation.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Tests for When Residents Outside a City Must Attend Jumuah"
               ></iframe>
@@ -5592,7 +5594,6 @@
               <span class="diagram-card-title">Flow: Can Jumuah Be Established in a Village or Outside Any Settlement?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/05-jumuah-in-a-village.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5600,7 +5601,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/05-jumuah-in-a-village.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Can Jumuah Be Established in a Village or Outside Any Settlement?"
               ></iframe>
@@ -5634,7 +5636,6 @@
               <span class="diagram-card-title">Flow: Does Jumuah Begin Before Zawal or After Zawal Like Zuhr?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/06-time-of-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5642,7 +5643,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/06-time-of-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Jumuah Begin Before Zawal or After Zawal Like Zuhr?"
               ></iframe>
@@ -5675,7 +5677,6 @@
               <span class="diagram-card-title">Flow: Is Sitting Between the Two Khutbahs Fard or Masnun?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/07-sitting-between-two-khutbahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5683,7 +5684,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/07-sitting-between-two-khutbahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Sitting Between the Two Khutbahs Fard or Masnun?"
               ></iframe>
@@ -5716,7 +5718,6 @@
               <span class="diagram-card-title">Flow: Two Pillars, Sixteen Sunnahs, Length Limit &amp; Arabic Requirement</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/08-khutbah-length-pillars-arabic.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5724,7 +5725,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/08-khutbah-length-pillars-arabic.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Pillars, Sixteen Sunnahs, Length Limit &amp; Arabic Requirement"
               ></iframe>
@@ -5759,7 +5761,6 @@
               <span class="diagram-card-title">Flow: Two Rak&#x27;ahs for Someone Who Arrives While the Imam Gives the Khutbah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/09-tahiyyat-al-masjid-during-khutbah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5767,7 +5768,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/09-tahiyyat-al-masjid-during-khutbah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two Rak&#x27;ahs for Someone Who Arrives While the Imam Gives the Khutbah"
               ></iframe>
@@ -5800,7 +5802,6 @@
               <span class="diagram-card-title">Flow: Prohibition of Speech for Listeners vs. Imam&#x27;s Need vs. Shafi&#x27;i Qawl Jadid</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/10-speaking-during-khutbah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5808,7 +5809,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/10-speaking-during-khutbah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Prohibition of Speech for Listeners vs. Imam&#x27;s Need vs. Shafi&#x27;i Qawl Jadid"
               ></iframe>
@@ -5842,7 +5844,6 @@
               <span class="diagram-card-title">Flow: Four Graded Etiquette Rulings During the Jumuah Khutbah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/11-khutbah-etiquettes-and-prohibitions.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5850,7 +5851,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/11-khutbah-etiquettes-and-prohibitions.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Four Graded Etiquette Rulings During the Jumuah Khutbah"
               ></iframe>
@@ -5885,7 +5887,6 @@
               <span class="diagram-card-title">Flow: Origin of the Nida&#x27; Thalith &amp; Three Reasons It Is Not a Bid&#x27;ah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/12-jumuah-part-1/12-first-adhan-of-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5893,7 +5894,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/12-jumuah-part-1/12-first-adhan-of-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Origin of the Nida&#x27; Thalith &amp; Three Reasons It Is Not a Bid&#x27;ah"
               ></iframe>
@@ -5933,7 +5935,6 @@
               <span class="diagram-card-title">Flow: Is Speech Permissible Between the End of the Khutbah and the Prayer?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/01-speaking-after-khutbah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5941,7 +5942,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/01-speaking-after-khutbah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Speech Permissible Between the End of the Khutbah and the Prayer?"
               ></iframe>
@@ -5974,7 +5976,6 @@
               <span class="diagram-card-title">Flow: Four Rak&#x27;ahs vs. Two Rak&#x27;ahs vs. None Established Before Jumuah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/02-sunnah-before-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -5982,7 +5983,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/02-sunnah-before-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Four Rak&#x27;ahs vs. Two Rak&#x27;ahs vs. None Established Before Jumuah"
               ></iframe>
@@ -6016,7 +6018,6 @@
               <span class="diagram-card-title">Flow: Two vs. Four vs. Six Rak&#x27;ahs After Jumuah &amp; Kashmiri&#x27;s Order</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/03-sunnah-after-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6024,7 +6025,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/03-sunnah-after-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Two vs. Four vs. Six Rak&#x27;ahs After Jumuah &amp; Kashmiri&#x27;s Order"
               ></iframe>
@@ -6059,7 +6061,6 @@
               <span class="diagram-card-title">Flow: Joining After the 2nd Ruku&#x27; — Complete 2 Rak&#x27;ahs of Jumuah or 4 of Zuhr?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/04-catching-late-rakah-of-jumuah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6067,7 +6068,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/04-catching-late-rakah-of-jumuah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Joining After the 2nd Ruku&#x27; — Complete 2 Rak&#x27;ahs of Jumuah or 4 of Zuhr?"
               ></iframe>
@@ -6100,7 +6102,6 @@
               <span class="diagram-card-title">Flow: Does Zawal Mark the Prohibition on Departing Before Jumuah?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/05-travelling-on-friday.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6108,7 +6109,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/05-travelling-on-friday.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Does Zawal Mark the Prohibition on Departing Before Jumuah?"
               ></iframe>
@@ -6141,7 +6143,6 @@
               <span class="diagram-card-title">Flow: Wajib vs. Sunnah Mu&#x27;akkadah vs. Fard Kifayah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/06-legal-status-of-id-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6149,7 +6150,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/06-legal-status-of-id-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Wajib vs. Sunnah Mu&#x27;akkadah vs. Fard Kifayah"
               ></iframe>
@@ -6183,7 +6185,6 @@
               <span class="diagram-card-title">Flow: Sunnah Sequence, Validity If Reversed &amp; Reconciling Historical Reports</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/07-id-prayer-before-khutbah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6191,7 +6192,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/07-id-prayer-before-khutbah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Sunnah Sequence, Validity If Reversed &amp; Reconciling Historical Reports"
               ></iframe>
@@ -6225,7 +6227,6 @@
               <span class="diagram-card-title">Flow: Must Both Id and Jumuah Be Performed When They Coincide?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/08-id-falling-on-friday.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6233,7 +6234,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/08-id-falling-on-friday.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Must Both Id and Jumuah Be Performed When They Coincide?"
               ></iframe>
@@ -6266,7 +6268,6 @@
               <span class="diagram-card-title">Flow: 6 vs. 11 vs. 12 Extra Takbirs &amp; Agreement on Validity</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/09-extra-takbirs-in-id-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6274,7 +6275,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/09-extra-takbirs-in-id-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: 6 vs. 11 vs. 12 Extra Takbirs &amp; Agreement on Validity"
               ></iframe>
@@ -6309,7 +6311,6 @@
               <span class="diagram-card-title">Flow: Is Praying Nafl Before or After the Id Prayer Disliked or Permissible?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/10-nafl-before-and-after-id.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6317,7 +6318,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/10-nafl-before-and-after-id.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Praying Nafl Before or After the Id Prayer Disliked or Permissible?"
               ></iframe>
@@ -6350,7 +6352,6 @@
               <span class="diagram-card-title">Flow: Early Disagreement &amp; Preponderant View Based on Aisha&#x27;s (RA) Statement</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/11-women-going-out-for-id.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6358,7 +6359,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/11-women-going-out-for-id.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Early Disagreement &amp; Preponderant View Based on Aisha&#x27;s (RA) Statement"
               ></iframe>
@@ -6391,7 +6393,6 @@
               <span class="diagram-card-title">Flow: Four Established Practices on the Two Days of Id</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/13-jumuah-part-2-idayn/12-id-sunnahs-and-etiquettes.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6399,7 +6400,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/13-jumuah-part-2-idayn/12-id-sunnahs-and-etiquettes.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Four Established Practices on the Two Days of Id"
               ></iframe>
@@ -6441,7 +6443,6 @@
               <span class="diagram-card-title">Flow: Is Qasr Azimah (Wajib) or a Concession (Rukhsah) Where Completing Is Better?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/01-qasr-wajib-vs-concession.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6449,7 +6450,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/01-qasr-wajib-vs-concession.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Qasr Azimah (Wajib) or a Concession (Rukhsah) Where Completing Is Better?"
               ></iframe>
@@ -6482,7 +6484,6 @@
               <span class="diagram-card-title">Flow: Three Miles (Zahiris) vs. Forty-Eight Miles (Four Imams &amp; Majority)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/02-distance-of-travel-qasr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6490,7 +6491,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/02-distance-of-travel-qasr.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Miles (Zahiris) vs. Forty-Eight Miles (Four Imams &amp; Majority)"
               ></iframe>
@@ -6523,7 +6525,6 @@
               <span class="diagram-card-title">Flow: Six Scholarly Thresholds for When a Traveller Becomes Resident</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/03-period-of-shortening-stay.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6531,7 +6532,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/03-period-of-shortening-stay.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Six Scholarly Thresholds for When a Traveller Becomes Resident"
               ></iframe>
@@ -6568,7 +6570,6 @@
               <span class="diagram-card-title">Flow: Leaving Sunnahs vs. Mustahabb vs. Hanafi Reconciliation (Including Fajr)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/04-sunnah-prayers-on-journey.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6576,7 +6577,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/04-sunnah-prayers-on-journey.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Leaving Sunnahs vs. Mustahabb vs. Hanafi Reconciliation (Including Fajr)"
               ></iframe>
@@ -6610,7 +6612,6 @@
               <span class="diagram-card-title">Flow: Ordinary Prayer Form (Hanafis) vs. Id Prayer Form (Imam ash-Shafi&#x27;i)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/05-manner-of-salat-al-istisqa.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6618,7 +6619,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/05-manner-of-salat-al-istisqa.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Ordinary Prayer Form (Hanafis) vs. Id Prayer Form (Imam ash-Shafi&#x27;i)"
               ></iframe>
@@ -6652,7 +6654,6 @@
               <span class="diagram-card-title">Flow: Is Turning the Cloak Sunnah for the Imam Alone or Followers Too?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/14-safar-qasr-istisqa/06-turning-cloak-in-istisqa.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6660,7 +6661,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/14-safar-qasr-istisqa/06-turning-cloak-in-istisqa.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Is Turning the Cloak Sunnah for the Imam Alone or Followers Too?"
               ></iframe>
@@ -6700,7 +6702,6 @@
               <span class="diagram-card-title">Flow: Three Scholarly Answers to the Astronomical Objection</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/01-rationale-for-eclipse-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6708,7 +6709,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/01-rationale-for-eclipse-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Scholarly Answers to the Astronomical Objection"
               ></iframe>
@@ -6742,7 +6744,6 @@
               <span class="diagram-card-title">Flow: Four Positions — Rank of Jumuah vs. Sunnah Mu&#x27;akkadah vs. Wajib vs. Fard Kifayah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/02-legal-status-of-eclipse-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6750,7 +6751,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/02-legal-status-of-eclipse-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Four Positions — Rank of Jumuah vs. Sunnah Mu&#x27;akkadah vs. Wajib vs. Fard Kifayah"
               ></iframe>
@@ -6785,7 +6787,6 @@
               <span class="diagram-card-title">Flow: Ordinary Prayer (Hanafis) vs. Two Ruku&#x27;s Per Rak&#x27;ah (Majority)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/03-manner-of-eclipse-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6793,7 +6794,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/03-manner-of-eclipse-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Ordinary Prayer (Hanafis) vs. Two Ruku&#x27;s Per Rak&#x27;ah (Majority)"
               ></iframe>
@@ -6826,7 +6828,6 @@
               <span class="diagram-card-title">Flow: Not Prescribed (Hanafis &amp; Malikis) vs. Prescribed (Shafi&#x27;is, Hanbalis &amp; Muhaddithin)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/04-lunar-eclipse-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6834,7 +6835,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/04-lunar-eclipse-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Not Prescribed (Hanafis &amp; Malikis) vs. Prescribed (Shafi&#x27;is, Hanbalis &amp; Muhaddithin)"
               ></iframe>
@@ -6867,7 +6869,6 @@
               <span class="diagram-card-title">Flow: Silent (Sirri) vs. Audible (Jahri) Recitation &amp; Both Reports from Abu Hanifa</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/05-recitation-in-eclipse-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6875,7 +6876,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/05-recitation-in-eclipse-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Silent (Sirri) vs. Audible (Jahri) Recitation &amp; Both Reports from Abu Hanifa"
               ></iframe>
@@ -6909,7 +6911,6 @@
               <span class="diagram-card-title">Flow: Was Salat al-Khawf Specific to the Prophet (SAW) or Still Permissible?</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/06-fear-prayer-salat-al-khawf.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6917,7 +6918,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/06-fear-prayer-salat-al-khawf.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Was Salat al-Khawf Specific to the Prophet (SAW) or Still Permissible?"
               ></iframe>
@@ -6950,7 +6952,6 @@
               <span class="diagram-card-title">Flow: Wajib vs. Sunnah &amp; Where the 14 Prostrations Fall (Surah al-Hajj vs. Surah Sad)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/07-sujud-al-quran-ruling-and-places.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -6958,7 +6959,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/07-sujud-al-quran-ruling-and-places.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Wajib vs. Sunnah &amp; Where the 14 Prostrations Fall (Surah al-Hajj vs. Surah Sad)"
               ></iframe>
@@ -6992,7 +6994,6 @@
               <span class="diagram-card-title">Flow: Iqtida&#x27; al-Muftarid Khalf al-Mutanaffil Across the Four Schools</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/08-fard-behind-nafl-imam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7000,7 +7001,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/08-fard-behind-nafl-imam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Iqtida&#x27; al-Muftarid Khalf al-Mutanaffil Across the Four Schools"
               ></iframe>
@@ -7035,7 +7037,6 @@
               <span class="diagram-card-title">Flow: Valid Without Dislike (Majority) vs. Impermissible (Imam ash-Shafi&#x27;i)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/09-prostrating-on-garment.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7043,7 +7044,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/09-prostrating-on-garment.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Valid Without Dislike (Majority) vs. Impermissible (Imam ash-Shafi&#x27;i)"
               ></iframe>
@@ -7077,7 +7079,6 @@
               <span class="diagram-card-title">Flow: Universal Agreement Across Schools vs. Imam al-Bukhari&#x27;s Attribution</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/10-catching-rakah-in-ruku.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7085,7 +7086,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/10-catching-rakah-in-ruku.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Universal Agreement Across Schools vs. Imam al-Bukhari&#x27;s Attribution"
               ></iframe>
@@ -7119,7 +7121,6 @@
               <span class="diagram-card-title">Flow: Agreed Cases (Imam Entering) vs. Three Views When Imam Is Already Inside</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/11-when-to-stand-for-iqamah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7127,7 +7128,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/11-when-to-stand-for-iqamah.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreed Cases (Imam Entering) vs. Three Views When Imam Is Already Inside"
               ></iframe>
@@ -7163,7 +7165,6 @@
               <span class="diagram-card-title">Flow: Recommended (Hanafis &amp; Shafi&#x27;is) vs. Wajib (Malikis &amp; Hanbalis)</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/12-ghusl-on-accepting-islam.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7171,7 +7172,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/12-ghusl-on-accepting-islam.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Recommended (Hanafis &amp; Shafi&#x27;is) vs. Wajib (Malikis &amp; Hanbalis)"
               ></iframe>
@@ -7204,7 +7206,6 @@
               <span class="diagram-card-title">Flow: Agreed Principle &amp; Preponderant Standard for Measuring Much Action</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/13-little-vs-much-action-in-prayer.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7212,7 +7213,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/13-little-vs-much-action-in-prayer.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Agreed Principle &amp; Preponderant Standard for Measuring Much Action"
               ></iframe>
@@ -7245,7 +7247,6 @@
               <span class="diagram-card-title">Flow: Three Concise Fiqh Rulings Closing Kitab as-Salah</span>
               <div class="card-actions">
                 <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
-                <button type="button" class="card-btn" onclick="toggleTall(this)" data-default-h="720">Expand</button>
                 <a class="card-btn" href="tirmidhi-archify/15-eclipse-fear-sujud-quran/14-mosque-care-wraps-two-surahs.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
               </div>
             </div>
@@ -7253,7 +7254,8 @@
               <iframe
                 class="archify-frame"
                 data-src="tirmidhi-archify/15-eclipse-fear-sujud-quran/14-mosque-care-wraps-two-surahs.html"
-                style="height: 720px"
+                scrolling="no"
+                style="height: 680px"
                 loading="lazy"
                 title="Flow: Three Concise Fiqh Rulings Closing Kitab as-Salah"
               ></iframe>
@@ -7287,26 +7289,103 @@
     document.body.classList.toggle("sidebar-hidden", hidden);
     sidebarBtn.classList.toggle("active", hidden);
     sidebarBtn.textContent = hidden ? "Show Sidebar" : "Hide Sidebar";
-    try { localStorage.setItem("tirmidhi-sidebar-hidden", hidden ? "1" : "0"); } catch (e) {}
+    try { localStorage.setItem("tirmidhi-sidebar-v2", hidden ? "1" : "0"); } catch (e) {}
+    setTimeout(refitAllMountedFrames, 60);
   }
   function toggleSidebar() {
     applySidebar(!document.body.classList.contains("sidebar-hidden"));
   }
-  try {
-    if (localStorage.getItem("tirmidhi-sidebar-hidden") === "1") applySidebar(true);
-  } catch (e) {}
+  {
+    let hideByDefault = true;
+    try {
+      if (localStorage.getItem("tirmidhi-sidebar-v2") === "0") hideByDefault = false;
+    } catch (e) {}
+    applySidebar(hideByDefault);
+  }
 
   let currentTheme = "light";
+  const frameResizeObservers = new WeakMap();
 
-  function syncIframeTheme(frame, t) {
+  const EMBED_FIT_CSS = `
+    html, body {
+      overflow: hidden !important;
+      min-height: 0 !important;
+      height: auto !important;
+      padding: 12px 16px 14px !important;
+      margin: 0 !important;
+    }
+    .container {
+      width: 100% !important;
+      max-width: none !important;
+      display: block !important;
+      grid-template-columns: 1fr !important;
+      margin: 0 auto !important;
+    }
+    .diagram-container {
+      min-height: 0 !important;
+      overflow: hidden !important;
+      padding: 14px 16px 58px !important;
+      display: block !important;
+    }
+    .diagram-container > svg {
+      width: 100% !important;
+      max-width: 1180px !important;
+      min-width: 0 !important;
+      height: auto !important;
+      display: block !important;
+      margin-inline: auto !important;
+    }
+    #node-outline, .node-outline, #reader-rail, .reader-rail,
+    #rail-collapse, #rail-expand, .rail-control {
+      display: none !important;
+    }
+  `;
+
+  function resizeIframeToFit(frame) {
     try {
       const doc = frame.contentDocument;
-      if (doc && doc.documentElement) {
-        doc.documentElement.setAttribute("data-theme", t);
-        const toggle = doc.getElementById("theme-toggle");
-        if (toggle && toggle.type === "checkbox") {
-          toggle.checked = (t === "light");
-        }
+      if (!doc || !doc.body) return;
+      const container = doc.querySelector(".container");
+      const contentH = container
+        ? Math.ceil(container.getBoundingClientRect().height + 32)
+        : Math.ceil(doc.body.scrollHeight);
+      if (contentH > 200) {
+        frame.style.height = contentH + "px";
+      }
+    } catch (e) {}
+  }
+
+  function refitAllMountedFrames() {
+    document.querySelectorAll("iframe.archify-frame[src]").forEach(resizeIframeToFit);
+  }
+
+  window.addEventListener("resize", () => {
+    setTimeout(refitAllMountedFrames, 80);
+  });
+
+  function syncIframeThemeAndFit(frame, t) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc || !doc.documentElement) return;
+      doc.documentElement.setAttribute("data-theme", t);
+      const toggle = doc.getElementById("theme-toggle");
+      if (toggle && toggle.type === "checkbox") {
+        toggle.checked = (t === "light");
+      }
+      if (!doc.getElementById("study-frame-fit")) {
+        const st = doc.createElement("style");
+        st.id = "study-frame-fit";
+        st.textContent = EMBED_FIT_CSS;
+        doc.head.appendChild(st);
+      }
+      resizeIframeToFit(frame);
+      setTimeout(() => resizeIframeToFit(frame), 180);
+      setTimeout(() => resizeIframeToFit(frame), 500);
+      if (!frameResizeObservers.has(frame) && typeof ResizeObserver !== "undefined") {
+        const target = doc.querySelector(".container") || doc.body;
+        const ro = new ResizeObserver(() => resizeIframeToFit(frame));
+        ro.observe(target);
+        frameResizeObservers.set(frame, ro);
       }
     } catch (e) {}
   }
@@ -7321,7 +7400,7 @@
     } catch (e) {}
     document.querySelectorAll("iframe.archify-frame").forEach(frame => {
       if (frame.getAttribute("src")) {
-        syncIframeTheme(frame, t);
+        syncIframeThemeAndFit(frame, t);
       }
     });
   }
@@ -7348,7 +7427,7 @@
       unloadTimers.delete(frame);
     }
     if (!frame.getAttribute("src") && frame.dataset.src) {
-      frame.onload = () => syncIframeTheme(frame, currentTheme);
+      frame.onload = () => syncIframeThemeAndFit(frame, currentTheme);
       frame.setAttribute("src", frame.dataset.src + "?theme=" + currentTheme);
     }
   }
@@ -7357,15 +7436,17 @@
     if (!frame.getAttribute("src")) return;
     const prev = unloadTimers.get(frame);
     if (prev) clearTimeout(prev);
-    if (immediate) {
+    const cleanup = () => {
+      const ro = frameResizeObservers.get(frame);
+      if (ro) { ro.disconnect(); frameResizeObservers.delete(frame); }
       frame.removeAttribute("src");
       unloadTimers.delete(frame);
+    };
+    if (immediate) {
+      cleanup();
       return;
     }
-    const t = setTimeout(() => {
-      frame.removeAttribute("src");
-      unloadTimers.delete(frame);
-    }, 1200);
+    const t = setTimeout(cleanup, 1500);
     unloadTimers.set(frame, t);
   }
 
