@@ -7336,7 +7336,8 @@
     .diagram-container {
       min-height: 0 !important;
       overflow: hidden !important;
-      padding: 14px 16px 58px !important;
+      /* bottom room clears the 42px control dock + 10px gap; honoring the reserve var stops Archify's grow-forever loop */
+      padding: 14px 16px calc(72px + var(--archify-nav-reserve, 0px)) !important;
       display: block !important;
       width: 100% !important;
     }
@@ -7352,7 +7353,46 @@
     #rail-collapse, #rail-expand, .rail-control {
       display: none !important;
     }
+    /* Phone: keep text readable (same scale for every diagram) and swipe sideways,
+       instead of squeezing the whole diagram to the screen width. */
+    @media (max-width: 720px) {
+      html, body { padding: 8px 6px 10px !important; }
+      .toolbar { flex-shrink: 1 !important; max-width: 100% !important; }
+      .diagram-container {
+        overflow-x: auto !important;
+        overscroll-behavior-x: contain;
+        padding: 10px 8px 12px !important;
+      }
+      .diagram-container > svg {
+        width: var(--phone-w, 860px) !important;
+        max-width: none !important;
+        margin-inline: 0 !important;
+      }
+      /* the popup and bottom dock covered the diagram; a tap now traces the flows instead */
+      #focus-chip, .diagram-nav { display: none !important; }
+    }
   `;
+  const PHONE_SCALE = 0.85;
+
+  // Phone: tapping a box highlights everything it flows into (Archify's "Downstream" trace).
+  function wirePhoneTapFlows(frame) {
+    const win = frame.contentWindow;
+    const doc = frame.contentDocument;
+    if (win.__tapFlowsWired) return;
+    win.__tapFlowsWired = true;
+    const svg = doc.querySelector(".diagram-container > svg");
+    const vb = svg && svg.viewBox && svg.viewBox.baseVal;
+    if (vb && vb.width) svg.style.setProperty("--phone-w", Math.round(vb.width * PHONE_SCALE) + "px");
+    doc.addEventListener("click", (e) => {
+      if (!win.matchMedia("(max-width: 720px)").matches) return;
+      if (!e.target.closest || !e.target.closest("g[data-node-id]")) return;
+      // let Archify select the box first, then switch on the downstream trace
+      setTimeout(() => {
+        const btn = doc.getElementById("btn-reach-downstream");
+        if (btn && btn.getAttribute("aria-pressed") !== "true") btn.click();
+      }, 0);
+    });
+  }
 
   function resizeIframeToFit(frame) {
     try {
@@ -7394,6 +7434,7 @@
         st.textContent = EMBED_FIT_CSS;
         doc.head.appendChild(st);
       }
+      wirePhoneTapFlows(frame);
       // Measure once after layout settles — no ResizeObserver feedback loop!
       requestAnimationFrame(() => resizeIframeToFit(frame));
       setTimeout(() => resizeIframeToFit(frame), 250);
