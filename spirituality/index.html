@@ -1,0 +1,2572 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islamic Spirituality (SPR-200) — Complete Interactive Archify Study Guide (29 Diagrams)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --page-bg: #f8fafc;
+    --page-surface: #ffffff;
+    --page-surface-subtle: #f1f5f9;
+    --page-border: #e2e8f0;
+    --page-text: #0f172a;
+    --page-text-muted: #475569;
+    --page-accent: #0f766e;
+    --page-accent-soft: #ccfbf1;
+    --page-cause-bg: #eff6ff;
+    --page-cause-border: #bfdbfe;
+    --page-cause-text: #1e3a8a;
+    --page-ar-bg: #fefce8;
+    --page-ar-border: #fde68a;
+    --page-ar-accent: #92400e;
+    --page-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  [data-theme="dark"] {
+    --page-bg: #0b1120;
+    --page-surface: #111827;
+    --page-surface-subtle: #1e293b;
+    --page-border: #1f2937;
+    --page-text: #f1f5f9;
+    --page-text-muted: #94a3b8;
+    --page-accent: #2dd4bf;
+    --page-accent-soft: rgba(45, 212, 191, 0.14);
+    --page-cause-bg: rgba(30, 58, 138, 0.25);
+    --page-cause-border: rgba(96, 165, 250, 0.35);
+    --page-cause-text: #bfdbfe;
+    --page-ar-bg: rgba(120, 53, 15, 0.18);
+    --page-ar-border: rgba(251, 191, 36, 0.3);
+    --page-ar-accent: #fde68a;
+    --page-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    background: var(--page-bg);
+    color: var(--page-text);
+    line-height: 1.55;
+  }
+
+  .global-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--page-surface);
+    border-bottom: 1px solid var(--page-border);
+    box-shadow: var(--page-shadow);
+  }
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 12px;
+    padding: 9px 18px;
+    border-bottom: 1px solid var(--page-border);
+  }
+  .header-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .header-brand h1 {
+    margin: 0;
+    font-size: 15.5px;
+    font-weight: 750;
+    letter-spacing: -0.015em;
+  }
+  .header-stat {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--page-accent);
+    background: var(--page-accent-soft);
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .header-tools {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .search-wrap { position: relative; }
+  .search-input {
+    width: 205px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--page-border);
+    background: var(--page-surface-subtle);
+    color: var(--page-text);
+    font-size: 12px;
+    outline: none;
+  }
+  .search-input:focus {
+    border-color: var(--page-accent);
+    background: var(--page-surface);
+  }
+  .search-results {
+    display: none;
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    width: 380px;
+    max-height: 360px;
+    overflow-y: auto;
+    background: var(--page-surface);
+    border: 1px solid var(--page-border);
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.18);
+    z-index: 60;
+  }
+  .search-results.open { display: block; }
+  .search-item {
+    display: block;
+    width: 100%;
+    text-align: left;
+    border: none;
+    border-bottom: 1px solid var(--page-border);
+    background: transparent;
+    color: var(--page-text);
+    padding: 9px 12px;
+    cursor: pointer;
+    font-size: 12.5px;
+  }
+  .search-item:last-child { border-bottom: none; }
+  .search-item:hover { background: var(--page-surface-subtle); }
+  .search-item-meta {
+    font-size: 11px;
+    color: var(--page-accent);
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  .search-item-title { font-weight: 600; }
+
+  .btn {
+    appearance: none;
+    border: 1px solid var(--page-border);
+    background: var(--page-surface);
+    color: var(--page-text);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .btn:hover { border-color: var(--page-accent); }
+  .btn.active {
+    background: var(--page-accent);
+    color: #ffffff;
+    border-color: var(--page-accent);
+  }
+  [data-theme="dark"] .btn.active { color: #042f2e; }
+
+  .tabs-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    background: var(--page-surface-subtle);
+  }
+  .chapter-tab {
+    appearance: none;
+    border: 1px solid var(--page-border);
+    background: var(--page-surface);
+    color: var(--page-text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.15s;
+  }
+  .chapter-tab:hover {
+    color: var(--page-text);
+    border-color: var(--page-accent);
+  }
+  .chapter-tab.active {
+    background: var(--page-accent);
+    color: #ffffff;
+    border-color: var(--page-accent);
+  }
+  [data-theme="dark"] .chapter-tab.active { color: #042f2e; }
+  .tab-count {
+    font-size: 10.5px;
+    font-variant-numeric: tabular-nums;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.08);
+  }
+  .chapter-tab.active .tab-count {
+    background: rgba(255, 255, 255, 0.22);
+  }
+
+  .app {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    min-height: calc(100vh - 102px);
+  }
+  body.sidebar-hidden .app { grid-template-columns: 1fr; }
+  body.sidebar-hidden .sidebar { display: none; }
+  body.sidebar-hidden .main { max-width: 1320px; }
+
+  .sidebar {
+    position: sticky;
+    top: 102px;
+    height: calc(100vh - 102px);
+    overflow-y: auto;
+    background: var(--page-surface);
+    border-right: 1px solid var(--page-border);
+    padding: 16px 12px 28px;
+  }
+  .sidebar-heading {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--page-text-muted);
+    padding: 0 8px 8px;
+    border-bottom: 1px solid var(--page-border);
+    margin-bottom: 8px;
+  }
+  .nav-panel { display: none; flex-direction: column; gap: 3px; }
+  .nav-panel.active { display: flex; }
+  .nav-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 7px 9px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--page-text-muted);
+    font-size: 12.5px;
+    line-height: 1.35;
+    transition: background 0.15s, color 0.15s;
+  }
+  .nav-item:hover {
+    background: var(--page-surface-subtle);
+    color: var(--page-text);
+  }
+  .nav-item.active {
+    background: var(--page-accent-soft);
+    color: var(--page-accent);
+    font-weight: 600;
+  }
+  .nav-num {
+    font-variant-numeric: tabular-nums;
+    font-size: 11px;
+    font-weight: 700;
+    opacity: 0.75;
+    padding-top: 1px;
+    flex-shrink: 0;
+  }
+
+  .main {
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 28px 72px;
+  }
+
+  .color-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    background: var(--page-surface);
+    border: 1px solid var(--page-border);
+    border-radius: 10px;
+    padding: 9px 14px;
+    margin-bottom: 20px;
+    font-size: 12px;
+    color: var(--page-text-muted);
+  }
+  .key-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+  }
+
+  .doc-panel { display: none; }
+  .doc-panel.active { display: block; }
+  .doc-banner {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--page-border);
+  }
+  .doc-banner-title {
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: -0.015em;
+  }
+  .doc-banner-meta {
+    font-size: 12.5px;
+    color: var(--page-text-muted);
+    margin-top: 3px;
+  }
+
+  .issue-section {
+    scroll-margin-top: 118px;
+    margin-bottom: 42px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--page-border);
+  }
+  .issue-section:last-child { border-bottom: none; }
+  .issue-header { margin-bottom: 12px; }
+  .issue-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .issue-badge {
+    font-size: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    background: var(--page-accent-soft);
+    color: var(--page-accent);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .issue-title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  .ar-pill {
+    font-family: "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif;
+    font-size: 16px;
+    color: var(--page-text-muted);
+    background: var(--page-surface-subtle);
+    padding: 2px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--page-border);
+  }
+  .root-cause {
+    margin: 0;
+    font-size: 13.5px;
+    background: var(--page-cause-bg);
+    border: 1px solid var(--page-cause-border);
+    color: var(--page-cause-text);
+    padding: 8px 13px;
+    border-radius: 8px;
+  }
+
+  /* Primary Arabic Texts Box */
+  .arabic-box {
+    background: var(--page-ar-bg);
+    border: 1px solid var(--page-ar-border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin-bottom: 14px;
+  }
+  .arabic-box-label {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--page-ar-accent);
+    margin-bottom: 8px;
+  }
+  .arabic-entry {
+    padding: 8px 0;
+    border-top: 1px dashed var(--page-ar-border);
+  }
+  .arabic-entry:first-of-type {
+    border-top: none;
+    padding-top: 2px;
+  }
+  .arabic-entry:last-of-type {
+    padding-bottom: 2px;
+  }
+  .arabic-verse {
+    font-family: "Amiri", "Geeza Pro", "Noto Naskh Arabic", serif;
+    font-size: 21px;
+    line-height: 1.95;
+    color: var(--page-text);
+    text-align: right;
+    margin-bottom: 4px;
+  }
+  .arabic-trans {
+    font-size: 13.5px;
+    font-style: italic;
+    color: var(--page-text);
+    margin-bottom: 2px;
+  }
+  .arabic-cit {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--page-ar-accent);
+  }
+
+  .diagram-card {
+    background: var(--page-surface);
+    border: 1px solid var(--page-border);
+    border-radius: 12px;
+    box-shadow: var(--page-shadow);
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .diagram-card-header {
+    padding: 9px 14px;
+    border-bottom: 1px solid var(--page-border);
+    background: var(--page-surface-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .diagram-card-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--page-text);
+  }
+  .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .hint-pill {
+    font-size: 11px;
+    color: var(--page-text-muted);
+    margin-right: 4px;
+  }
+  .card-btn {
+    appearance: none;
+    text-decoration: none;
+    border: 1px solid var(--page-border);
+    background: var(--page-surface);
+    color: var(--page-text);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.15s;
+  }
+  .card-btn:hover {
+    border-color: var(--page-accent);
+    color: var(--page-accent);
+  }
+  .diagram-frame-wrap {
+    position: relative;
+    width: 100%;
+    background: var(--page-surface-subtle);
+  }
+  .diagram-frame-wrap::before {
+    content: "Loading interactive Archify diagram...";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: var(--page-text-muted);
+    pointer-events: none;
+    z-index: 0;
+  }
+  .archify-frame {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    border: none;
+    background: transparent;
+  }
+
+  .rulings-box {
+    background: var(--page-surface);
+    border: 1px solid var(--page-border);
+    border-radius: 10px;
+    padding: 12px 16px;
+  }
+  .rulings-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+  .rulings-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--page-text-muted);
+  }
+  .reveal-btn {
+    display: none;
+    appearance: none;
+    border: 1px solid var(--page-border);
+    background: var(--page-surface-subtle);
+    color: var(--page-text);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .rulings-list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+    color: var(--page-text);
+    transition: filter 0.2s, opacity 0.2s;
+  }
+  .rulings-list li { margin-bottom: 5px; }
+  .rulings-list li:last-child { margin-bottom: 0; }
+
+  body.self-test .reveal-btn { display: inline-block; }
+  body.self-test .rulings-box[data-revealed="false"] .rulings-list {
+    filter: blur(6px);
+    opacity: 0.35;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  @media (max-width: 960px) {
+    .app { grid-template-columns: 1fr; }
+    .sidebar {
+      position: static;
+      height: auto;
+      border-right: none;
+      border-bottom: 1px solid var(--page-border);
+    }
+    .main { padding: 16px 14px 48px; }
+    .hint-pill { display: none; }
+    .search-input { width: 180px; }
+    .search-results { width: 300px; }
+  }
+</style>
+</head>
+<body class="sidebar-hidden">
+  <header class="global-header">
+    <div class="header-top">
+      <div class="header-brand">
+        <a href="../" class="btn" style="text-decoration:none">&larr; All Courses</a>
+        
+        <h1>Islamic Spirituality (SPR-200) — Interactive Study Guide</h1>
+        <span class="header-stat">11 Sessions &middot; 29 Live Archify Diagrams</span>
+      </div>
+      <div class="header-tools">
+        <div class="search-wrap">
+          <input type="search" class="search-input" id="globalSearch" placeholder="Search all 29 topics..." autocomplete="off">
+          <div class="search-results" id="searchResults"></div>
+        </div>
+        <button type="button" class="btn active" id="sidebarBtn" onclick="toggleSidebar()">Show Sidebar</button>
+        <button type="button" class="btn" id="selfTestBtn" onclick="toggleSelfTest()">Self-Test: Off</button>
+        <button type="button" class="btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+      </div>
+    </div>
+    <div class="tabs-bar" role="tablist" aria-label="Islamic Spirituality Sessions">
+      <button type="button" class="chapter-tab active" data-doc="01-orientation-map-and-zuhd" onclick="selectDoc('01-orientation-map-and-zuhd')"><span class="tab-name">01 · Orientation &amp; Zuhd</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="02-interior-of-worship" onclick="selectDoc('02-interior-of-worship')"><span class="tab-name">02 · Interior of Worship</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="03-hajj-quran-dhikr" onclick="selectDoc('03-hajj-quran-dhikr')"><span class="tab-name">03 · Hajj, Qur&#x27;an &amp; Dhikr</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="04-halal-and-company" onclick="selectDoc('04-halal-and-company')"><span class="tab-name">04 · Halal &amp; Company</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="05-company-with-yourself" onclick="selectDoc('05-company-with-yourself')"><span class="tab-name">05 · Company With Yourself</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="06-correcting-others-and-sunnah" onclick="selectDoc('06-correcting-others-and-sunnah')"><span class="tab-name">06 · Correcting Others &amp; Sunnah</span><span class="tab-count">2</span></button><button type="button" class="chapter-tab" data-doc="07-craving-food-and-talk" onclick="selectDoc('07-craving-food-and-talk')"><span class="tab-name">07 · Craving Food &amp; Talk</span><span class="tab-count">3</span></button><button type="button" class="chapter-tab" data-doc="08-anger-and-envy" onclick="selectDoc('08-anger-and-envy')"><span class="tab-name">08 · Anger &amp; Envy</span><span class="tab-count">2</span></button><button type="button" class="chapter-tab" data-doc="09-love-of-wealth-and-status" onclick="selectDoc('09-love-of-wealth-and-status')"><span class="tab-name">09 · Wealth &amp; Status</span><span class="tab-count">2</span></button><button type="button" class="chapter-tab" data-doc="10-love-of-world-and-pride" onclick="selectDoc('10-love-of-world-and-pride')"><span class="tab-name">10 · Love of World &amp; Pride</span><span class="tab-count">2</span></button><button type="button" class="chapter-tab" data-doc="11-ujb-riya-good-character" onclick="selectDoc('11-ujb-riya-good-character')"><span class="tab-name">11 · Ujb, Riya&#x27; &amp; Character</span><span class="tab-count">3</span></button>
+    </div>
+  </header>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-heading">Topics in Current Session</div>
+      <nav class="nav-panel active" data-doc-nav="01-orientation-map-and-zuhd" aria-label="Topics in Session 1 — Orientation: The Map, and What Zuhd Actually Is"><a class="nav-item" href="#01-orientation-map-and-zuhd__01-tazkiyah-and-map-of-al-arbain" data-target="01-orientation-map-and-zuhd__01-tazkiyah-and-map-of-al-arbain"><span class="nav-num">01</span><span class="nav-label">Tazkiyah &amp; the Four-Part Map of Kitab al-Arba&#x27;in</span></a><a class="nav-item" href="#01-orientation-map-and-zuhd__02-what-zuhd-is-types-and-levels" data-target="01-orientation-map-and-zuhd__02-what-zuhd-is-types-and-levels"><span class="nav-num">02</span><span class="nav-label">What Zuhd Actually Is: Definition, Three Types &amp; Three Levels</span></a><a class="nav-item" href="#01-orientation-map-and-zuhd__03-sunnah-zuhd-vs-excess" data-target="01-orientation-map-and-zuhd__03-sunnah-zuhd-vs-excess"><span class="nav-num">03</span><span class="nav-label">Zuhd as the Sunnah Teaches It vs. Ascetic Excess</span></a></nav><nav class="nav-panel" data-doc-nav="02-interior-of-worship" aria-label="Topics in Session 2 — The Interior of What You Already Perform (Prayer, Zakat, Fasting)"><a class="nav-item" href="#02-interior-of-worship__01-prayer-valid-vs-accepted" data-target="02-interior-of-worship__01-prayer-valid-vs-accepted"><span class="nav-num">01</span><span class="nav-label">Prayer: The Difference Between Valid and Accepted</span></a><a class="nav-item" href="#02-interior-of-worship__02-zakat-and-charity" data-target="02-interior-of-worship__02-zakat-and-charity"><span class="nav-num">02</span><span class="nav-label">Zakat &amp; Charity: Measuring Love &amp; Guarding the Gift</span></a><a class="nav-item" href="#02-interior-of-worship__03-fasting-and-habit" data-target="02-interior-of-worship__03-fasting-and-habit"><span class="nav-num">03</span><span class="nav-label">Fasting: The Hidden Restraint &amp; the Danger of Custom</span></a></nav><nav class="nav-panel" data-doc-nav="03-hajj-quran-dhikr" aria-label="Topics in Session 3 — Hajj, the Qur&#x27;an, and Remembrance in Every State"><a class="nav-item" href="#03-hajj-quran-dhikr__01-hajj-rehearsing-the-return" data-target="03-hajj-quran-dhikr__01-hajj-rehearsing-the-return"><span class="nav-num">01</span><span class="nav-label">Hajj: Pure Servitude &amp; Rehearsing the Return to Allah</span></a><a class="nav-item" href="#03-hajj-quran-dhikr__02-reciting-the-quran" data-target="03-hajj-quran-dhikr__02-reciting-the-quran"><span class="nav-num">02</span><span class="nav-label">Reciting the Qur&#x27;an: Being Addressed &amp; Gathering States</span></a><a class="nav-item" href="#03-hajj-quran-dhikr__03-dhikr-and-ordering-the-day" data-target="03-hajj-quran-dhikr__03-dhikr-and-ordering-the-day"><span class="nav-num">03</span><span class="nav-label">Remembrance in Every State &amp; Ordering the Day (Awrad)</span></a></nav><nav class="nav-panel" data-doc-nav="04-halal-and-company" aria-label="Topics in Session 4 — The Lawful, and the People Around You"><a class="nav-item" href="#04-halal-and-company__01-seeking-the-lawful-and-wara" data-target="04-halal-and-company__01-seeking-the-lawful-and-wara"><span class="nav-num">01</span><span class="nav-label">Seeking the Lawful (Halal), Four Degrees of Wara&#x27; &amp; Rejecting Scrupulosity</span></a><a class="nav-item" href="#04-halal-and-company__02-self-governance-and-rights-of-people" data-target="04-halal-and-company__02-self-governance-and-rights-of-people"><span class="nav-num">02</span><span class="nav-label">Good Company: Governing Yourself, People at Large &amp; Particular Claims</span></a><a class="nav-item" href="#04-halal-and-company__03-brotherhood-for-allah-and-companionship" data-target="04-halal-and-company__03-brotherhood-for-allah-and-companionship"><span class="nav-num">03</span><span class="nav-label">Brotherhood for Allah&#x27;s Sake &amp; Who You Sit With</span></a></nav><nav class="nav-panel" data-doc-nav="05-company-with-yourself" aria-label="Topics in Session 4B — Start With Yourself, Because You Are Already Company"><a class="nav-item" href="#05-company-with-yourself__01-three-forces-within" data-target="05-company-with-yourself__01-three-forces-within"><span class="nav-num">01</span><span class="nav-label">Governing the Self: Reason, Anger &amp; Appetite</span></a><a class="nav-item" href="#05-company-with-yourself__02-three-levels-and-twenty-duties" data-target="05-company-with-yourself__02-three-levels-and-twenty-duties"><span class="nav-num">02</span><span class="nav-label">Three Levels of Companionship &amp; the Rights of Muslims</span></a><a class="nav-item" href="#05-company-with-yourself__03-love-for-allah-and-company" data-target="05-company-with-yourself__03-love-for-allah-and-company"><span class="nav-num">03</span><span class="nav-label">Choosing Brothers: Love for Allah&#x27;s Sake &amp; the Musk-Seller</span></a></nav><nav class="nav-panel" data-doc-nav="06-correcting-others-and-sunnah" aria-label="Topics in Session 5 — Two Principles: Correcting Others, and Following the Sunnah"><a class="nav-item" href="#06-correcting-others-and-sunnah__01-commanding-good-forbidding-wrong" data-target="06-correcting-others-and-sunnah__01-commanding-good-forbidding-wrong"><span class="nav-num">01</span><span class="nav-label">Principle 9: Commanding Good &amp; Forbidding Wrong</span></a><a class="nav-item" href="#06-correcting-others-and-sunnah__02-following-the-sunnah" data-target="06-correcting-others-and-sunnah__02-following-the-sunnah"><span class="nav-num">02</span><span class="nav-label">Principle 10: Following the Sunnah &amp; Its Three Secrets</span></a></nav><nav class="nav-panel" data-doc-nav="07-craving-food-and-talk" aria-label="Topics in Session 6 — Part Three Begins: Craving for Food &amp; Craving to Talk"><a class="nav-item" href="#07-craving-food-and-talk__01-craving-for-food" data-target="07-craving-food-and-talk__01-craving-for-food"><span class="nav-num">01</span><span class="nav-label">Part III &amp; Principle 1: The Craving for Food</span></a><a class="nav-item" href="#07-craving-food-and-talk__02-tongue-lying-and-backbiting" data-target="07-craving-food-and-talk__02-tongue-lying-and-backbiting"><span class="nav-num">02</span><span class="nav-label">Principle 2A: Guarding the Tongue — Idle Talk, Lying &amp; Backbiting</span></a><a class="nav-item" href="#07-craving-food-and-talk__03-dispute-joking-and-praise" data-target="07-craving-food-and-talk__03-dispute-joking-and-praise"><span class="nav-num">03</span><span class="nav-label">Principle 2B: Dispute, Excessive Joking &amp; Dangerous Praise</span></a></nav><nav class="nav-panel" data-doc-nav="08-anger-and-envy" aria-label="Topics in Session 7 — Two Principles: Anger and Envy"><a class="nav-item" href="#08-anger-and-envy__01-anger-training-and-restraint" data-target="08-anger-and-envy__01-anger-training-and-restraint"><span class="nav-num">01</span><span class="nav-label">Principle 3: Anger — Flame of Fire, Training &amp; Restraint</span></a><a class="nav-item" href="#08-anger-and-envy__02-envy-causes-and-two-part-cure" data-target="08-anger-and-envy__02-envy-causes-and-two-part-cure"><span class="nav-num">02</span><span class="nav-label">Principle 4: Envy (Hasad) — Reality, Harms &amp; Two-Part Cure</span></a></nav><nav class="nav-panel" data-doc-nav="09-love-of-wealth-and-status" aria-label="Topics in Session 8 — Two Principles: Stinginess &amp; Love of Wealth, and Love of Status"><a class="nav-item" href="#09-love-of-wealth-and-status__01-stinginess-and-love-of-wealth" data-target="09-love-of-wealth-and-status__01-stinginess-and-love-of-wealth"><span class="nav-num">01</span><span class="nav-label">Stinginess (Bukhl) &amp; the Love of Wealth</span></a><a class="nav-item" href="#09-love-of-wealth-and-status__02-vanity-and-love-of-status" data-target="09-love-of-wealth-and-status__02-vanity-and-love-of-status"><span class="nav-num">02</span><span class="nav-label">Vanity &amp; the Love of Status (Hubb al-Jah)</span></a></nav><nav class="nav-panel" data-doc-nav="10-love-of-world-and-pride" aria-label="Topics in Session 9 — Two Principles: The Love of the World, and Pride"><a class="nav-item" href="#10-love-of-world-and-pride__01-love-of-the-world" data-target="10-love-of-world-and-pride__01-love-of-the-world"><span class="nav-num">01</span><span class="nav-label">The Love of the World (Hubb al-Dunya)</span></a><a class="nav-item" href="#10-love-of-world-and-pride__02-pride-kibr" data-target="10-love-of-world-and-pride__02-pride-kibr"><span class="nav-num">02</span><span class="nav-label">Pride &amp; Arrogance (Kibr)</span></a></nav><nav class="nav-panel" data-doc-nav="11-ujb-riya-good-character" aria-label="Topics in Session 10 — Self-Admiration (Ujb), Showing Off (Riya&#x27;), and Good Character"><a class="nav-item" href="#11-ujb-riya-good-character__01-self-admiration-ujb" data-target="11-ujb-riya-good-character__01-self-admiration-ujb"><span class="nav-num">01</span><span class="nav-label">Self-Admiration (Ujb) &amp; Entitlement (Idlal)</span></a><a class="nav-item" href="#11-ujb-riya-good-character__02-showing-off-riya" data-target="11-ujb-riya-good-character__02-showing-off-riya"><span class="nav-num">02</span><span class="nav-label">Showing Off (Riya&#x27;) &amp; Hidden Shirk</span></a><a class="nav-item" href="#11-ujb-riya-good-character__03-good-character-khuluq" data-target="11-ujb-riya-good-character__03-good-character-khuluq"><span class="nav-num">03</span><span class="nav-label">Closing Section: Good Character (Husn al-Khuluq)</span></a></nav>
+    </aside>
+
+    <main class="main">
+      <div class="color-key" aria-label="Consistent Tazkiyah color key">
+        <span class="key-item"><span class="swatch" style="background:#0891b2"></span>Core Principle / Definition</span>
+        <span class="key-item"><span class="swatch" style="background:#e11d48"></span>Disease / Harm / Root Cause</span>
+        <span class="key-item"><span class="swatch" style="background:#ea580c"></span>Diagnosis / Degrees / Distinction</span>
+        <span class="key-item"><span class="swatch" style="background:#7c3aed"></span>Qur&rsquo;an / Hadith / Scholar Anchor</span>
+        <span class="key-item"><span class="swatch" style="background:#059669"></span>Prescribed Cure (&lsquo;Ilm &amp; &lsquo;Amal) / Virtue</span>
+      </div>
+      
+      <div class="doc-panel active" data-doc-panel="01-orientation-map-and-zuhd">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 1 — Orientation: The Map, and What Zuhd Actually Is</div>
+          <div class="doc-banner-meta">Source: Week 01 - Handout.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="01-orientation-map-and-zuhd__01-tazkiyah-and-map-of-al-arbain">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Tazkiyah &amp; the Four-Part Map of Kitab al-Arba&#x27;in</h2>
+              <span class="ar-pill" dir="rtl">تَزْكِيَةُ النَّفْسِ — كِتَابُ الْأَرْبَعِينَ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Tazkiyah is an ordered discipline with a map, not a passing mood; a vessel must be emptied before it is filled.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">وَنَفْسٍ وَمَا سَوَّاهَا فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا قَدْ أَفْلَحَ مَن زَكَّاهَا وَقَدْ خَابَ مَن دَسَّاهَا</div>
+              <div class="arabic-trans">&ldquo;And [by] the soul and He who proportioned it, and inspired it [with discernment of] its wickedness and its righteousness — he has succeeded who purifies it, and he has failed who instills it [with corruption].&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 91:7–10 (Saheeh International)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Why the Heart Must Be Emptied Before It Is Furnished</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/01-orientation-map-and-zuhd/01-tazkiyah-and-map-of-al-arbain.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/01-orientation-map-and-zuhd/01-tazkiyah-and-map-of-al-arbain.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Why the Heart Must Be Emptied Before It Is Furnished"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Qur'anic Foundation (91:7–10):</strong> The soul was crafted deliberately with both capacities (<em>fujur</em> and <em>taqwa</em>), and ultimate success or failure rests on whether it was purified (<em>zakkaha</em>) or buried in corruption (<em>dassaha</em>).</li>
+            <li><strong>Discipline, Not a Mood:</strong> <em>Tazkiyah</em> is not a seasonal feeling that comes and leaves with Ramadan; it is a structured science with diagnosis, sequence, and treatment set down as carefully as <em>fiqh</em>.</li>
+            <li><strong>Four-Part Architecture of <em>Kitab al-Arba'in</em>:</strong> Imam Abu Hamid al-Ghazali organizes the forty principles into four tens — (1) Belief, (2) Outward Actions, (3) Ten Blameworthy Traits, and (4) Ten Praiseworthy Traits.</li>
+            <li><strong>The Sequence Carries an Argument:</strong> Belief is the ground, outward actions are the instruments working on the heart, Part Three clears the vessel (5 weeks), and only then does Part Four furnish it with virtues (5 weeks).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="01-orientation-map-and-zuhd__02-what-zuhd-is-types-and-levels">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">What Zuhd Actually Is: Definition, Three Types &amp; Three Levels</h2>
+              <span class="ar-pill" dir="rtl">حَقِيقَةُ الزُّهْدِ وَأَقْسَامُهُ وَدَرَجَاتُهُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Zuhd is freeing the heart from attachment to the world despite the ability to possess it — a matter of proportion, not poverty or contempt.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">لَوْ كَانَتِ الدُّنْيَا تَعْدِلُ عِنْدَ اللَّهِ جَنَاحَ بَعُوضَةٍ مَا سَقَى كَافِرًا مِنْهَا شَرْبَةَ مَاءٍ</div>
+              <div class="arabic-trans">&ldquo;If the world to Allah was equal to a mosquito&#x27;s wing, then He would not allow the disbeliever to have a sip of water from it.&rdquo;</div>
+              <div class="arabic-cit">Jami&#x27; at-Tirmidhi 2320 (same chapter as Sunan Ibn Majah 4110, graded Hasan by Darussalam)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Sizing the World Correctly — Heart vs. Hand, Types &amp; Levels</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/01-orientation-map-and-zuhd/02-what-zuhd-is-types-and-levels.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/01-orientation-map-and-zuhd/02-what-zuhd-is-types-and-levels.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Sizing the World Correctly — Heart vs. Hand, Types &amp; Levels"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Heart, Not Hand (Ibn Rajab al-Hanbali):</strong> <em>Zuhd</em> is freeing the heart from worldly distractions to seek Allah, His knowledge, and His nearness (<em>Jami' al-'Ulum wa'l-Hikam</em> 2:198); two people can own identical wealth and only one be a <em>zahid</em>.</li>
+            <li><strong>Voluntary Withdrawal With Ability (Imam Abu Hamid al-Ghazali):</strong> Leaving what one lacks the means to acquire is poverty, not <em>zuhd</em>; true <em>zuhd</em> requires the ability to take the world yet choosing not to attach to it.</li>
+            <li><strong>Proportion, Not Contempt (Tirmidhi 2320):</strong> The world is real and given by Allah to be used, yet its worth beside Allah is less than a mosquito's wing — simply too small for what a human heart is worth.</li>
+            <li><strong>Three Types by What Is Left:</strong> (1) <em>Obligatory</em> — leaving the unlawful (the floor); (2) <em>Recommended</em> — leaving the disliked, then superfluous lawful, then fascination with desires; (3) <em>Travelers to Allah</em> — clearing the world from the heart, then leaving the self (the hardest).</li>
+            <li><strong>Three Levels (Ibn Qudamah):</strong> (1) <em>Mutazahhid</em> (forces himself while still wanting the world — real and honorable); (2) Willing trader (still deficient because he counts the trade); (3) Complete <em>zahid</em> (forgets even his renunciation, like throwing a scrap of bread to a dog at the king's door).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="01-orientation-map-and-zuhd__03-sunnah-zuhd-vs-excess">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Zuhd as the Sunnah Teaches It vs. Ascetic Excess</h2>
+              <span class="ar-pill" dir="rtl">الزُّهْدُ النَّبَوِيُّ وَرَدُّ التَّشَدُّدِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: The Sunnah never measures zuhd by bodily severity or withdrawing from lawful life; it demands sustainable moderation and fulfilling every right.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">رَدَّ رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى عُثْمَانَ بْنِ مَظْعُونٍ التَّبَتُّلَ، وَلَوْ أَذِنَ لَهُ لاَخْتَصَيْنَا</div>
+              <div class="arabic-trans">&ldquo;Allah&#x27;s Messenger (peace be upon him) forbade &#x27;Uthman ibn Maz&#x27;un to abstain from marrying (and other pleasures) and if he had allowed him, we would have gotten ourselves castrated.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 5073 &amp; Sahih Muslim 1402 (from Sa&#x27;d ibn Abi Waqqas)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">لاَ، حُلُّوهُ، لِيُصَلِّ أَحَدُكُمْ نَشَاطَهُ، فَإِذَا فَتَرَ فَلْيَقْعُدْ</div>
+              <div class="arabic-trans">&ldquo;Once the Prophet (peace be upon him) entered the Mosque and saw a rope hanging in between its two pillars... The people said, &#x27;This rope is for Zaynab who, when she feels tired, holds it (to keep standing for the prayer.)&#x27; The Prophet (peace be upon him) said, &#x27;Don&#x27;t use it. Remove the rope. You should pray as long as you feel active, and when you get tired, sit down.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1150 (from Anas ibn Malik)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">أَلَمْ أُخْبَرْ أَنَّكَ تَقُومُ اللَّيْلَ وَتَصُومُ النَّهَارَ &quot; قُلْتُ إِنِّي أَفْعَلُ ذَلِكَ. قَالَ &quot; فَإِنَّكَ إِذَا فَعَلْتَ ذَلِكَ هَجَمَتْ عَيْنُكَ وَنَفِهَتْ نَفْسُكَ، وَإِنَّ لِنَفْسِكَ حَقٌّ، وَلأَهْلِكَ حَقٌّ، فَصُمْ وَأَفْطِرْ، وَقُمْ وَنَمْ</div>
+              <div class="arabic-trans">&ldquo;Once Allah&#x27;s Messenger (peace be upon him) said to me, &#x27;I have been informed that you offer Salat (prayer) all the night and observe Saum (fast) during the day.&#x27; I said, &#x27;(Yes) I do so.&#x27; He said, &#x27;If you do so, your eye sight will become weak and you will become weak. No doubt, your body has right on you, and your family has right on you, so observe Saum (for some days) and do not observe it (for some days), offer Salat (for sometime) and then sleep.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1153 &amp; 3419 (from &#x27;Abdullah ibn &#x27;Amr)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي</div>
+              <div class="arabic-trans">&ldquo;By Allah, I am more submissive to Allah and more afraid of Him than you; yet I fast and break my fast, I do sleep and I also marry women. So he who does not follow my tradition in religion, is not from me (not one of my followers).&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 5063 (from Anas ibn Malik)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">سَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يُدْخِلَ أَحَدَكُمْ عَمَلُهُ الْجَنَّةَ، وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ، وَإِنْ قَلَّ</div>
+              <div class="arabic-trans">&ldquo;Do good deeds properly, sincerely and moderately and know that your deeds will not make you enter Paradise, and that the most beloved deed to Allah is the most regular and constant even if it were little.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 6464 &amp; Sahih Muslim 2818 (from &#x27;A&#x27;ishah)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Four Prophetic Corrections Closing the Road to Harsh Severity</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/01-orientation-map-and-zuhd/03-sunnah-zuhd-vs-excess.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/01-orientation-map-and-zuhd/03-sunnah-zuhd-vs-excess.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Four Prophetic Corrections Closing the Road to Harsh Severity"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Temptation to Prove Zuhd on the Body:</strong> Because <em>zuhd</em> is invisible in the heart, people are tempted to prove it through harsh physical deprivation — a path the Sunnah closes decisively.</li>
+            <li><strong>Four Prophetic Rejections of Excess:</strong> None of the four Companions did anything forbidden; each took a good act past its limit — celibacy ('Uthman ibn Maz'un), Zaynab's rope in prayer, 'Abdullah ibn 'Amr's nonstop fasting/vigil, and the three men outbidding the Prophet's own practice — and every one was stopped.</li>
+            <li><strong>Standing Claims on You:</strong> Islam grants your body and your family binding rights over you; spiritual striving never cancels marriage, rest, or human obligations.</li>
+            <li><strong>Governing Prophetic Rule (Bukhari 6464):</strong> Aim straight, draw near moderately (<em>saddidu wa qaribu</em>), rely on Allah's mercy rather than deeds alone, and prioritize the most consistent deed even when small.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="02-interior-of-worship">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 2 — The Interior of What You Already Perform (Prayer, Zakat, Fasting)</div>
+          <div class="doc-banner-meta">Source: Week 02.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="02-interior-of-worship__01-prayer-valid-vs-accepted">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Prayer: The Difference Between Valid and Accepted</h2>
+              <span class="ar-pill" dir="rtl">الصَّلَاةُ بَيْنَ الصِّحَّةِ وَالْخُشُوعِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: A prayer can pass juristic validity yet be presented like a lifeless body; nothing is recorded for a servant except what his heart was conscious of.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">قَدْ أَفْلَحَ الْمُؤْمِنُونَ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ</div>
+              <div class="arabic-trans">&ldquo;Certainly will the believers have succeeded: They who are during their prayer humbly intent.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 23:1–2 (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">إِذَا قُمْتَ إِلَى الصَّلَاةِ فَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا، وَافْعَلْ ذَلِكَ فِي صَلَاتِكَ كُلِّهَا</div>
+              <div class="arabic-trans">&ldquo;When you stand for Prayer say Takbir and then recite from the Holy Qur&#x27;an (of what you know by heart) and then bow till you feel at ease. Then raise your head and stand up straight, then prostrate till you feel at ease during your prostration, then sit with calmness till you feel at ease (do not hurry) and do the same in all your prayers.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 757 (from Abu Hurayrah)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">إِنَّ الرَّجُلَ لَيَنْصَرِفُ وَمَا كُتِبَ لَهُ إِلَّا عُشْرُ صَلَاتِهِ تُسْعُهَا ثُمُنُهَا سُبُعُهَا سُدُسُهَا خُمُسُهَا رُبُعُهَا ثُلُثُهَا نِصْفُهَا</div>
+              <div class="arabic-trans">&ldquo;A man returns after saying his prayer while a tenth part of his prayer, or a ninth part, or an eighth part, or a seventh part, or a sixth part, or a fifth part, or a third part, or half of it, is recorded for him.&rdquo;</div>
+              <div class="arabic-cit">Sunan Abi Dawud 796 (from &#x27;Ammar ibn Yasir; graded Hasan by al-Albani)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: From Juristic Validity to Living Presence of Heart (Khushu&#x27;)</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/02-interior-of-worship/01-prayer-valid-vs-accepted.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/02-interior-of-worship/01-prayer-valid-vs-accepted.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: From Juristic Validity to Living Presence of Heart (Khushu&#x27;)"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Not Whether, But How (Qur'an 23:1–2 & 20:14):</strong> Prayer is intimate conversation (<em>munajat</em>) with Allah; the Qur'an ties success not merely to praying, but to humble presence (<em>khushu'</em>) inside it.</li>
+            <li><strong>Three Guards of Prayer (Imam Abu Hamid al-Ghazali):</strong> (1) <em>Purity</em> (garment & body are husks; heart is the kernel — if <em>wudu'</em> yields no clarity, worldly grime has dulled the heart and polishing it becomes urgent); (2) <em>Sunan</em> (like medicine beneficial even without full analysis); (3) <em>Spirit</em> (intention, sincerity, and presence).</li>
+            <li><strong>Living Creature Anatomy vs. Juristic Validity:</strong> Pillars are principal limbs, <em>sunan</em> completing limbs, recitations the eyes/ears, and understanding with presence the sight/hearing. A jurist calling a stripped prayer 'valid' is like a physician saying an amputated body is 'alive' — true, yet not the standard for a gift presented to the King.</li>
+            <li><strong>Two Prophetic Measures:</strong> Bukhari 757 enforces outward composure (<em>tuma'ninah</em>) for validity, while Abu Dawud 796 measures inward acceptance (only a tenth, ninth, up to half recorded according to consciousness).</li>
+            <li><strong>Realistic Cure for Shortfall:</strong> Because sustained presence is difficult, Imam Abu Hamid al-Ghazali prescribes voluntary prayers (<em>nawafil</em>) as menders of obligatory gaps — increasing them in proportion to heedlessness.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="02-interior-of-worship__02-zakat-and-charity">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Zakat &amp; Charity: Measuring Love &amp; Guarding the Gift</h2>
+              <span class="ar-pill" dir="rtl">الزَّكَاةُ وَالصَّدَقَةُ وَآفَاتُ الْعَطَاءِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Giving is a diagnostic test of what the heart loves most; stopping at bare obligation marks miserliness, while showing off feeds a worse disease.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَّثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنبُلَةٍ مِائَةُ حَبَّةٍ ۗ وَاللَّهُ يُضَاعِفُ لِمَن يَشَاءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ</div>
+              <div class="arabic-trans">&ldquo;The example of those who spend their wealth in the way of Allah is like a seed [of grain] which grows seven spikes; in each spike is a hundred grains. And Allah multiplies [His reward] for whom He wills. And Allah is all-Encompassing and Knowing.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 2:261 (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ</div>
+              <div class="arabic-trans">&ldquo;Save yourself from Hell-fire even by giving half a date-fruit in charity.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1417 (from &#x27;Adi ibn Hatim)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ إِلَّا مَلَكَانِ يَنْزِلَانِ فَيَقُولُ أَحَدُهُمَا اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَيَقُولُ الآخَرُ اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا</div>
+              <div class="arabic-trans">&ldquo;Every day two angels come down from Heaven and one of them says, &#x27;O Allah! Compensate every person who spends in Your Cause,&#x27; and the other (angel) says, &#x27;O Allah! Destroy every miser.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1442 (from Abu Hurayrah)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Three Ranks of Givers, Scorpion vs. Snake, and Daily Angels</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/02-interior-of-worship/02-zakat-and-charity.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/02-interior-of-worship/02-zakat-and-charity.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Three Ranks of Givers, Scorpion vs. Snake, and Daily Angels"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Diagnostic Purpose of Giving:</strong> Beyond aiding the poor, spending tests the claim of loving Allah — a beloved thing (wealth) is only surrendered for something more beloved (Qur'an 2:261).</li>
+            <li><strong>Three Ranks of Givers (Imam Abu Hamid al-Ghazali):</strong> (1) <em>Strong</em> — gave everything like Abu Bakr (or half like 'Umar); (2) <em>Middling</em> — holds wealth ready for needs and gives past the obligatory; (3) <em>Weak</em> — pays exact zakat only, which is the 'boundary of the miserly' (Qur'an 47:37).</li>
+            <li><strong>Passing Beyond the Bare Minimum:</strong> Even those with little are never excused — give beyond obligation even a piece of bread or half a date (Bukhari 1417), or give non-monetary charity (a good word, intercession, visiting the sick).</li>
+            <li><strong>Two Inward Guards — Secrecy & No Reproach:</strong> Miserliness is a scorpion and ostentation (<em>riya'</em>) is a snake; giving to be seen feeds the scorpion to the snake. Reproach (<em>mann</em>) shows when you expect thanks or find the recipient's fault harder to forgive.</li>
+            <li><strong>No Neutral Category (Bukhari 1442):</strong> Every morning two angels pray either for the spender's replacement or the miser's ruin — withholding is never spiritually neutral.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="02-interior-of-worship__03-fasting-and-habit">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Fasting: The Hidden Restraint &amp; the Danger of Custom</h2>
+              <span class="ar-pill" dir="rtl">دَرَجَاتُ الصِّيَامِ وَآفَةُ الْعَادَةِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Prayer restrains, charity releases, and fasting withholds — yet any worship reduced to autopilot custom loses its medicinal impact on the heart.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">رُبَّ صَائِمٍ لَيْسَ لَهُ مِنْ صِيَامِهِ إِلَّا الْجُوعُ. وَرُبَّ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ</div>
+              <div class="arabic-trans">&ldquo;There are people who fast and get nothing from their fast except hunger, and there are those who pray and get nothing from their prayer but a sleepless night.&rdquo;</div>
+              <div class="arabic-cit">Sunan Ibn Majah 1690 (from Abu Hurayrah; graded Hasan by Darussalam)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ</div>
+              <div class="arabic-trans">&ldquo;Whoever does not give up forged speech and evil actions, Allah is not in need of his leaving his food and drink (i.e. Allah will not accept his fasting).&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1903 (from Abu Hurayrah)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Why Fasting Is Uniquely Allah&#x27;s, Its Three Grades, and Breaking Custom</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/02-interior-of-worship/03-fasting-and-habit.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/02-interior-of-worship/03-fasting-and-habit.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Why Fasting Is Uniquely Allah&#x27;s, Its Three Grades, and Breaking Custom"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Why Fasting Is Uniquely Allah's:</strong> Unlike prayer or charity, fasting has no outward show (pure hidden restraint unseen except by Allah), and hunger directly breaks the appetites through which Shaytan operates.</li>
+            <li><strong>Three Grades of Fasting (Imam Abu Hamid al-Ghazali):</strong> (1) <em>Generality</em> — stomach only while limbs roam ('content with the name'); (2) <em>The Few</em> — guarding tongue, eyes, and limbs; (3) <em>Elect of the Elect</em> — guarding the heart itself from distracting thoughts in remembrance of Allah.</li>
+            <li><strong>The Hinge of the Whole Session (Ibn Majah 1690 & Bukhari 1903):</strong> An empty fast yields only hunger and an empty night prayer only sleeplessness; Allah has no need of leaving food when forged speech and evil acts remain.</li>
+            <li><strong>Why Habit Blunts Worship (Fast of Dawud):</strong> Alternate-day fasting beats perpetual fasting because perpetual acts turn into custom (<em>'adah</em>) — just as medicine taken out of habit stops working when illness arrives.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="03-hajj-quran-dhikr">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 3 — Hajj, the Qur&#x27;an, and Remembrance in Every State</div>
+          <div class="doc-banner-meta">Source: Week 03.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="03-hajj-quran-dhikr__01-hajj-rehearsing-the-return">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Hajj: Pure Servitude &amp; Rehearsing the Return to Allah</h2>
+              <span class="ar-pill" dir="rtl">الْحَجُّ — الْعُبُودِيَّةُ الْمَحْضَةُ وَسَفَرُ الْآخِرَةِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: A pilgrim rehearses his own death, shroud, grave, and Resurrection — and returns sinless as the day his mother bore him.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ</div>
+              <div class="arabic-trans">&ldquo;Whoever performs Hajj for Allah&#x27;s pleasure and does not have sexual relations with his wife, and does not do evil or sins then he will return (after Hajj free from all sins) as if he were born anew.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 1521 (from Abu Hurayrah)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Road Manners, Pure Servitude, and Reading Every Rite as the Hereafter</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/03-hajj-quran-dhikr/01-hajj-rehearsing-the-return.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/03-hajj-quran-dhikr/01-hajj-rehearsing-the-return.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Road Manners, Pure Servitude, and Reading Every Rite as the Hereafter"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Seven Manners for the Road (Imam Abu Hamid al-Ghazali):</strong> Righteous companion & lawful provision (which illuminates the heart), emptied hand free of worldly worry, generosity & gentle speech, tongue kept to dhikr, plain dusty appearance, sparing the mount, and contentment with expenses as a sign of acceptance.</li>
+            <li><strong>Secret of Pure Servitude (<em>'Ubudiyyah</em>):</strong> Hajj is the monasticism of this <em>ummah</em>; its rites deliberately transcend natural appetite and intellect so the pilgrim obeys solely because Allah commanded.</li>
+            <li><strong>Rehearsal of the Hereafter:</strong> Farewell to family = death throes; leaving home = leaving <em>dunya</em>; mount = bier; two cloths of <em>ihram</em> = shroud; wilderness before <em>miqat</em> = <em>barzakh</em>; terrors & isolation = grave; <em>talbiyah</em> = answering the unavoidable Call.</li>
+            <li><strong>Rebirth Through Rehearsing Death (Bukhari 1521):</strong> Performing Hajj purely for Allah without indecency or sin returns the pilgrim newborn — an interior fruit unreachable by mechanical rite completion.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="03-hajj-quran-dhikr__02-reciting-the-quran">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Reciting the Qur&#x27;an: Being Addressed &amp; Gathering States</h2>
+              <span class="ar-pill" dir="rtl">تِلَاوَةُ الْقُرْآنِ — التَّدَبُّرُ وَجَمْعُ الْأَحْوَالِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: You are not examining a text — you are the one being addressed by Allah; one pondered verse outweighs hasty completions.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ وَهُوَ حَافِظٌ لَهُ مَعَ السَّفَرَةِ الْكِرَامِ الْبَرَرَةِ، وَمَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ وَهُوَ يَتَعَاهَدُهُ وَهُوَ عَلَيْهِ شَدِيدٌ، فَلَهُ أَجْرَانِ</div>
+              <div class="arabic-trans">&ldquo;Such a person as recites the Qur&#x27;an and masters it by heart, will be with the noble righteous scribes (in Heaven). And such a person who exerts himself to learn the Qur&#x27;an by heart, and recites it with great difficulty, will have a double reward.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 4937 (from &#x27;A&#x27;ishah)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Outward Reverence, Rejecting Speed, Pondering &amp; Taking On Each Verse&#x27;s State</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/03-hajj-quran-dhikr/02-reciting-the-quran.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/03-hajj-quran-dhikr/02-reciting-the-quran.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Outward Reverence, Rejecting Speed, Pondering &amp; Taking On Each Verse&#x27;s State"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Three Outward Manners:</strong> (1) <em>Reverent posture</em> — pure, facing <em>qiblah</em>, not reclining, slow letter-by-letter (the heart will not hold reverence while the body refuses its posture); (2) <em>Night & prayer</em> (heart is emptier and purer); (3) <em>Measured pace</em> — most: every 3 days; balanced: weekly; least: monthly; daily completion is discouraged.</li>
+            <li><strong>Refuting 'More Must Be Better':</strong> Imam Abu Hamid al-Ghazali warns that reasoning 'more good is always better' is like assuming extra medicine cures faster when excess medicine kills; Ibn 'Abbas preferred pondering <em>az-Zalzalah</em> and <em>al-Qari'ah</em> over rushing <em>al-Baqarah</em>.</li>
+            <li><strong>Every Striving Reciter Honored (Bukhari 4937):</strong> The master of the Qur'an ranks with the noble righteous scribes, while the one who struggles and perseveres earns a double reward.</li>
+            <li><strong>Pondering & Repeating Heedless Lines:</strong> Repeat any verse your tongue ran past while absent and do not count it; one verse pondered all night surpasses two hurried completions.</li>
+            <li><strong>Gathering States (<em>Ahwal</em>), Not Just Lights:</strong> Become characterized by every verse — expand at mercy, shrink at warning, lower your voice at falsehood ascribed to Allah — until tears, voice, and skin give every limb its share of the Qur'an.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="03-hajj-quran-dhikr__03-dhikr-and-ordering-the-day">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Remembrance in Every State &amp; Ordering the Day (Awrad)</h2>
+              <span class="ar-pill" dir="rtl">الذِّكْرُ فِي كُلِّ حَالٍ وَتَرْتِيبُ الْأَوْرَادِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Remembrance is not an appointment inside your day; it is the condition your day is lived in — hand for work, tongue for people, heart for the Real.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ</div>
+              <div class="arabic-trans">&ldquo;So remember Me; I will remember you. And be grateful to Me and do not deny Me.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 2:152 (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">أَلَا أُنَبِّئُكُمْ بِخَيْرِ أَعْمَالِكُمْ وَأَزْكَاهَا عِنْدَ مَلِيكِكُمْ وَأَرْفَعِهَا فِي دَرَجَاتِكُمْ وَخَيْرٌ لَكُمْ مِنْ إِنْفَاقِ الذَّهَبِ وَالْوَرِقِ وَخَيْرٌ لَكُمْ مِنْ أَنْ تَلْقَوْا عَدُوَّكُمْ فَتَضْرِبُوا أَعْنَاقَهُمْ وَيَضْرِبُوا أَعْنَاقَكُمْ &quot; . قَالُوا بَلَى . قَالَ &quot; ذِكْرُ اللَّهِ تَعَالَى</div>
+              <div class="arabic-trans">&ldquo;Should I not inform you of the best of your deeds, and the purest of them with your Master, and the highest of them in your ranks, and what is better for you than spending gold and silver, and better for you than meeting your enemy and striking their necks, and they strike your necks? They said: Of course. He said, &#x27;The remembrance of Allah [Most High].&#x27;&rdquo;</div>
+              <div class="arabic-cit">Jami&#x27; at-Tirmidhi 3377 (from Abu Darda&#x27;; graded Hasan by Darussalam)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ مَثَلُ الْحَيِّ وَالْمَيِّتِ</div>
+              <div class="arabic-trans">&ldquo;The example of the one who celebrates the Praises of his Lord (Allah) in comparison to the one who does not celebrate the Praises of his Lord, is that of a living creature compared to a dead one.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 6407 (from Abu Musa)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Three Husks &amp; a Kernel of Dhikr, Daily Awrad, and Working With a Present Heart</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/03-hajj-quran-dhikr/03-dhikr-and-ordering-the-day.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/03-hajj-quran-dhikr/03-dhikr-and-ordering-the-day.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Three Husks &amp; a Kernel of Dhikr, Daily Awrad, and Working With a Present Heart"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Unbounded Act (Qur'an 2:152, 73:8, 13:28 & Tirmidhi 3377):</strong> Hajj has a season and recitation has an hour, but <em>dhikr</em> has no boundary; it surpasses spending gold/silver and combat, assures hearts, and separates the living from the dead (Bukhari 6407).</li>
+            <li><strong>Three Husks and a Kernel (Imam Abu Hamid al-Ghazali):</strong> (1) Tongue alone while heart wanders; (2) Heart held present with effort; (3) Dhikr takes root so turning away costs effort; (4) <em>Kernel</em> — the One remembered fills the heart so completely that watching one's own dhikr would be a veil.</li>
+            <li><strong>Ordering Daily <em>Awrad</em> Preserves Vigor:</strong> Rotating distinct acts across four periods (waking–sunrise combining dhikr/du'a/recitation/reflection; sunrise–midday; midday–sunset; sunset–'isha') prevents worship from dulling into habit.</li>
+            <li><strong>Teaching, Serving & Earning Lawfully:</strong> For teachers, students, public servants, or breadwinners, fulfilling those duties by day outweighs voluntary bodily worship — provided the heart stays anchored in Allah (Abu'l-Hasan al-Jurjani: hand for work, tongue for people, heart for the Real).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="04-halal-and-company">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 4 — The Lawful, and the People Around You</div>
+          <div class="doc-banner-meta">Source: Week 04.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="04-halal-and-company__01-seeking-the-lawful-and-wara">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Seeking the Lawful (Halal), Four Degrees of Wara&#x27; &amp; Rejecting Scrupulosity</h2>
+              <span class="ar-pill" dir="rtl">طَلَبُ الْحَلَالِ وَدَرَجَاتُ الْوَرَعِ وَذَمُّ الْوَسْوَسَةِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Lawful sustenance is the condition of the heart&#x27;s receptivity to light; secure the jurist&#x27;s standard, refuse legal tricks and what agitates your chest, and reject destructive scrupulosity.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">يَا أَيُّهَا الرُّسُلُ كُلُوا مِنَ الطَّيِّبَاتِ وَاعْمَلُوا صَالِحًا ۖ إِنِّي بِمَا تَعْمَلُونَ عَلِيمٌ</div>
+              <div class="arabic-trans">&ldquo;[Allah said], &#x27;O messengers, eat from the good foods and work righteousness. Indeed I, of what you do, am Knowing.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 23:51 (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ، وَبَيْنَهُمَا مُشَبَّهَاتٌ لَا يَعْلَمُهَا كَثِيرٌ مِنَ النَّاسِ، فَمَنِ اتَّقَى الْمُشَبَّهَاتِ اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ، وَمَنْ وَقَعَ فِي الشُّبُهَاتِ كَرَاعٍ يَرْعَى حَوْلَ الْحِمَى، يُوشِكُ أَنْ يُوَاقِعَهُ. أَلَا وَإِنَّ لِكُلِّ مَلِكٍ حِمًى، أَلَا إِنَّ حِمَى اللَّهِ فِي أَرْضِهِ مَحَارِمُهُ، أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ. أَلَا وَهِيَ الْقَلْبُ</div>
+              <div class="arabic-trans">&ldquo;Both legal and illegal things are evident but in between them there are doubtful (suspicious) things and most of the people have no knowledge about them. So whoever saves himself from these suspicious things saves his religion and his honor... Beware! There is a piece of flesh in the body if it becomes good (reformed) the whole body becomes good but if it gets spoilt the whole body gets spoilt and that is the heart.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 52 (from al-Nu&#x27;man ibn Bashir)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ</div>
+              <div class="arabic-trans">&ldquo;Virtue is a kind disposition and vice is what rankles in your heart and that you disapprove that people should come to know of it.&rdquo;</div>
+              <div class="arabic-cit">Sahih Muslim 2553a (from al-Nawwas ibn Sam&#x27;an)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: How Halal Illuminates the Heart, Degrees of Caution, Two Additions &amp; Guardrail</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/04-halal-and-company/01-seeking-the-lawful-and-wara.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/04-halal-and-company/01-seeking-the-lawful-and-wara.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: How Halal Illuminates the Heart, Degrees of Caution, Two Additions &amp; Guardrail"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Condition of an Organ (Qur'an 23:51 & Bukhari 52):</strong> Wholesome lawful food purifies and illuminates the heart for <em>ma'rifah</em> while the unlawful darkens it — which is why eating good things is paired directly with righteous deeds, and the hadith of clear halal/haram/doubtful ends at the heart.</li>
+            <li><strong>Four Degrees of <em>Wara'</em> (Imam Abu Hamid al-Ghazali):</strong> (1) <em>Upright</em> (jurists' fatwa); (2) <em>Righteous</em> (leaving doubt even where a mufti permits, Tirmidhi 2518); (3) <em>Certain</em> (leaving harmless things fearing haram); (4) <em>Siddiqun</em> (taking only what aids obedience). Secure Degree 1 first — Degrees 3 & 4 are 'not your nest.'</li>
+            <li><strong>Two Crucial Additions Beyond Fatwa:</strong> (1) Reject legal tricks (<em>hiyal</em>) — dodging zakat obeys stinginess, and pressuring a wife to waive her dower or shaming someone in a crowd is extortion via the 'whip of shame'; (2) Consult your heart after fatwa (Muslim 2553a), as illumination and darkening follow what your heart settles on.</li>
+            <li><strong>Severe Guardrail Against Scrupulosity (<em>Waswasah</em>):</strong> The hair-splitters are ruined (Muslim 2670); eat from unknown and righteous people (scruple with the righteous is sinful harm), avoid known oppressors/usurers, and with mixed wealth apply 'Abdullah ibn al-Mubarak's rule: avoid only if their dealings are exclusively corrupt.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="04-halal-and-company__02-self-governance-and-rights-of-people">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Good Company: Governing Yourself, People at Large &amp; Particular Claims</h2>
+              <span class="ar-pill" dir="rtl">صُحْبَةُ النَّفْسِ وَحُقُوقُ الْعَامَّةِ وَالْخَاصَّةِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: All creation are fellow travelers on one ship; good companionship starts by governing your own inner crowd and extends through three rising rungs to neighbors, kin, employees, and spouse.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ</div>
+              <div class="arabic-trans">&ldquo;A Muslim is the one who avoids harming Muslims with his tongue and hands. And a Muhajir (emigrant) is the one who gives up (abandons) all what Allah has forbidden.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 10 (from &#x27;Abdullah ibn &#x27;Amr)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Inner Justice (King, Horse &amp; Dog), Three Social Rungs &amp; Close Claims</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/04-halal-and-company/02-self-governance-and-rights-of-people.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/04-halal-and-company/02-self-governance-and-rights-of-people.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Inner Justice (King, Horse &amp; Dog), Three Social Rungs &amp; Close Claims"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>State 1 — You Alone Are Already a Crowd:</strong> Within you sit appetite (horse), anger (dog), and intellect (king). Justice puts each in its place — not suppressing them or enslaving the king to the dog, but balancing horse and hound under the intellect like a skilled hunter.</li>
+            <li><strong>State 2 — People at Large (Three Rungs):</strong> (1) <em>Floor</em> — withhold harm of tongue and hand (Bukhari 10); (2) <em>Benefit them</em> (relieving distress, Muslim 2699a); (3) <em>Siddiqun</em> — bear their harm and still return good (Qur'an 3:134).</li>
+            <li><strong>Summary of Twenty Social Duties:</strong> Treat people as you love to be treated — humility, open face, reconciling disputes, covering faults, rejecting tale-bearing, defending the absent, and sitting often with the poor.</li>
+            <li><strong>State 3 — Particular Claims:</strong> <em>Neighbor</em> (Bukhari 6018: don't block his air, share fruit or carry it quietly, share cooking pot scent); <em>Kin</em> (<em>rahim</em> derived from <em>ar-Rahman</em>); <em>Employees</em> (shared standard, forgive 70×/day); <em>Wife</em> (highest claim: cheerful, playful companionship, Tirmidhi 3895).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="04-halal-and-company__03-brotherhood-for-allah-and-companionship">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Brotherhood for Allah&#x27;s Sake &amp; Who You Sit With</h2>
+              <span class="ar-pill" dir="rtl">الْأُخُوَّةُ فِي اللَّهِ وَأَثَرُ الْجَلِيسِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: What enters the heart through company does not wait for permission; sitting is already the transaction — choose brothers for Allah and guard your religion from heedless sittings.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">إِنَّ اللَّهَ يَقُولُ يَوْمَ الْقِيَامَةِ أَيْنَ الْمُتَحَابُّونَ بِجَلَالِي الْيَوْمَ أُظِلُّهُمْ فِي ظِلِّي يَوْمَ لَا ظِلَّ إِلَّا ظِلِّي</div>
+              <div class="arabic-trans">&ldquo;Verily, Allah would say on the Day of Resurrection: Where are those who have mutual love for My Glory&#x27;s sake? Today I shall shelter them in My shadow when there is no other shadow but the shadow of Mine.&rdquo;</div>
+              <div class="arabic-cit">Sahih Muslim 2566 (from Abu Hurayrah)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ، فَحَامِلُ الْمِسْكِ إِمَّا أَنْ يُحْذِيَكَ، وَإِمَّا أَنْ تَبْتَاعَ مِنْهُ، وَإِمَّا أَنْ تَجِدَ مِنْهُ رِيحًا طَيِّبَةً، وَنَافِخُ الْكِيرِ إِمَّا أَنْ يُحْرِقَ ثِيَابَكَ، وَإِمَّا أَنْ تَجِدَ رِيحًا خَبِيثَةً</div>
+              <div class="arabic-trans">&ldquo;The example of a good pious companion and an evil one is that of a person carrying musk and another blowing a pair of bellows. The one who is carrying musk will either give you some perfume as a present, or you will buy some from him, or you will get a good smell from him, but the one who is blowing a pair of bellows will either burn your clothes or you will get a bad smell from him.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 5534 (from Abu Musa al-Ash&#x27;ari)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Two Grades of Love in Allah &amp; Why Sitting Itself Is the Transaction</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/04-halal-and-company/03-brotherhood-for-allah-and-companionship.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/04-halal-and-company/03-brotherhood-for-allah-and-companionship.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Two Grades of Love in Allah &amp; Why Sitting Itself Is the Transaction"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>The Searching Question (Muslim 2566):</strong> Renunciation can bring your own rest and devotion your own honor; loving a friend and opposing an enemy purely for Allah's Glory is the selfless proof of faith rewarded with Allah's shade on Judgment Day.</li>
+            <li><strong>Two Grades of Love in Allah (Imam Abu Hamid al-Ghazali):</strong> (1) Loving someone for what advances your Hereafter (teacher, student, helper); (2) <em>Higher</em> — loving him solely because he loves Allah and is loved by Allah, with zero personal return (strong love overflows to all linked to the Beloved).</li>
+            <li><strong>Sitting Is Already the Transaction (Abu Dawud 4833 & Bukhari 5534):</strong> A person adopts his friend's religion; neither the musk-carrier nor the blacksmith's bellows requires a formal exchange for scent or soot to cling to you.</li>
+            <li><strong>Guarding Your Religion Thread by Thread:</strong> If heedless companions plucked one thread from your garment or one hair from your beard each sitting, you would guard against them immediately — guarding your religion has the far stronger claim.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="05-company-with-yourself">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 4B — Start With Yourself, Because You Are Already Company</div>
+          <div class="doc-banner-meta">Source: Week 05 - Lecture 5.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="05-company-with-yourself__01-three-forces-within">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Governing the Self: Reason, Anger &amp; Appetite</h2>
+              <span class="ar-pill" dir="rtl">الْعَقْلُ وَالْغَضَبُ وَالشَّهْوَةُ — الْعَدْلُ وَالظُّلْمُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: You cannot keep good company with anyone else until you govern the three forces inside yourself—reason (king), temper (dog), and appetite (horse/pig).</p>
+          </div>
+          
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Putting Reason on the Throne — Training the Dog and the Horse</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/05-company-with-yourself/01-three-forces-within.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/05-company-with-yourself/01-three-forces-within.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Putting Reason on the Throne — Training the Dog and the Horse"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Inward Company Comes First:</strong> Good companionship is a pillar of religion because all creation are fellow travellers on the ship of life; Imam al-Ghazali begins with the widening circle inside yourself.</li>
+            <li><strong>Three Inward Forces:</strong> Reason is the king (deciding where things belong), anger is a dog (rage and stubbornness), and appetite is a grazing horse or pig (greed and gluttony).</li>
+            <li><strong>Injustice (Zulm) Defined:</strong> Putting reason in the service of temper or appetite is not mere weakness—it is zulm (putting a thing out of its proper place), like seating a dog on the throne.</li>
+            <li><strong>Train, Do Not Destroy:</strong> Do not kill the dog or starve the horse; set appetite and anger against each other until both obey reason and the Sacred Law like a hunter's hound and steed.</li>
+            <li><strong>Meanings Take Form After Death:</strong> Imam al-Ghazali warns that in the next life inner states assume their true shapes—obeying anger and appetite means bowing to a dog and a pig, while the arrogant are gathered small as ants.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="05-company-with-yourself__02-three-levels-and-twenty-duties">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Three Levels of Companionship &amp; the Rights of Muslims</h2>
+              <span class="ar-pill" dir="rtl">دَرَجَاتُ الصُّحْبَةِ وَحُقُوقُ الْمُسْلِمِينَ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Avoiding harm is only the baseline floor of Islam; the real measure is whether people are better off for having met you, fulfilled across twenty duties and inner circles.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ</div>
+              <div class="arabic-trans">&ldquo;The Prophet (peace be upon him) said, A Muslim is the one who avoids harming Muslims with his tongue and hands. And a Muhajir is the one who gives up all what Allah has forbidden.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 10 (from &#x27;Abdullah ibn &#x27;Amr; Imam al-Ghazali&#x27;s citation for the lowest rung)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">الَّذِينَ يُنفِقُونَ فِي السَّرَّاءِ وَالضَّرَّاءِ وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ</div>
+              <div class="arabic-trans">&ldquo;Who spend during ease and hardship and who restrain anger and who pardon the people - and Allah loves the doers of good;&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 3:134 (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ وَأَعْرِضْ عَنِ الْجَاهِلِينَ</div>
+              <div class="arabic-trans">&ldquo;Take what is given freely, enjoin what is good, and turn away from the ignorant.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 7:199 (Saheeh International; Imam al-Ghazali&#x27;s citation at the second duty)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: From Avoiding Harm (Floor) to Benefiting Others &amp; Returning Harm With Good</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/05-company-with-yourself/02-three-levels-and-twenty-duties.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/05-company-with-yourself/02-three-levels-and-twenty-duties.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: From Avoiding Harm (Floor) to Benefiting Others &amp; Returning Harm With Good"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Three Rungs of Companionship:</strong> (1) Floor: do no harm with tongue or hand (Sahih al-Bukhari 10); (2) Middle: actively relieve others' distress (Sahih Muslim 2699a); (3) Rank of the siddiqun: do good even to those who harm you (Qur'an 3:134).</li>
+            <li><strong>Sum of the Whole Matter:</strong> Join whoever cuts you off, give to whoever deprives you, and pardon whoever wrongs you (from 'Uqbah ibn 'Amir, graded Sahih by Imam al-Albani in Sahih al-Targhib 2536).</li>
+            <li><strong>Twenty General Duties:</strong> Love for people what you love for yourself, take what is given freely (Qur'an 7:199), meet people with an open face, reconcile quarrels, carry no tales (Sahih al-Bukhari 6056), do not boycott past three days (Sahih al-Bukhari 6237), cover faults, sit with the poor, and fulfill the five Muslim rights (Sahih Muslim 2162a).</li>
+            <li><strong>Concrete Rights of Neighbours & Kin:</strong> Help, lend, visit the sick, attend funerals, share fruit or carry it in unseen, share cooking aromas, and do not block airflow (Sahih al-Bukhari 6018); uphold ties of kinship derived from ar-Rahman.</li>
+            <li><strong>Employees & Wives:</strong> Feed and clothe those in your employ like yourself, do not overburden them, forgive seventy times daily; above all stands the wife's right to good company and cheerfulness (Jami' at-Tirmidhi 3895, graded Sahih by Darussalam).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="05-company-with-yourself__03-love-for-allah-and-company">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Choosing Brothers: Love for Allah&#x27;s Sake &amp; the Musk-Seller</h2>
+              <span class="ar-pill" dir="rtl">الْحُبُّ فِي اللَّهِ وَالْبُغْضُ فِي اللَّهِ — جَلِيسُ الصَّالِحِ وَالسَّوْءِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Unlike neighbours and kin, you choose your companions; sitting itself transfers scent or smoke without any formal transaction, and love and dislike for Allah&#x27;s sake are the decisive test of faith.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">إِنَّ اللَّهَ يَقُولُ يَوْمَ الْقِيَامَةِ أَيْنَ الْمُتَحَابُّونَ بِجَلَالِي الْيَوْمَ أُظِلُّهُمْ فِي ظِلِّي يَوْمَ لَا ظِلَّ إِلَّا ظِلِّي</div>
+              <div class="arabic-trans">&ldquo;Verily. Allah would say on the Day of Resurrection: Where are those who have mutual love for My Glory&#x27;s sake? Today I shall shelter them in My shadow when there is no other shadow but the shadow of Mine.&rdquo;</div>
+              <div class="arabic-cit">Hadith Qudsi — Sahih Muslim 2566 (from Abu Hurayrah; Imam al-Ghazali&#x27;s own citation)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَثَلُ الْجَلِيسِ الصَّالِحِ وَالسَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ، فَحَامِلُ الْمِسْكِ إِمَّا أَنْ يُحْذِيَكَ، وَإِمَّا أَنْ تَبْتَاعَ مِنْهُ، وَإِمَّا أَنْ تَجِدَ مِنْهُ رِيحًا طَيِّبَةً، وَنَافِخُ الْكِيرِ إِمَّا أَنْ يُحْرِقَ ثِيَابَكَ، وَإِمَّا أَنْ تَجِدَ رِيحًا خَبِيثَةً</div>
+              <div class="arabic-trans">&ldquo;The Prophet (peace be upon him) said, &#x27;The example of a good pious companion and an evil one is that of a person carrying musk and another blowing a pair of bellows. The one who is carrying musk will either give you some perfume as a present, or you will buy some from him, or you will get a good smell from him, but the one who is blowing a pair of bellows will either burn your clothes or you will get a bad smell from him.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 5534 (from Abu Musa al-Ash&#x27;ari)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Why Sitting Is Already a Transaction — Two Grades of Love in Allah</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/05-company-with-yourself/03-love-for-allah-and-company.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/05-company-with-yourself/03-love-for-allah-and-company.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Why Sitting Is Already a Transaction — Two Grades of Love in Allah"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>The Searching Test of Love in Allah:</strong> Renunciation brings you rest and worship brings you honour, yet Allah asks: have you loved a friend for My sake and opposed an enemy for My sake? (echoed in the revelation to Prophet 'Isa).</li>
+            <li><strong>Two Grades of Love in Allah:</strong> (1) Loving someone for a hereafter benefit gained through him—teacher, student, or helpful servant; (2) Higher: loving him purely because he loves Allah and is beloved to Allah, with zero personal purpose.</li>
+            <li><strong>Proof in Overflow & Second Face:</strong> Strong love overflows to all connected to the beloved; its twin is disliking disobedience for Allah's sake and praying that no corrupt person does you a favour that buys your heart.</li>
+            <li><strong>Sitting Is the Transaction:</strong> A person follows the religion of his friend (Sunan Abi Dawud 4833, graded Hasan by Imam al-Albani); the musk-seller and bellows transfer scent or stench passively even without gifting, buying, or burning (Sahih al-Bukhari 5534).</li>
+            <li><strong>Guard Your Religion Like Your Garment:</strong> If heedless companions plucked one thread or beard-hair per sitting, you would guard yourself from being stripped bare; guarding your religion has the far greater claim.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="06-correcting-others-and-sunnah">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 5 — Two Principles: Correcting Others, and Following the Sunnah</div>
+          <div class="doc-banner-meta">Source: Week 06 - Lecture 6.pdf &middot; 2 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="06-correcting-others-and-sunnah__01-commanding-good-forbidding-wrong">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Principle 9: Commanding Good &amp; Forbidding Wrong</h2>
+              <span class="ar-pill" dir="rtl">الْأَمْرُ بِالْمَعْرُوفِ وَالنَّهْيُ عَنِ الْمُنْكَرِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: A wrong you witness is your business; staying silent makes you a partner in sin, the duty drops in two strict cases only (with departure still required), and correction rests on gentleness and beginning with yourself without waiting for perfection.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ ۚ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ</div>
+              <div class="arabic-trans">&ldquo;And let there be from you a nation inviting to good, enjoining what is right and forbidding what is wrong, and those will be the successful.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 3:104 (Saheeh International; first verse cited by Imam al-Ghazali)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">يَا بُنَيَّ أَقِمِ الصَّلَاةَ وَأْمُرْ بِالْمَعْرُوفِ وَانْهَ عَنِ الْمُنكَرِ وَاصْبِرْ عَلَىٰ مَا أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ</div>
+              <div class="arabic-trans">&ldquo;O my son, establish prayer, enjoin what is right, forbid what is wrong, and be patient over what befalls you. Indeed, that is of the matters requiring resolve.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 31:17 (Saheeh International; Luqman to his son, cited by Imam al-Ghazali)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">فَقُولَا لَهُ قَوْلًا لَّيِّنًا لَّعَلَّهُ يَتَذَكَّرُ أَوْ يَخْشَىٰ</div>
+              <div class="arabic-trans">&ldquo;And speak to him with gentle speech that perhaps he may be reminded or fear Allah.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 20:44 (Saheeh International; to Musa and Harun regarding Pharaoh)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Obligation &amp; Partnership by Silence → Two Exceptions → Gentleness &amp; Self-First</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/06-correcting-others-and-sunnah/01-commanding-good-forbidding-wrong.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/06-correcting-others-and-sunnah/01-commanding-good-forbidding-wrong.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Obligation &amp; Partnership by Silence → Two Exceptions → Gentleness &amp; Self-First"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Why It Is Your Business:</strong> Anchored in Qur'an 3:104, 9:71, and 5:79; Abu Bakr al-Siddiq corrected the misuse of Qur'an 5:105 by reporting that failing to stop open disobedience invites general punishment (Sunan Abi Dawud 4338, graded Sahih by Imam al-Albani).</li>
+            <li><strong>Silence Makes You a Partner:</strong> Staying silent while witnessing backbiting, silk/gold, faulty mosque prayer, innovation, or abusive arguments gives you a share in the sin even if you are pious in private.</li>
+            <li><strong>Two Narrow Exceptions Only:</strong> (1) You know you will not be heeded (still recommended to speak, and <em>obligatory</em> to leave—sitting where wine or sin occurs makes one a fasiq); (2) Real known harm to body (beating), wealth (loss), or standing (contempt damaging reputation)—imagined fears like coldness or missed hopes do not lift the duty, and patience remains recommended (Qur'an 31:17).</li>
+            <li><strong>Support 1 — Gentleness & Disliking Prestige:</strong> Speak softly (Qur'an 20:44), never from arrogance or personal anger; love that someone else corrected him instead of enjoying prestige—exemplified by the Prophet's dialogue with the young man (al-Silsilah al-Sahihah 370, Sahih) and al-Fudayl ibn 'Iyad defending Sufyan ibn 'Uyaynah publicly while advising him privately.</li>
+            <li><strong>Support 2 — Begin With Yourself, Never Wait for Perfection:</strong> Al-Hasan al-Basri urged acting first so your words carry weight, yet warned that Shaytan wants you to withhold correction until you are sinless—which would shut the door of commanding good completely.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="06-correcting-others-and-sunnah__02-following-the-sunnah">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Principle 10: Following the Sunnah &amp; Its Three Secrets</h2>
+              <span class="ar-pill" dir="rtl">مُتَابَعَةُ السُّنَّةِ وَأَسْرَارُهَا الثَّلَاثَةُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Following the Prophet (peace be upon him) in worship and daily custom is the key to happiness because limbs straighten the heart, prophecy sees hidden properties, and small rules bridle the nafs into servanthood.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَّحِيمٌ</div>
+              <div class="arabic-trans">&ldquo;Say, &#x27;If you should love Allah, then follow me, Allah will love you and forgive you your sins. And Allah is Forgiving and Merciful.&#x27;&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 3:31 (Saheeh International; first verse cited by Imam al-Ghazali)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">فَإِذَا سَوَّيْتُهُ وَنَفَخْتُ فِيهِ مِن رُّوحِي فَقَعُوا لَهُ سَاجِدِينَ</div>
+              <div class="arabic-trans">&ldquo;And when I have proportioned him and breathed into him of My soul, then fall down to him in prostration.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 15:29, repeated at 38:72 (Saheeh International; cited by Imam al-Ghazali)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Key to Happiness → Three Secrets of Small Sunnahs → Diagnosing Neglect in Worship</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/06-correcting-others-and-sunnah/02-following-the-sunnah.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/06-correcting-others-and-sunnah/02-following-the-sunnah.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Key to Happiness → Three Secrets of Small Sunnahs → Diagnosing Neglect in Worship"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Key to Happiness in Worship & Custom:</strong> Grounded in Qur'an 3:31 and 59:7; Imam al-Ghazali warns that dismissing everyday sunnahs (eating, dressing, right-before-left) as 'mere custom' shuts a great door of happiness.</li>
+            <li><strong>Secret 1 — The Heart Is a Mirror:</strong> Your hand cannot reach inside your heart to straighten it; straightening every limb on the scale of justice (facing Qiblah, right hand for honourable acts) proportions the heart to receive truth (Qur'an 15:29), just as habitual truthfulness yields true dreams.</li>
+            <li><strong>Secret 2 — Properties Only Prophecy Sees:</strong> Like magnets or medicines trusted on the word of physician Muhammad ibn Zakariyya al-Razi, prophetic choices carry unseen spiritual effects perceived only by the light of prophethood.</li>
+            <li><strong>Secret 3 — A Bridle for the Self:</strong> Submitting every small movement to command rather than whim breaks the animal nafs and keeps servanthood ('ubudiyyah) alive in all you do.</li>
+            <li><strong>Leaving a Worship Sunnah Without Excuse:</strong> Using congregational prayer's 27-fold reward (Sahih al-Bukhari 645), Imam al-Ghazali diagnoses only two causes—plain foolishness (taking 1 over 27) or hidden disbelief (doubting the unseen while trusting astrologers or doctors)—and affirms the Sunnah's universal scope even to repairing a sandal thong (Sunan Abi Dawud 4137, graded Sahih by Imam al-Albani).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="07-craving-food-and-talk">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 6 — Part Three Begins: Craving for Food &amp; Craving to Talk</div>
+          <div class="doc-banner-meta">Source: Week 07 - Lecture 7.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="07-craving-food-and-talk__01-craving-for-food">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Part III &amp; Principle 1: The Craving for Food</h2>
+              <span class="ar-pill" dir="rtl">شَهْوَةُ الْبَطْنِ وَفَوَائِدُ الْجُوعِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Cleansing the heart (half of faith) begins with the belly because it is the spring of all other desires and vices; cure it gradually by eating only on true hunger and stopping while still wanting more.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">مَا مَلَأَ آدَمِيٌّ وِعَاءً شَرًّا مِنْ بَطْنٍ بِحَسْبِ ابْنِ آدَمَ أُكْلَاتٌ يُقِمْنَ صُلْبَهُ فَإِنْ كَانَ لَا مَحَالَةَ فَثُلُثٌ لِطَعَامِهِ وَثُلُثٌ لِشَرَابِهِ وَثُلُثٌ لِنَفَسِهِ</div>
+              <div class="arabic-trans">&ldquo;The human does not fill any container that is worse than his stomach. It is sufficient for the son of Adam to eat what will support his back. If this is not possible, then a third for food, a third for drink, and a third for his breath.&rdquo;</div>
+              <div class="arabic-cit">Jami&#x27; at-Tirmidhi 2380 (from al-Miqdam ibn Ma&#x27;dikarib; graded Sahih by Darussalam)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Belly as Spring of Desires → Seven Gains of Hunger vs. Six Afflictions → Gradual Reduction</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/07-craving-food-and-talk/01-craving-for-food.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/07-craving-food-and-talk/01-craving-for-food.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Belly as Spring of Desires → Seven Gains of Hunger vs. Six Afflictions → Gradual Reduction"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Cleansing the Heart Is Half of Faith:</strong> Part Three of al-Arba'in opens on Qur'an 87:14, 91:9, and Sahih Muslim 223 ('Cleanliness is half of faith')—listing ten root vices starting with food and speech.</li>
+            <li><strong>The Chain From the Belly:</strong> Craving for food breeds sexual desire → both breed greed for money → money demands status → chasing money and status crowds in pride, showing off, envy, rancour, and enmity.</li>
+            <li><strong>Seven Gains of Eating Less:</strong> (1) Clear heart & sharp insight; (2) Soft heart tasting intimate prayer (al-Junayd); (3) Humbled self; (4) Taste of trial keeping Hereafter fear alive; (5) Breaking sin-desires; (6) Light body for night prayer; (7) Light expenses & contentment (Ibrahim ibn Adham: 'make it cheap by leaving it').</li>
+            <li><strong>Six Afflictions of Fullness:</strong> Abu Sulayman al-Darani warned that eating one's fill kills the sweetness of worship, weakens memory of wisdom, destroys compassion for the hungry, makes worship heavy, swells desires, and pulls one from mosques to waste.</li>
+            <li><strong>Gradual Cure & Universal Rule:</strong> Cut one mouthful a day (a whole loaf in a month); three degrees exist (siddiqun minimal sustenance, 'Umar's half-mudd/third-belly, ordinary one mudd+); universal test—eat only when plain bread appeals, stop while still wanting, and vary accompaniments ('Umar's counsel).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="07-craving-food-and-talk__02-tongue-lying-and-backbiting">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Principle 2A: Guarding the Tongue — Idle Talk, Lying &amp; Backbiting</h2>
+              <span class="ar-pill" dir="rtl">آفَاتُ اللِّسَانِ: الْفُضُولُ وَالْكَذِبُ وَالْغِيبَةُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Every spoken word leaves its image on the heart—lies bend it, idle talk darkens it, and much talk kills it; guard the tongue with Qur&#x27;an 4:114 and cure lying and backbiting rigorously.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">لَّا خَيْرَ فِي كَثِيرٍ مِّن نَّجْوَاهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ</div>
+              <div class="arabic-trans">&ldquo;No good is there in much of their private conversation, except for those who enjoin charity or that which is right&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 4:114, opening (Saheeh International)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ</div>
+              <div class="arabic-trans">&ldquo;Would one of you like to eat the flesh of his brother when dead? You would detest it.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 49:12 (Saheeh International)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Every Word Stamps the Heart → Master Filter (4:114) → Lying &amp; Backbiting Cures</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/07-craving-food-and-talk/02-tongue-lying-and-backbiting.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/07-craving-food-and-talk/02-tongue-lying-and-backbiting.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Every Word Stamps the Heart → Master Filter (4:114) → Lying &amp; Backbiting Cures"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Why Speech Shapes the Heart:</strong> Lies bend the heart, idle talk darkens it, and excessive talk kills it; the Prophet (peace be upon him) guaranteed Paradise for guarding tongue and chastity (Sahih al-Bukhari 6807) and warned Mu'adh that tongues toss people into the Fire (Jami' at-Tirmidhi 2616, Hasan).</li>
+            <li><strong>Master Rule — Leave What Does Not Concern You:</strong> Acting on Qur'an 4:114 and Sahih al-Bukhari 6475 ('speak good or keep silent') protects against all 20 tongue-faults; idle talk trades the treasure of dhikr for a clod of mud—or a flame of Fire.</li>
+            <li><strong>Fault 1 — Lying & Ma'arid:</strong> Forbidden even with a child (Sunan Abi Dawud 4991, Hasan) and even in inner imagination (ruining true dreams); permitted only to avert worse harm—reconciling, war, spouses (Sunan Abi Dawud 4921, Sahih), hiding property/sins—using ma'arid (ambiguous truths) whenever possible (Ibrahim ibn Adham; Sunan Ibn Majah 3298).</li>
+            <li><strong>Fault 2 — Backbiting (Ghibah) & Religious Disguise:</strong> Mentioning anything a brother dislikes—by tongue, gesture, or hint—is ghibah if true, slander if false (Sahih Muslim 2589; Qur'an 49:12); worst is pious-sounding backbiting ('may Allah forgive him'). Listeners share the sin unless they dislike it inwardly and refuse ill suspicion (heart-backbiting).</li>
+            <li><strong>Six Exceptions & Four-Step Cure for Backbiting:</strong> Allowed only for (1) wronged complaining to authority, (2) seeking help to stop wrong, (3) fatwa need (Hind, Sahih al-Bukhari 5364), (4) warning a Muslim at risk, (5) known identifying nickname, (6) open unashamed sinner. Cure: recall Judgment Day deed-transfer (Sahih al-Bukhari 2449), inspect your own faults, seek forgiveness, or praise and pray profusely if unreachable.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="07-craving-food-and-talk__03-dispute-joking-and-praise">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Principle 2B: Dispute, Excessive Joking &amp; Dangerous Praise</h2>
+              <span class="ar-pill" dir="rtl">الْمِرَاءُ وَكَثْرَةُ الْمِزَاحِ وَالْمَدْحُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: The remaining three common tongue faults—dispute, habitual joking, and flattery—feed vanity, kill the heart, and ruin both speaker and listener unless checked by humility and truthfulness.</p>
+          </div>
+          
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Leaving Quarrels Even When Right → Truthful Moderation in Humour → Six Faults of Praise</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/07-craving-food-and-talk/03-dispute-joking-and-praise.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/07-craving-food-and-talk/03-dispute-joking-and-praise.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Leaving Quarrels Even When Right → Truthful Moderation in Humour → Six Faults of Praise"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Fault 3 — Dispute (Mira'):</strong> Objecting to wording or meaning springs from vanity (showing superiority) or the beastly urge to overpower; leaving argument even when right earns a house in Paradise (Sunan Abi Dawud 4800, graded Hasan by Imam al-Albani).</li>
+            <li><strong>When to Correct vs. Stay Silent:</strong> Accept what is true and stay silent over errors unless speaking brings real religious benefit and the person will listen—then advise gently, never harshly.</li>
+            <li><strong>Fault 4 — Excessive Joking:</strong> Habitual joking breeds excessive laughter, kills the heart, plants rancour, and erodes dignity; one heedless remark can plunge a person seventy autumns into the Fire (Jami' at-Tirmidhi 2314, Sahih). Light, strictly truthful humour is allowed occasionally (Jami' at-Tirmidhi 1990; racing 'A'ishah in Sunan Abi Dawud 2578).</li>
+            <li><strong>Fault 5 — Six Faults of Praise:</strong> Four harm the praiser (exaggerated lying, hypocritical affection, claiming unseen certainty like 'he is just'—Sahih al-Bukhari 2662, delighting an oppressor) and two harm the praised (pride/self-admiration, or slackening in deeds).</li>
+            <li><strong>Cure When Praised:</strong> Reflect on your final ending, hidden ostentation, and secret ugly thoughts; dislike praise outwardly and inwardly (Sahih Muslim 3002), and pray the Companion's du'a: 'Do not take me to task for what they say and forgive me for what they do not know' (al-Adab al-Mufrad 761, graded Sahih by Imam al-Albani).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="08-anger-and-envy">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 7 — Two Principles: Anger and Envy</div>
+          <div class="doc-banner-meta">Source: Week 09 - Anger and Envy.pdf &middot; 2 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="08-anger-and-envy__01-anger-training-and-restraint">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Principle 3: Anger — Flame of Fire, Training &amp; Restraint</h2>
+              <span class="ar-pill" dir="rtl">الْغَضَبُ: رِيَاضَتُهُ وَكَظْمُهُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Do not try to uproot anger—train it like a hunting dog to obey reason and Sacred Law; when it flares up, restrain it through knowledge (objecting to Allah&#x27;s decree, your own disobedience, pride) and action (seeking refuge, sitting/lying down, wudu&#x27;).</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ</div>
+              <div class="arabic-trans">&ldquo;The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 6114 &amp; Sahih Muslim 2609 (from Abu Hurayrah)</div>
+            </div>            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</div>
+              <div class="arabic-trans">&ldquo;I seek refuge with Allah from Satan, the outcast&rdquo;</div>
+              <div class="arabic-cit">Sahih al-Bukhari 6115 (from Sulayman ibn Surad)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Fiery Reality &amp; Harms → Three Degrees → Duty 1 (Train) &amp; Duty 2 (Hold Back by &#x27;Ilm &amp; &#x27;Amal)</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/08-anger-and-envy/01-anger-training-and-restraint.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/08-anger-and-envy/01-anger-training-and-restraint.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Fiery Reality &amp; Harms → Three Degrees → Duty 1 (Train) &amp; Duty 2 (Hold Back by &#x27;Ilm &amp; &#x27;Amal)"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Reality & Dual Harms:</strong> Anger is a flame of Allah's kindled Fire (Qur'an 104:6-7) reflecting Shaytan's nature; outwardly it drives hitting, insults, and reckless speech, while inwardly it breeds rancour, envy, wishing harm, gloating, exposing secrets, and rejoicing in another's pain (Sahih al-Bukhari 6114 & 6116).</li>
+            <li><strong>Three Kinds (Ibn Qudamah):</strong> In Mukhtasar Minhaj al-Qasidin, Imam Ibn Qudamah distinguishes too much anger (blinds reason), too little anger (no inner drive to curb idle desires), and the balanced middle (only one who gains anger's benefit).</li>
+            <li><strong>Duty 1 — Train It Like a Hunting Dog:</strong> Anger is needed to stop wrongdoing and defend truth; practice forbearance (hilm) and deliberateness (anah)—two traits Allah loves (Jami' at-Tirmidhi 2011, Sahih)—following the Prophet (peace be upon him) who never avenged himself but stood firm when Allah's limits were violated (Sahih al-Bukhari 3560).</li>
+            <li><strong>Duty 2 — Hold It Back ('Ilm & 'Amal):</strong> Know that selfish anger objects to Allah's decree, that Allah's right against your own sins is far greater, and that pride is anger's greatest root (Ibn Qudamah: fear looking small before Allah and angels, not people). Act immediately: seek refuge (Sahih al-Bukhari 6115) → sit or lie down (Sunan Abi Dawud 4782, Sahih) → make wudu'.</li>
+            <li><strong>Reward & Exemplars:</strong> Whoever suppresses anger while able to vent it is honoured over all creation on Judgment Day (Sunan Abi Dawud 4777, Hasan)—lived by 'Umar ibn al-Khattab stopping instantly at Qur'an 7:199 (Sahih al-Bukhari 4642) and 'Umar ibn 'Abd al-'Aziz answering 'No' when tripped over in the mosque.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="08-anger-and-envy__02-envy-causes-and-two-part-cure">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Principle 4: Envy (Hasad) — Reality, Harms &amp; Two-Part Cure</h2>
+              <span class="ar-pill" dir="rtl">الْحَسَدُ: حَقِيقَتُهُ وَعِلَاجُهُ بِالْعِلْمِ وَالْعَمَلِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Envy is wishing another loses a blessing (not wanting a similar one); it harms only the envier while benefiting the envied, and is cured by realizing this loss, acting opposite to envy (Qur&#x27;an 41:34), and disliking any involuntary urge without acting on it.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ</div>
+              <div class="arabic-trans">&ldquo;Repel by that which is better; and thereupon, the one whom between you and him is enmity will become as though he was a devoted friend.&rdquo;</div>
+              <div class="arabic-cit">Qur&#x27;an 41:34, part of the verse (Saheeh International)</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Envy vs. Lawful Competition → Three Causes → Knowledge &amp; Action Medicine → Mercy When Heart Resists</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/08-anger-and-envy/02-envy-causes-and-two-part-cure.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/08-anger-and-envy/02-envy-causes-and-two-part-cure.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Envy vs. Lawful Competition → Three Causes → Knowledge &amp; Action Medicine → Mercy When Heart Resists"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>What Envy Is & Is Not:</strong> Strictly forbidden (Sahih al-Bukhari 6065); envy is wanting another to lose a blessing. It is NOT lawful competition (wanting a like blessing or racing to good—Qur'an 83:26, Ibn Qudamah) nor wishing an oppressor stripped of a tool of sin (where you want the oppression gone, not the blessing).</li>
+            <li><strong>Three Root Causes:</strong> Envy arises from (1) pride, (2) enmity, or (3) a mean, ill-natured self that resents Allah's blessings on His servants even with nothing to gain.</li>
+            <li><strong>Medicine Part 1 — Knowledge (Harms Only You):</strong> It harms your religion (resenting Allah's decree), fills your worldly life with endless grief that delights your enemy (like throwing a stone that boomerangs into your own eye while Iblis gloats), and benefits the envied by transferring your good deeds to him on Judgment Day (Sahih al-Bukhari 2449).</li>
+            <li><strong>Medicine Part 2 — Action (Do the Opposite):</strong> Speak well of the one you envy, express gladness at his blessing, and show humility toward him—turning enmity into close friendship (Qur'an 41:34).</li>
+            <li><strong>Mercy When the Heart Will Not Follow:</strong> You are not asked to erase human nature; sin is lifted completely if you (1) never act on envy in speech or limb and (2) genuinely dislike that wish in yourself—proven by two tests: you would not remove his blessing if able, and you would help preserve or increase it despite inner reluctance.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="09-love-of-wealth-and-status">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 8 — Two Principles: Stinginess &amp; Love of Wealth, and Love of Status</div>
+          <div class="doc-banner-meta">Source: Week 10 - Love of Wealth and Status.pdf &middot; 2 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="09-love-of-wealth-and-status__01-stinginess-and-love-of-wealth">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Stinginess (Bukhl) &amp; the Love of Wealth</h2>
+              <span class="ar-pill" dir="rtl">الْبُخْلُ وَحُبُّ الْمَالِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Money is provision for the journey to Allah—take only what you need. Stinginess is withholding what Sacred Law or decency (muru&#x27;ah) asks, cured by five realities of knowledge and forcing yourself to give until giving becomes a habit.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">وَمَن يُوقَ شُحَّ نَفْسِهِ فَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ</div>
+              <div class="arabic-trans">&ldquo;And whoever is protected from the stinginess of his soul - it is those who will be the successful.&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 59:9 (also 64:16), the end of the verse. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Root &amp; Harms of Excess → Limits &amp; Boundary of Stinginess → Five-Fold Knowledge &amp; Habit Cure</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/09-love-of-wealth-and-status/01-stinginess-and-love-of-wealth.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/09-love-of-wealth-and-status/01-stinginess-and-love-of-wealth.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Root &amp; Harms of Excess → Limits &amp; Boundary of Stinginess → Five-Fold Knowledge &amp; Habit Cure"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Root &amp; Reality:</strong> The root of stinginess is love of money—present even in a poor person who craves wealth or a show-off giver who spends for praise—because it ties the heart to this world, distracts from remembering Allah (Qur'an 63:9), and breeds dread of death.</li>
+            <li><strong>Money in Its Place &amp; Three Harms of Excess:</strong> Like feed for a traveller's mount or medicine (right dose helps, excess kills), good wealth aids a righteous person (al-Adab al-Mufrad 299; Sahih Muslim 1055), whereas excess (1) enables sin, (2) builds luxury habits leading to servility and hypocrisy, and (3) crowds the heart with disputes and accounts (Qur'an 102:1–2).</li>
+            <li><strong>How Much Is Enough:</strong> Basic yearly food and plain clothes suffice; daily earners stop at the day's need, while non-earners devoted to knowledge and worship may keep a steady estate on three conditions—gladly giving it up if safe, not hating death, and not loving it (like a toilet). Imam al-Ghazali refutes chasing surplus for luxury, charity, or endless security (Qur'an 65:2–3).</li>
+            <li><strong>Where Stinginess Starts:</strong> Stinginess is holding back what Sacred Law or decency (<em>muru'ah</em>) requires—the legal minimum alone does not clear you. The true test compares the benefit of keeping versus giving; if giving the greater benefit still feels heavy, stinginess remains. Generosity gives beyond both.</li>
+            <li><strong>Two-Part Cure ('Ilm &amp; 'Amal):</strong> Five realities of knowledge—stinginess ruins both worlds, only deeds stay in the grave (Sahih al-Bukhari 6514), wealth is Allah's trust, eternal reward outweighs fleeting desire, and hoarding for children leaves you poor before Allah—paired with forcing yourself to give repeatedly until it becomes effortless habit.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="09-love-of-wealth-and-status__02-vanity-and-love-of-status">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Vanity &amp; the Love of Status (Hubb al-Jah)</h2>
+              <span class="ar-pill" dir="rtl">حُبُّ الْجَاهِ وَالْمَدْحِ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Status is owning people&#x27;s hearts—sweeter and riskier than money, and erased by death. True perfection is knowing Allah and inner freedom; uproot love of applause and diagnose every praise by what it praises.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">تِلْكَ الدَّارُ الْآخِرَةُ نَجْعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوًّا فِي الْأَرْضِ وَلَا فَسَادًا</div>
+              <div class="arabic-trans">&ldquo;That home of the Hereafter We assign to those who do not desire exaltedness upon the earth or corruption.&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 28:83, part of the verse. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Status as Owning Hearts → Real vs. Imagined Perfection → Cure, Safe Limit &amp; Diagnosing Praise</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/09-love-of-wealth-and-status/02-vanity-and-love-of-status.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/09-love-of-wealth-and-status/02-vanity-and-love-of-status.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Status as Owning Hearts → Real vs. Imagined Perfection → Cure, Safe Limit &amp; Diagnosing Praise"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Definition &amp; Condemnation:</strong> Vanity is wanting to look important, rooted in love of status (<em>hubb al-jah</em>)—owning people's hearts for service and praise. Greed for wealth and status harms religion worse than two wolves among sheep (Jami' at-Tirmidhi 2376), though un-sought religious fame granted by Allah is not condemned.</li>
+            <li><strong>Why Status Is Sweeter Than Wealth:</strong> Status brings money easily, feels immune to theft or disaster, and spreads by itself through praise—plus a hidden root: the human spirit's affinity for Allah's greatness (Qur'an 17:85), harbouring Pharaoh's silent claim to standalone supremacy (Qur'an 79:24).</li>
+            <li><strong>Real vs. Imagined Perfection:</strong> Real perfection is knowing Allah and inner freedom from everything death takes away—enduring good deeds that grow after death (Qur'an 18:46). Wealth, status, and worldly power pass away and leave their pursuers burning with double regret at death.</li>
+            <li><strong>Cure, Safe Limit &amp; Ibn Qudamah's Counsel:</strong> Uproot love of fleeting applause; only protective status is allowed on three conditions—contentment with need, no showing off in worship, and no deception. Ibn Qudamah adds that status brings constant envy and fear, cured actively by mixing with people, shopping, and carrying your own goods (not hiding to earn fame).</li>
+            <li><strong>Love of Praise &amp; Its Three Cures:</strong> Praise delights through feeling perfect, owning the praiser's heart, and spreading your name (strongest from an insightful, prominent praiser in public). Cure depends on the object: grieve if praised for wealth/status, thank Allah if praised for real knowledge or <em>wara'</em>, and reject praise for qualities you lack (like perfume inside a filthy stomach).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="10-love-of-world-and-pride">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 9 — Two Principles: The Love of the World, and Pride</div>
+          <div class="doc-banner-meta">Source: Week 12 - Love of Wealth and Status (cont.).pdf &middot; 2 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="10-love-of-world-and-pride__01-love-of-the-world">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">The Love of the World (Hubb al-Dunya)</h2>
+              <span class="ar-pill" dir="rtl">حُبُّ الدُّنْيَا</span>
+            </div>
+            <p class="root-cause">Session takeaway: &#x27;The world&#x27; is everything before death except knowledge, knowing Allah, and inner freedom. It is a caravan station and guest house—thinking you can plunge into it bodily while keeping it out of your heart is self-deception.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ</div>
+              <div class="arabic-trans">&ldquo;Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 57:20, the start of the verse. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Anatomy of &#x27;The World&#x27; → Caravan &amp; Ship Parable → Exposing Self-Deception &amp; Guest-House Balance</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/10-love-of-world-and-pride/01-love-of-the-world.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/10-love-of-world-and-pride/01-love-of-the-world.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Anatomy of &#x27;The World&#x27; → Caravan &amp; Ship Parable → Exposing Self-Deception &amp; Guest-House Balance"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>What 'The World' Means:</strong> Everything before death belongs to <em>dunya</em> except three enduring exceptions—knowledge, knowing Allah, and a heart free of attachment to other than Allah. Everything else comprises (1) outer things (Qur'an 18:7), (2) inner pleasure/desire (<em>hawa</em>, Qur'an 57:20; 79:40–41), and (3) busywork maintaining them, tying both heart and body.</li>
+            <li><strong>Caravan Station &amp; Ship-and-Island Parable:</strong> The world is the farm of the next life and a roadside stop (Sahih Muslim 2742; rider under a tree, Jami' at-Tirmidhi 2377). Like passengers disembarking on an island, people fall into four groups: quick provision-takers, lingerers, shell-hoarders crushed by loads, and deep-woods wanderers left behind to perish.</li>
+            <li><strong>Why Dunya Opposes Akhirah:</strong> Eternal happiness demands knowing and loving Allah through constant remembrance and learning, which requires turning from worldly busyness (Jami' at-Tirmidhi 2322). Worldly focus scatters one's affairs and brings fear of poverty, whereas Hereafter focus unites affairs and brings inner contentment (Sunan Ibn Majah 4105).</li>
+            <li><strong>Refuting Self-Deception &amp; Guest-House Image:</strong> Imam al-Ghazali calls it self-deception to plunge bodily into worldly pleasures while claiming an untouched heart. Treat every worldly blessing like the host's lent gold incense tray in a guest house—enjoy what you need, thank the Host, and return it gladly.</li>
+            <li><strong>Balanced Zuhd (Ibn Qudamah):</strong> Rejecting genuine necessities like food and drink under the label of <em>zuhd</em> is ignorance; Allah created worldly things for use—take what you need without waste and without neglect.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="10-love-of-world-and-pride__02-pride-kibr">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Pride &amp; Arrogance (Kibr)</h2>
+              <span class="ar-pill" dir="rtl">الْكِبْرُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Pride is seeing yourself above others—claiming Allah&#x27;s sole attribute, rejecting truth, despising people, and blocking every virtue. Cure it by knowing your lowly origin and weakness, then dismantling pride in knowledge, worship, lineage, and worldly gifts.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">كَذَٰلِكَ يَطْبَعُ اللَّهُ عَلَىٰ كُلِّ قَلْبِ مُتَكَبِّرٍ جَبَّارٍ</div>
+              <div class="arabic-trans">&ldquo;Thus does Allāh seal over every heart belonging to an arrogant tyrant.&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 40:35, the end of the verse. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Signs &amp; Three Great Evils → Cure 1 (Know Yourself) → Cure 2 (All 4 Sources) → Humility</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/10-love-of-world-and-pride/02-pride-kibr.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/10-love-of-world-and-pride/02-pride-kibr.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Signs &amp; Three Great Evils → Cure 1 (Know Yourself) → Cure 2 (All 4 Sources) → Humility"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Definition &amp; Outward Signs:</strong> Pride is seeing yourself above others, causing a puffed-up heart that Allah seals (Qur'an 40:35). It shows in taking the best seat, walking ahead, contempt, anger when un-greeted, resenting advice, harsh teaching, rejecting truth in argument, and (per Ibn Qudamah) refusing household chores unlike the Prophet (Sahih al-Bukhari 676).</li>
+            <li><strong>Three Great Evils:</strong> Not even a mustard seed's weight of pride enters Paradise (Sahih Muslim 91b) because it (1) competes for Allah's sole cloak of greatness (Sunan Ibn Majah 4174), (2) rejects truth and despises people—not liking nice clothes (Sahih Muslim 91a, 2564a), and (3) blocks every good trait while fueling envy, rage, and showing off.</li>
+            <li><strong>Cure 1 — Know What You Are:</strong> You began as nothing, then dust and a drop (Qur'an 80:18–19), carry filth inside daily, cannot control illness, hunger, memory, or death, and end as a corpse—while the proud are gathered like tiny ants trampled in humiliation on Judgement Day (Jami' at-Tirmidhi 2492).</li>
+            <li><strong>Cure 2A — Knowledge &amp; Worship Pride:</strong> True knowledge humbles because Allah's proof against you is stronger and no one knows his final ending (recall Umar ibn al-Khattab's conversion and Sahih al-Bukhari 3267). Worshippers must fear hidden faults and never condemn sinners like the Bani Isra'il worshipper cast into the Fire (Sunan Abi Dawud 4901; Sahih Muslim 2564c).</li>
+            <li><strong>Cure 2B — Lineage &amp; Worldly Gifts:</strong> Family pride boasts of dust-born forefathers' qualities rather than your own; wealth and followers can be stolen or lost, and good looks vanish with fever—whereas Allah raises everyone who humbles himself for His sake (Sahih Muslim 2588).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+      <div class="doc-panel" data-doc-panel="11-ujb-riya-good-character">
+        <div class="doc-banner">
+          <div class="doc-banner-title">Session 10 — Self-Admiration (Ujb), Showing Off (Riya&#x27;), and Good Character</div>
+          <div class="doc-banner-meta">Source: Week 12 - Last Session.pdf &middot; 3 interactive diagrams</div>
+        </div>
+        
+        <section class="issue-section" id="11-ujb-riya-good-character__01-self-admiration-ujb">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">01</span>
+              <h2 class="issue-title">Self-Admiration (Ujb) &amp; Entitlement (Idlal)</h2>
+              <span class="ar-pill" dir="rtl">الْعُجْبُ وَالْإِدْلَالُ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Self-admiration (&#x27;ujb) treats Allah&#x27;s gifts as your own achievement while feeling secure you will keep them—it needs no audience and halts striving. Cure it through pure knowledge that every gift and deed comes from Allah&#x27;s key and mercy.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">فَلَا تُزَكُّوا أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ اتَّقَىٰ</div>
+              <div class="arabic-trans">&ldquo;So do not claim yourselves to be pure; He is most knowing of who fears Him.&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 53:32, the end of the verse. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Ujb vs. Pride &amp; Thankful Joy → Halting Striving → Pure Knowledge Cure (King&#x27;s Key &amp; Horse)</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/11-ujb-riya-good-character/01-self-admiration-ujb.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/11-ujb-riya-good-character/01-self-admiration-ujb.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Ujb vs. Pride &amp; Thankful Joy → Halting Striving → Pure Knowledge Cure (King&#x27;s Key &amp; Horse)"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Definition &amp; Escalation into Idlal:</strong> Self-admiration (<em>'ujb</em>) sees blessings (knowledge, deeds, looks, strength) as great and your own while forgetting the Giver and feeling safe (Qur'an 53:32; 9:25; 18:104). It escalates into <em>idlal</em>—feeling entitled to Allah's favours, revealed by surprise when <em>du'a'</em> goes unanswered or an enemy prospers.</li>
+            <li><strong>Distinctions from Pride &amp; Thankful Joy:</strong> Pride requires another person to look down on, whereas <em>'ujb</em> needs no audience at all. Thankful joy is glad of a blessing as Allah's gift while fearing its loss, whereas <em>'ujb</em> feels safe and forgets the Giver.</li>
+            <li><strong>Why It Destroys:</strong> Like despair, <em>'ujb</em> halts spiritual striving—the self-admirer thinks he has already arrived. The Prophet feared it worse than sin (Sahih al-Jami' 5303) and warned of the self-admiring man made to sink into the earth until Resurrection (Sahih al-Bukhari 5789).</li>
+            <li><strong>Cure by Pure Knowledge (Two Cases):</strong> Unchosen traits (looks, strength) are not your doing and vanish with one illness; chosen acts (learning, worship) depend entirely on Allah creating your body, strength, will, and knowledge (Qur'an 81:29)—like taking treasure using a key the king freely handed you. Ibn Qudamah cites Sahih al-Bukhari 6463: no one's deeds save him without Allah's mercy.</li>
+            <li><strong>The Clever Man &amp; the King's Horse:</strong> An intelligent person resenting a rich ignorant man is like a man gifted a horse complaining when another receives a servant—treating one unearned gift as entitlement to another, while forgetting blessings can be a sudden trap (Qur'an 6:44).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="11-ujb-riya-good-character__02-showing-off-riya">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">02</span>
+              <h2 class="issue-title">Showing Off (Riya&#x27;) &amp; Hidden Shirk</h2>
+              <span class="ar-pill" dir="rtl">الرِّيَاءُ وَالشِّرْكُ الْخَفِيُّ</span>
+            </div>
+            <p class="root-cause">Session takeaway: Showing off (riya&#x27;) uses worship to win people&#x27;s hearts—the lesser shirk, spanning obvious display to four layers more hidden than a creeping ant. Uproot its three causes, hide worship like faults, and never quit a good deed out of fear of riya&#x27;.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ، وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ.</div>
+              <div class="arabic-trans">&ldquo;O Allah! I seek refuge in You lest I associate anything with You while I know it, and I seek Your forgiveness for what I do not know.&rdquo;</div>
+              <div class="arabic-cit">Al-Adab al-Mufrad 716, graded Ṣaḥīḥ by al-Albānī.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: Riya&#x27; vs. &#x27;Ujb &amp; 6 Channels → 4 Ant-Creeping Layers → 3-Cause Cure &amp; Showing/Hiding Rules</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/11-ujb-riya-good-character/02-showing-off-riya.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/11-ujb-riya-good-character/02-showing-off-riya.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: Riya&#x27; vs. &#x27;Ujb &amp; 6 Channels → 4 Ant-Creeping Layers → 3-Cause Cure &amp; Showing/Hiding Rules"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>Riya' vs. 'Ujb &amp; Why It Is Lesser Shirk:</strong> While <em>'ujb</em> needs no audience, <em>riya'</em> seeks a place in people's hearts through worship—a major sin and the lesser shirk (Musnad Ahmad 23630; Sahih Muslim 2985; Qur'an 18:110; 107:4–6) because it is both deception and mocking the King by prioritizing His servants. Non-worship reputation without deception is not unlawful.</li>
+            <li><strong>Six Channels, Severity &amp; Mixed Intentions:</strong> People show off via body, appearance, clothes, words, deeds, and followers. Severity descends from faith itself (hypocrisy, Qur'an 4:142) to obligatory acts to voluntary extras; deeds spoil when <em>riya'</em> starts them or equals sincerity, whereas if worship alone would move you, reward is reduced or you answer for the mixed motive.</li>
+            <li><strong>Four Layers 'More Hidden Than a Creeping Ant':</strong> (1) Obvious sole motive, (2) hidden energy boost when watched (e.g., with a guest), (3) secret thrill at being seen (fire under ashes), and (4) expecting greetings and deference for hidden worship—guarded by the Prophetic <em>du'a'</em> (al-Adab al-Mufrad 716) and distinguishing valid gladness in Allah's favour (Sahih Muslim 2642).</li>
+            <li><strong>Cure of Three Root Causes:</strong> Uproot (1) loving praise—poisoned honey (Jami' at-Tirmidhi 2414), (2) fearing blame—Allah exposes show-offs (Sahih al-Bukhari 6499), and (3) wanting what people hold. Hide worship like faults, repel sudden urges without halting the deed, and ignore fleeting thoughts you dislike.</li>
+            <li><strong>Rules on Showing vs. Hiding:</strong> Never abandon a good deed out of fear of <em>riya'</em> (except public roles like judging, leadership, or preaching if you lose self-control). Test public example-setting (Qur'an 2:271) and apply Ibn Qudamah's company test (pray where you see worshippers without them seeing you); conceal sins without seeking pious reputation (Sahih al-Bukhari 6069).</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-section" id="11-ujb-riya-good-character__03-good-character-khuluq">
+          <div class="issue-header">
+            <div class="issue-title-row">
+              <span class="issue-badge">03</span>
+              <h2 class="issue-title">Closing Section: Good Character (Husn al-Khuluq)</h2>
+              <span class="ar-pill" dir="rtl">حُسْنُ الْخُلُقِ وَاعْتِدَالُ الْقُوَى</span>
+            </div>
+            <p class="root-cause">Session takeaway: Good character is inner balance across reason, anger, appetite, and justice—built through repeated training (mujahadah and riyadah) by doing the opposite of each vice, checked by honest mirrors, and freed from self-deception and two deadly delusions.</p>
+          </div>
+          
+          <div class="arabic-box">
+            <div class="arabic-box-label">Primary Arabic Texts (Qur&rsquo;an &amp; Hadith)</div>
+            <div class="arabic-entry">
+              <div class="arabic-verse" dir="rtl" lang="ar">وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ</div>
+              <div class="arabic-trans">&ldquo;And indeed, you are of a great moral character.&rdquo;</div>
+              <div class="arabic-cit">Qurʾān 68:4. Translation: Saheeh International.</div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card-header">
+              <span class="diagram-card-title">Flow: All 10 Roots &amp; 4 Balanced Powers → Self-Deception &amp; Delusions → Training by Opposites &amp; Sound Heart</span>
+              <div class="card-actions">
+                <span class="hint-pill">Click any box for details &middot; Live/Still &middot; Zoom/Pan</span>
+                <a class="card-btn" href="spirituality-archify/11-ujb-riya-good-character/03-good-character-khuluq.html" target="_blank" rel="noopener">Open Fullscreen &#8599;</a>
+              </div>
+            </div>
+            <div class="diagram-frame-wrap">
+              <iframe
+                class="archify-frame"
+                data-src="spirituality-archify/11-ujb-riya-good-character/03-good-character-khuluq.html"
+                scrolling="no"
+                style="height: 680px"
+                loading="lazy"
+                title="Flow: All 10 Roots &amp; 4 Balanced Powers → Self-Deception &amp; Delusions → Training by Opposites &amp; Sound Heart"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="rulings-box" data-revealed="false">
+            <div class="rulings-head">
+              <span class="rulings-label">Key Takeaways, Causes &amp; Cure</span>
+              <button type="button" class="reveal-btn" onclick="toggleReveal(this)">Reveal</button>
+            </div>
+            <ul class="rulings-list">
+            <li><strong>All Ten Roots Together:</strong> Every vice traces to the ten roots of Part 3; curing only some leaves interconnected faults active, since salvation requires a sound heart (Qur'an 26:89) and good character is heaviest on the Scale (Sunan Abi Dawud 4799, 4682; al-Adab al-Mufrad 273; Qur'an 68:4).</li>
+            <li><strong>Four Inner Powers in Balance:</strong> Inner beauty requires four balanced faculties—reason/knowledge (middle: wisdom; extremes: cunning vs. foolishness), anger (middle: courage; extremes: recklessness vs. cowardice), appetite (middle: self-control; extremes: greed vs. listlessness), and justice directing anger and appetite under reason and Sacred Law (Qur'an 2:269; 17:29; 25:67).</li>
+            <li><strong>How Character Changes (Mujahadah &amp; Riyadah):</strong> Force yourself to do the opposite of a bad trait repeatedly until the good trait becomes a settled inner state producing actions effortlessly. Perfection belonged only to the Prophet, while salvation requires the pull to good outweighing bad.</li>
+            <li><strong>Exposing Self-Deception:</strong> Never trust self-assessment alone—ask a perceptive, non-flattering friend (the believer is the believer's mirror, Sunan Abi Dawud 4918). Watch for disguised <em>riya'</em> (anger claimed 'for Allah') and Ibn Qudamah's traps (racing through Qur'an empty-heartedly, hurting people while fasting, insisting your name go on a mosque, or attending classes without acting).</li>
+            <li><strong>Where to Start &amp; Two Delusions Refuted:</strong> Break the strongest root first (usually love of this world) using the bird-and-grains picture of eternity. Refute (1) lazy hope in forgiveness without striving (Qur'an 11:6; 53:39; 7:169) and (2) 'I do not feel the next life'—poisoned-food caution forbids risking the Fire on a chance (Qur'an 15:3).</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+<script>
+  const SEARCH_INDEX = [{"docSlug": "01-orientation-map-and-zuhd", "tabLabel": "01 · Orientation & Zuhd", "issueSlug": "01-tazkiyah-and-map-of-al-arbain", "num": "01", "title": "Tazkiyah & the Four-Part Map of Kitab al-Arba'in", "arabic": "تَزْكِيَةُ النَّفْسِ — كِتَابُ الْأَرْبَعِينَ", "cause": "Session takeaway: Tazkiyah is an ordered discipline with a map, not a passing mood; a vessel must be emptied before it is filled."}, {"docSlug": "01-orientation-map-and-zuhd", "tabLabel": "01 · Orientation & Zuhd", "issueSlug": "02-what-zuhd-is-types-and-levels", "num": "02", "title": "What Zuhd Actually Is: Definition, Three Types & Three Levels", "arabic": "حَقِيقَةُ الزُّهْدِ وَأَقْسَامُهُ وَدَرَجَاتُهُ", "cause": "Session takeaway: Zuhd is freeing the heart from attachment to the world despite the ability to possess it — a matter of proportion, not poverty or contempt."}, {"docSlug": "01-orientation-map-and-zuhd", "tabLabel": "01 · Orientation & Zuhd", "issueSlug": "03-sunnah-zuhd-vs-excess", "num": "03", "title": "Zuhd as the Sunnah Teaches It vs. Ascetic Excess", "arabic": "الزُّهْدُ النَّبَوِيُّ وَرَدُّ التَّشَدُّدِ", "cause": "Session takeaway: The Sunnah never measures zuhd by bodily severity or withdrawing from lawful life; it demands sustainable moderation and fulfilling every right."}, {"docSlug": "02-interior-of-worship", "tabLabel": "02 · Interior of Worship", "issueSlug": "01-prayer-valid-vs-accepted", "num": "01", "title": "Prayer: The Difference Between Valid and Accepted", "arabic": "الصَّلَاةُ بَيْنَ الصِّحَّةِ وَالْخُشُوعِ", "cause": "Session takeaway: A prayer can pass juristic validity yet be presented like a lifeless body; nothing is recorded for a servant except what his heart was conscious of."}, {"docSlug": "02-interior-of-worship", "tabLabel": "02 · Interior of Worship", "issueSlug": "02-zakat-and-charity", "num": "02", "title": "Zakat & Charity: Measuring Love & Guarding the Gift", "arabic": "الزَّكَاةُ وَالصَّدَقَةُ وَآفَاتُ الْعَطَاءِ", "cause": "Session takeaway: Giving is a diagnostic test of what the heart loves most; stopping at bare obligation marks miserliness, while showing off feeds a worse disease."}, {"docSlug": "02-interior-of-worship", "tabLabel": "02 · Interior of Worship", "issueSlug": "03-fasting-and-habit", "num": "03", "title": "Fasting: The Hidden Restraint & the Danger of Custom", "arabic": "دَرَجَاتُ الصِّيَامِ وَآفَةُ الْعَادَةِ", "cause": "Session takeaway: Prayer restrains, charity releases, and fasting withholds — yet any worship reduced to autopilot custom loses its medicinal impact on the heart."}, {"docSlug": "03-hajj-quran-dhikr", "tabLabel": "03 · Hajj, Qur'an & Dhikr", "issueSlug": "01-hajj-rehearsing-the-return", "num": "01", "title": "Hajj: Pure Servitude & Rehearsing the Return to Allah", "arabic": "الْحَجُّ — الْعُبُودِيَّةُ الْمَحْضَةُ وَسَفَرُ الْآخِرَةِ", "cause": "Session takeaway: A pilgrim rehearses his own death, shroud, grave, and Resurrection — and returns sinless as the day his mother bore him."}, {"docSlug": "03-hajj-quran-dhikr", "tabLabel": "03 · Hajj, Qur'an & Dhikr", "issueSlug": "02-reciting-the-quran", "num": "02", "title": "Reciting the Qur'an: Being Addressed & Gathering States", "arabic": "تِلَاوَةُ الْقُرْآنِ — التَّدَبُّرُ وَجَمْعُ الْأَحْوَالِ", "cause": "Session takeaway: You are not examining a text — you are the one being addressed by Allah; one pondered verse outweighs hasty completions."}, {"docSlug": "03-hajj-quran-dhikr", "tabLabel": "03 · Hajj, Qur'an & Dhikr", "issueSlug": "03-dhikr-and-ordering-the-day", "num": "03", "title": "Remembrance in Every State & Ordering the Day (Awrad)", "arabic": "الذِّكْرُ فِي كُلِّ حَالٍ وَتَرْتِيبُ الْأَوْرَادِ", "cause": "Session takeaway: Remembrance is not an appointment inside your day; it is the condition your day is lived in — hand for work, tongue for people, heart for the Real."}, {"docSlug": "04-halal-and-company", "tabLabel": "04 · Halal & Company", "issueSlug": "01-seeking-the-lawful-and-wara", "num": "01", "title": "Seeking the Lawful (Halal), Four Degrees of Wara' & Rejecting Scrupulosity", "arabic": "طَلَبُ الْحَلَالِ وَدَرَجَاتُ الْوَرَعِ وَذَمُّ الْوَسْوَسَةِ", "cause": "Session takeaway: Lawful sustenance is the condition of the heart's receptivity to light; secure the jurist's standard, refuse legal tricks and what agitates your chest, and reject destructive scrupulosity."}, {"docSlug": "04-halal-and-company", "tabLabel": "04 · Halal & Company", "issueSlug": "02-self-governance-and-rights-of-people", "num": "02", "title": "Good Company: Governing Yourself, People at Large & Particular Claims", "arabic": "صُحْبَةُ النَّفْسِ وَحُقُوقُ الْعَامَّةِ وَالْخَاصَّةِ", "cause": "Session takeaway: All creation are fellow travelers on one ship; good companionship starts by governing your own inner crowd and extends through three rising rungs to neighbors, kin, employees, and spouse."}, {"docSlug": "04-halal-and-company", "tabLabel": "04 · Halal & Company", "issueSlug": "03-brotherhood-for-allah-and-companionship", "num": "03", "title": "Brotherhood for Allah's Sake & Who You Sit With", "arabic": "الْأُخُوَّةُ فِي اللَّهِ وَأَثَرُ الْجَلِيسِ", "cause": "Session takeaway: What enters the heart through company does not wait for permission; sitting is already the transaction — choose brothers for Allah and guard your religion from heedless sittings."}, {"docSlug": "05-company-with-yourself", "tabLabel": "05 · Company With Yourself", "issueSlug": "01-three-forces-within", "num": "01", "title": "Governing the Self: Reason, Anger & Appetite", "arabic": "الْعَقْلُ وَالْغَضَبُ وَالشَّهْوَةُ — الْعَدْلُ وَالظُّلْمُ", "cause": "Session takeaway: You cannot keep good company with anyone else until you govern the three forces inside yourself—reason (king), temper (dog), and appetite (horse/pig)."}, {"docSlug": "05-company-with-yourself", "tabLabel": "05 · Company With Yourself", "issueSlug": "02-three-levels-and-twenty-duties", "num": "02", "title": "Three Levels of Companionship & the Rights of Muslims", "arabic": "دَرَجَاتُ الصُّحْبَةِ وَحُقُوقُ الْمُسْلِمِينَ", "cause": "Session takeaway: Avoiding harm is only the baseline floor of Islam; the real measure is whether people are better off for having met you, fulfilled across twenty duties and inner circles."}, {"docSlug": "05-company-with-yourself", "tabLabel": "05 · Company With Yourself", "issueSlug": "03-love-for-allah-and-company", "num": "03", "title": "Choosing Brothers: Love for Allah's Sake & the Musk-Seller", "arabic": "الْحُبُّ فِي اللَّهِ وَالْبُغْضُ فِي اللَّهِ — جَلِيسُ الصَّالِحِ وَالسَّوْءِ", "cause": "Session takeaway: Unlike neighbours and kin, you choose your companions; sitting itself transfers scent or smoke without any formal transaction, and love and dislike for Allah's sake are the decisive test of faith."}, {"docSlug": "06-correcting-others-and-sunnah", "tabLabel": "06 · Correcting Others & Sunnah", "issueSlug": "01-commanding-good-forbidding-wrong", "num": "01", "title": "Principle 9: Commanding Good & Forbidding Wrong", "arabic": "الْأَمْرُ بِالْمَعْرُوفِ وَالنَّهْيُ عَنِ الْمُنْكَرِ", "cause": "Session takeaway: A wrong you witness is your business; staying silent makes you a partner in sin, the duty drops in two strict cases only (with departure still required), and correction rests on gentleness and beginning with yourself without waiting for perfection."}, {"docSlug": "06-correcting-others-and-sunnah", "tabLabel": "06 · Correcting Others & Sunnah", "issueSlug": "02-following-the-sunnah", "num": "02", "title": "Principle 10: Following the Sunnah & Its Three Secrets", "arabic": "مُتَابَعَةُ السُّنَّةِ وَأَسْرَارُهَا الثَّلَاثَةُ", "cause": "Session takeaway: Following the Prophet (peace be upon him) in worship and daily custom is the key to happiness because limbs straighten the heart, prophecy sees hidden properties, and small rules bridle the nafs into servanthood."}, {"docSlug": "07-craving-food-and-talk", "tabLabel": "07 · Craving Food & Talk", "issueSlug": "01-craving-for-food", "num": "01", "title": "Part III & Principle 1: The Craving for Food", "arabic": "شَهْوَةُ الْبَطْنِ وَفَوَائِدُ الْجُوعِ", "cause": "Session takeaway: Cleansing the heart (half of faith) begins with the belly because it is the spring of all other desires and vices; cure it gradually by eating only on true hunger and stopping while still wanting more."}, {"docSlug": "07-craving-food-and-talk", "tabLabel": "07 · Craving Food & Talk", "issueSlug": "02-tongue-lying-and-backbiting", "num": "02", "title": "Principle 2A: Guarding the Tongue — Idle Talk, Lying & Backbiting", "arabic": "آفَاتُ اللِّسَانِ: الْفُضُولُ وَالْكَذِبُ وَالْغِيبَةُ", "cause": "Session takeaway: Every spoken word leaves its image on the heart—lies bend it, idle talk darkens it, and much talk kills it; guard the tongue with Qur'an 4:114 and cure lying and backbiting rigorously."}, {"docSlug": "07-craving-food-and-talk", "tabLabel": "07 · Craving Food & Talk", "issueSlug": "03-dispute-joking-and-praise", "num": "03", "title": "Principle 2B: Dispute, Excessive Joking & Dangerous Praise", "arabic": "الْمِرَاءُ وَكَثْرَةُ الْمِزَاحِ وَالْمَدْحُ", "cause": "Session takeaway: The remaining three common tongue faults—dispute, habitual joking, and flattery—feed vanity, kill the heart, and ruin both speaker and listener unless checked by humility and truthfulness."}, {"docSlug": "08-anger-and-envy", "tabLabel": "08 · Anger & Envy", "issueSlug": "01-anger-training-and-restraint", "num": "01", "title": "Principle 3: Anger — Flame of Fire, Training & Restraint", "arabic": "الْغَضَبُ: رِيَاضَتُهُ وَكَظْمُهُ", "cause": "Session takeaway: Do not try to uproot anger—train it like a hunting dog to obey reason and Sacred Law; when it flares up, restrain it through knowledge (objecting to Allah's decree, your own disobedience, pride) and action (seeking refuge, sitting/lying down, wudu')."}, {"docSlug": "08-anger-and-envy", "tabLabel": "08 · Anger & Envy", "issueSlug": "02-envy-causes-and-two-part-cure", "num": "02", "title": "Principle 4: Envy (Hasad) — Reality, Harms & Two-Part Cure", "arabic": "الْحَسَدُ: حَقِيقَتُهُ وَعِلَاجُهُ بِالْعِلْمِ وَالْعَمَلِ", "cause": "Session takeaway: Envy is wishing another loses a blessing (not wanting a similar one); it harms only the envier while benefiting the envied, and is cured by realizing this loss, acting opposite to envy (Qur'an 41:34), and disliking any involuntary urge without acting on it."}, {"docSlug": "09-love-of-wealth-and-status", "tabLabel": "09 · Wealth & Status", "issueSlug": "01-stinginess-and-love-of-wealth", "num": "01", "title": "Stinginess (Bukhl) & the Love of Wealth", "arabic": "الْبُخْلُ وَحُبُّ الْمَالِ", "cause": "Session takeaway: Money is provision for the journey to Allah—take only what you need. Stinginess is withholding what Sacred Law or decency (muru'ah) asks, cured by five realities of knowledge and forcing yourself to give until giving becomes a habit."}, {"docSlug": "09-love-of-wealth-and-status", "tabLabel": "09 · Wealth & Status", "issueSlug": "02-vanity-and-love-of-status", "num": "02", "title": "Vanity & the Love of Status (Hubb al-Jah)", "arabic": "حُبُّ الْجَاهِ وَالْمَدْحِ", "cause": "Session takeaway: Status is owning people's hearts—sweeter and riskier than money, and erased by death. True perfection is knowing Allah and inner freedom; uproot love of applause and diagnose every praise by what it praises."}, {"docSlug": "10-love-of-world-and-pride", "tabLabel": "10 · Love of World & Pride", "issueSlug": "01-love-of-the-world", "num": "01", "title": "The Love of the World (Hubb al-Dunya)", "arabic": "حُبُّ الدُّنْيَا", "cause": "Session takeaway: 'The world' is everything before death except knowledge, knowing Allah, and inner freedom. It is a caravan station and guest house—thinking you can plunge into it bodily while keeping it out of your heart is self-deception."}, {"docSlug": "10-love-of-world-and-pride", "tabLabel": "10 · Love of World & Pride", "issueSlug": "02-pride-kibr", "num": "02", "title": "Pride & Arrogance (Kibr)", "arabic": "الْكِبْرُ", "cause": "Session takeaway: Pride is seeing yourself above others—claiming Allah's sole attribute, rejecting truth, despising people, and blocking every virtue. Cure it by knowing your lowly origin and weakness, then dismantling pride in knowledge, worship, lineage, and worldly gifts."}, {"docSlug": "11-ujb-riya-good-character", "tabLabel": "11 · Ujb, Riya' & Character", "issueSlug": "01-self-admiration-ujb", "num": "01", "title": "Self-Admiration (Ujb) & Entitlement (Idlal)", "arabic": "الْعُجْبُ وَالْإِدْلَالُ", "cause": "Session takeaway: Self-admiration ('ujb) treats Allah's gifts as your own achievement while feeling secure you will keep them—it needs no audience and halts striving. Cure it through pure knowledge that every gift and deed comes from Allah's key and mercy."}, {"docSlug": "11-ujb-riya-good-character", "tabLabel": "11 · Ujb, Riya' & Character", "issueSlug": "02-showing-off-riya", "num": "02", "title": "Showing Off (Riya') & Hidden Shirk", "arabic": "الرِّيَاءُ وَالشِّرْكُ الْخَفِيُّ", "cause": "Session takeaway: Showing off (riya') uses worship to win people's hearts—the lesser shirk, spanning obvious display to four layers more hidden than a creeping ant. Uproot its three causes, hide worship like faults, and never quit a good deed out of fear of riya'."}, {"docSlug": "11-ujb-riya-good-character", "tabLabel": "11 · Ujb, Riya' & Character", "issueSlug": "03-good-character-khuluq", "num": "03", "title": "Closing Section: Good Character (Husn al-Khuluq)", "arabic": "حُسْنُ الْخُلُقِ وَاعْتِدَالُ الْقُوَى", "cause": "Session takeaway: Good character is inner balance across reason, anger, appetite, and justice—built through repeated training (mujahadah and riyadah) by doing the opposite of each vice, checked by honest mirrors, and freed from self-deception and two deadly delusions."}];
+  const root = document.documentElement;
+  const themeBtn = document.getElementById("themeBtn");
+  const selfTestBtn = document.getElementById("selfTestBtn");
+  const sidebarBtn = document.getElementById("sidebarBtn");
+
+  function applySidebar(hidden) {
+    document.body.classList.toggle("sidebar-hidden", hidden);
+    sidebarBtn.classList.toggle("active", hidden);
+    sidebarBtn.textContent = hidden ? "Show Sidebar" : "Hide Sidebar";
+    try { localStorage.setItem("spr-sidebar-v1", hidden ? "1" : "0"); } catch (e) {}
+    setTimeout(refitAllMountedFrames, 60);
+  }
+  function toggleSidebar() {
+    applySidebar(!document.body.classList.contains("sidebar-hidden"));
+  }
+  {
+    let hideByDefault = true;
+    try {
+      if (localStorage.getItem("spr-sidebar-v1") === "0") hideByDefault = false;
+    } catch (e) {}
+    applySidebar(hideByDefault);
+  }
+
+  let currentTheme = "light";
+
+  const EMBED_FIT_CSS = `
+    html, body {
+      overflow: hidden !important;
+      min-height: 0 !important;
+      height: auto !important;
+      padding: 12px 16px 14px !important;
+      margin: 0 !important;
+    }
+    .container {
+      width: 100% !important;
+      max-width: 1220px !important;
+      display: block !important;
+      grid-template-columns: 1fr !important;
+      margin: 0 auto !important;
+    }
+    .header {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 8px !important;
+      width: 100% !important;
+      margin: 0 0 10px 0 !important;
+      position: static !important;
+    }
+    .toolbar {
+      flex-shrink: 0 !important;
+      position: static !important;
+    }
+    .diagram-container {
+      min-height: 0 !important;
+      overflow: hidden !important;
+      padding: 14px 16px 58px !important;
+      display: block !important;
+      width: 100% !important;
+    }
+    .diagram-container > svg {
+      width: 100% !important;
+      max-width: 1180px !important;
+      min-width: 0 !important;
+      height: auto !important;
+      display: block !important;
+      margin-inline: auto !important;
+    }
+    #node-outline, .node-outline, #reader-rail, .reader-rail,
+    #rail-collapse, #rail-expand, .rail-control {
+      display: none !important;
+    }
+  `;
+
+  function resizeIframeToFit(frame) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc || !doc.body) return;
+      const container = doc.querySelector(".container");
+      const contentH = container
+        ? Math.ceil(container.getBoundingClientRect().height + 32)
+        : Math.ceil(doc.body.scrollHeight);
+      const curH = parseInt(frame.style.height || "0", 10);
+      if (contentH > 200 && Math.abs(contentH - curH) > 6) {
+        frame.style.height = contentH + "px";
+      }
+    } catch (e) {}
+  }
+
+  function refitAllMountedFrames() {
+    document.querySelectorAll("iframe.archify-frame[src]").forEach(resizeIframeToFit);
+  }
+
+  let winResizeTimer = null;
+  window.addEventListener("resize", () => {
+    clearTimeout(winResizeTimer);
+    winResizeTimer = setTimeout(refitAllMountedFrames, 150);
+  });
+
+  function syncIframeThemeAndFit(frame, t) {
+    try {
+      const doc = frame.contentDocument;
+      if (!doc || !doc.documentElement) return;
+      doc.documentElement.setAttribute("data-theme", t);
+      const toggle = doc.getElementById("theme-toggle");
+      if (toggle && toggle.type === "checkbox") {
+        toggle.checked = (t === "light");
+      }
+      if (!doc.getElementById("study-frame-fit")) {
+        const st = doc.createElement("style");
+        st.id = "study-frame-fit";
+        st.textContent = EMBED_FIT_CSS;
+        doc.head.appendChild(st);
+      }
+      requestAnimationFrame(() => resizeIframeToFit(frame));
+      setTimeout(() => resizeIframeToFit(frame), 250);
+    } catch (e) {}
+  }
+
+  function applyTheme(t) {
+    currentTheme = t;
+    root.setAttribute("data-theme", t);
+    themeBtn.textContent = t === "dark" ? "Light Mode" : "Dark Mode";
+    try {
+      localStorage.setItem("spr-master-theme", t);
+      localStorage.setItem("archify-theme", t);
+    } catch (e) {}
+    document.querySelectorAll("iframe.archify-frame").forEach(frame => {
+      if (frame.getAttribute("src")) {
+        syncIframeThemeAndFit(frame, t);
+      }
+    });
+  }
+  function toggleTheme() {
+    applyTheme(currentTheme === "dark" ? "light" : "dark");
+  }
+  {
+    let initTheme = "light";
+    try {
+      const saved = localStorage.getItem("spr-master-theme");
+      if (saved === "dark" || saved === "light") initTheme = saved;
+    } catch (e) {}
+    applyTheme(initTheme);
+  }
+
+  const unloadTimers = new WeakMap();
+  let frameObserver = null;
+
+  function mountFrame(frame) {
+    const pending = unloadTimers.get(frame);
+    if (pending) {
+      clearTimeout(pending);
+      unloadTimers.delete(frame);
+    }
+    if (!frame.getAttribute("src") && frame.dataset.src) {
+      frame.onload = () => syncIframeThemeAndFit(frame, currentTheme);
+      frame.setAttribute("src", frame.dataset.src + "?theme=" + currentTheme);
+    }
+  }
+
+  function unmountFrame(frame, immediate) {
+    if (!frame.getAttribute("src")) return;
+    const prev = unloadTimers.get(frame);
+    if (prev) clearTimeout(prev);
+    const cleanup = () => {
+      frame.removeAttribute("src");
+      unloadTimers.delete(frame);
+    };
+    if (immediate) {
+      cleanup();
+      return;
+    }
+    const t = setTimeout(cleanup, 1500);
+    unloadTimers.set(frame, t);
+  }
+
+  function activateFramesForDoc(docSlug) {
+    if (frameObserver) frameObserver.disconnect();
+    document.querySelectorAll(".doc-panel").forEach(panel => {
+      if (panel.dataset.docPanel !== docSlug) {
+        panel.querySelectorAll("iframe.archify-frame").forEach(f => unmountFrame(f, true));
+      }
+    });
+    const activePanel = document.querySelector(`.doc-panel[data-doc-panel="${docSlug}"]`);
+    if (!activePanel) return;
+
+    frameObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const frame = entry.target;
+        if (entry.isIntersecting) mountFrame(frame);
+        else unmountFrame(frame, false);
+      });
+    }, { rootMargin: "250px 0px 250px 0px", threshold: 0.01 });
+
+    activePanel.querySelectorAll("iframe.archify-frame").forEach(f => frameObserver.observe(f));
+  }
+
+  function selectDoc(docSlug, scrollTargetId) {
+    document.querySelectorAll(".chapter-tab").forEach(btn => {
+      btn.classList.toggle("active", btn.dataset.doc === docSlug);
+    });
+    document.querySelectorAll(".nav-panel").forEach(nav => {
+      nav.classList.toggle("active", nav.dataset.docNav === docSlug);
+    });
+    document.querySelectorAll(".doc-panel").forEach(panel => {
+      panel.classList.toggle("active", panel.dataset.docPanel === docSlug);
+    });
+
+    activateFramesForDoc(docSlug);
+
+    if (scrollTargetId) {
+      const el = document.getElementById(scrollTargetId);
+      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 40);
+    } else {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }
+
+  function toggleSelfTest() {
+    const on = document.body.classList.toggle("self-test");
+    selfTestBtn.classList.toggle("active", on);
+    selfTestBtn.textContent = on ? "Self-Test: On" : "Self-Test: Off";
+    document.querySelectorAll(".rulings-box").forEach(box => {
+      box.setAttribute("data-revealed", "false");
+      const btn = box.querySelector(".reveal-btn");
+      if (btn) btn.textContent = "Reveal";
+    });
+  }
+
+  function toggleReveal(btn) {
+    const box = btn.closest(".rulings-box");
+    const isRev = box.getAttribute("data-revealed") === "true";
+    box.setAttribute("data-revealed", isRev ? "false" : "true");
+    btn.textContent = isRev ? "Reveal" : "Hide";
+  }
+
+  const searchInput = document.getElementById("globalSearch");
+  const searchResults = document.getElementById("searchResults");
+
+  searchInput.addEventListener("input", () => {
+    const q = searchInput.value.trim().toLowerCase();
+    if (!q) {
+      searchResults.classList.remove("open");
+      searchResults.innerHTML = "";
+      return;
+    }
+    const matches = SEARCH_INDEX.filter(it =>
+      it.title.toLowerCase().includes(q) ||
+      it.cause.toLowerCase().includes(q) ||
+      it.tabLabel.toLowerCase().includes(q) ||
+      it.arabic.includes(q)
+    ).slice(0, 18);
+
+    if (!matches.length) {
+      searchResults.innerHTML = '<div class="search-item">No matching topics found.</div>';
+      searchResults.classList.add("open");
+      return;
+    }
+    searchResults.innerHTML = matches.map(m => {
+      const targetId = m.docSlug + "__" + m.issueSlug;
+      return `<button type="button" class="search-item" onclick="jumpToResult('${m.docSlug}','${targetId}')">
+        <div class="search-item-meta">${m.tabLabel} &middot; #${m.num}</div>
+        <div class="search-item-title">${m.title}</div>
+      </button>`;
+    }).join("");
+    searchResults.classList.add("open");
+  });
+
+  function jumpToResult(docSlug, targetId) {
+    searchResults.classList.remove("open");
+    searchInput.value = "";
+    selectDoc(docSlug, targetId);
+  }
+
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".search-wrap")) searchResults.classList.remove("open");
+  });
+
+  activateFramesForDoc("01-orientation-map-and-zuhd");
+</script>
+</body>
+</html>
