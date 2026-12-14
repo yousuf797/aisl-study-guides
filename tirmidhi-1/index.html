@@ -9419,6 +9419,7 @@
     .toolbar {
       flex-shrink: 0 !important;
       position: relative !important;
+      inset: auto !important; /* relative honours Archify's top/right offsets; cancel them so the toolbar stays in the header row */
       z-index: 50 !important; /* keeps the Style/Export dropdowns above the diagram */
     }
     .diagram-container {
