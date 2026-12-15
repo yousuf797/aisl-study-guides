@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Islamic Spirituality (SPR-200) — Complete Interactive Archify Study Guide (29 Diagrams)</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CD2SFRE1V9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-CD2SFRE1V9');
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
@@ -2497,6 +2505,20 @@
     });
 
     activateFramesForDoc(docSlug);
+
+    if (typeof gtag === "function") {
+      const tabEl = document.querySelector(`.chapter-tab[data-doc="${docSlug}"] .tab-name`);
+      const tabName = tabEl ? tabEl.textContent.trim() : docSlug;
+      gtag("event", "page_view", {
+        page_title: document.title + " — " + tabName,
+        page_path: window.location.pathname + "#" + docSlug
+      });
+      gtag("event", "select_chapter", {
+        course: "spirituality",
+        chapter_slug: docSlug,
+        chapter_title: tabName
+      });
+    }
 
     if (scrollTargetId) {
       const el = document.getElementById(scrollTargetId);
