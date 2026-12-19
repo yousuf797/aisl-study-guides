@@ -6,6 +6,7 @@ Interactive Archify flow-diagram study guides for AISL Hadith Year (4th Year) co
 - **Course Hub:** https://yousuf797.github.io/aisl-study-guides/
 - **Jami' at-Tirmidhi I (HDH-430):** https://yousuf797.github.io/aisl-study-guides/tirmidhi-1/
 - **Jami' at-Tirmidhi II (HDH-431):** https://yousuf797.github.io/aisl-study-guides/tirmidhi-2/
+- **Sahih Muslim II (HDH-412):** https://yousuf797.github.io/aisl-study-guides/muslim-2/
 - **Islamic Spirituality (SPR-200):** https://yousuf797.github.io/aisl-study-guides/spirituality/
 - **Sahih al-Bukhari I (HDH-400):** https://yousuf797.github.io/aisl-study-guides/bukhari-1/
 - **Sunan Abi Dawud I (HDH-420):** https://yousuf797.github.io/aisl-study-guides/abu-dawud-1/
